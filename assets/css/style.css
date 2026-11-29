@@ -3842,3 +3842,538 @@ body.theme-gothic-requiem {
   --ambient-color-glow: rgba(129, 140, 248, 0.45);
   --ambient-color-dark: rgba(49, 46, 129, 0.3);
 }
+
+/* ==========================================================================
+   CLASSIFIED CRIMINAL DOSSIER: MR. NK & OPERATOR TYPOGRAPHY
+   ========================================================================== */
+
+/* Top Header Dossier Pill */
+.header-dossier-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  background: rgba(229, 9, 20, 0.12);
+  border: 1px solid rgba(229, 9, 20, 0.5);
+  color: #fff;
+  padding: 0.45rem 0.9rem;
+  border-radius: var(--radius-sm);
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  cursor: pointer;
+  transition: all var(--transition-fast);
+  letter-spacing: 1px;
+}
+.header-dossier-btn:hover {
+  background: rgba(229, 9, 20, 0.3);
+  border-color: var(--crimson-bright);
+  box-shadow: 0 0 15px var(--crimson-glow);
+  transform: translateY(-1px);
+}
+.header-dossier-btn .pulse-dot {
+  width: 7px;
+  height: 7px;
+  background: var(--crimson-bright);
+  border-radius: 50%;
+  box-shadow: 0 0 8px var(--crimson-bright);
+  animation: pulseDot 1.4s infinite ease-in-out;
+}
+@keyframes pulseDot {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.3; transform: scale(0.7); }
+}
+
+/* Hero Section Operator Name & Criminal File Trigger */
+.hero-operator-badge {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 0.85rem;
+  text-align: center;
+}
+.operator-badge-tag {
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  letter-spacing: 3px;
+  color: var(--crimson-bright);
+  background: rgba(229, 9, 20, 0.12);
+  border: 1px solid rgba(229, 9, 20, 0.35);
+  padding: 0.25rem 0.85rem;
+  border-radius: 20px;
+  margin-bottom: 0.6rem;
+  text-transform: uppercase;
+}
+.hero-operator-main-name {
+  font-family: var(--font-heading);
+  font-size: clamp(2.4rem, 6vw, 4.4rem);
+  font-weight: 900;
+  color: #ffffff;
+  letter-spacing: 3px;
+  line-height: 1.1;
+  text-transform: uppercase;
+  margin: 0;
+  text-shadow: 0 0 25px rgba(229, 9, 20, 0.5), 0 4px 15px rgba(0, 0, 0, 0.9);
+}
+
+/* Hero Classified File Trigger Banner */
+.hero-classified-file-banner {
+  margin: 1.75rem auto 1rem auto;
+  max-width: 680px;
+  width: 100%;
+  background: rgba(12, 13, 20, 0.85);
+  border: 1px solid rgba(229, 9, 20, 0.55);
+  border-left: 5px solid var(--crimson-bright);
+  border-radius: var(--radius-sm);
+  padding: 1rem 1.4rem;
+  cursor: pointer;
+  transition: all var(--transition-mid);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.7), 0 0 20px rgba(229, 9, 20, 0.15);
+  position: relative;
+  overflow: hidden;
+  text-align: left;
+}
+.hero-classified-file-banner::before {
+  content: '';
+  position: absolute;
+  top: 0; right: 0; bottom: 0; width: 60px;
+  background: repeating-linear-gradient(-45deg, transparent, transparent 6px, rgba(229, 9, 20, 0.15) 6px, rgba(229, 9, 20, 0.15) 12px);
+  pointer-events: none;
+}
+.hero-classified-file-banner:hover {
+  border-color: var(--crimson-bright);
+  transform: translateY(-3px);
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.9), 0 0 30px var(--crimson-glow);
+  background: rgba(18, 19, 28, 0.95);
+}
+.classified-tab-label {
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  letter-spacing: 2px;
+  color: var(--amber-warning);
+  margin-bottom: 0.35rem;
+}
+.classified-file-inner {
+  display: flex;
+  align-items: center;
+  gap: 1.1rem;
+  flex-wrap: wrap;
+}
+.classified-folder-badge {
+  font-size: 1.8rem;
+  filter: drop-shadow(0 0 10px rgba(229, 9, 20, 0.6));
+}
+.classified-file-text {
+  flex: 1;
+  min-width: 220px;
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+}
+.classified-file-sub {
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  color: #94a3b8;
+  letter-spacing: 1px;
+}
+.classified-file-main {
+  font-family: var(--font-heading);
+  font-size: 1.05rem;
+  color: #fff;
+  letter-spacing: 1.5px;
+}
+.classified-inspect-btn {
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--crimson-bright);
+  border: 1px solid rgba(229, 9, 20, 0.4);
+  padding: 0.4rem 0.8rem;
+  border-radius: var(--radius-sm);
+  background: rgba(229, 9, 20, 0.15);
+  letter-spacing: 1px;
+}
+
+/* Safehouse Classified Criminal Folder (Section 01) */
+.safehouse-case-file {
+  max-width: 950px;
+  margin: 0 auto 3rem auto;
+  background: rgba(10, 11, 16, 0.9);
+  border: 1px solid rgba(229, 9, 20, 0.45);
+  border-left: 4px solid var(--crimson-bright);
+  border-radius: var(--radius-sm);
+  padding: 1.5rem 2rem;
+  cursor: pointer;
+  transition: all var(--transition-mid);
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.8);
+  position: relative;
+}
+.safehouse-case-file:hover {
+  border-color: var(--crimson-bright);
+  box-shadow: 0 16px 45px rgba(0, 0, 0, 0.9), 0 0 35px var(--crimson-glow);
+  transform: translateY(-3px);
+}
+.case-file-topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid rgba(229, 9, 20, 0.25);
+  padding-bottom: 0.85rem;
+  margin-bottom: 1.5rem;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+}
+.case-file-stamp {
+  background: var(--crimson-primary);
+  color: #fff;
+  padding: 0.2rem 0.65rem;
+  font-weight: 800;
+  letter-spacing: 2px;
+  border-radius: 2px;
+  box-shadow: 0 0 10px rgba(229, 9, 20, 0.5);
+}
+.case-file-classification {
+  color: #94a3b8;
+  letter-spacing: 1px;
+}
+.case-file-status {
+  color: var(--crimson-bright);
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+.case-file-content-grid {
+  display: grid;
+  grid-template-columns: 200px 1fr;
+  gap: 2rem;
+  align-items: center;
+}
+.case-file-preview-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+.case-file-photo-frame {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 3/4;
+  overflow: hidden;
+  border-radius: var(--radius-sm);
+  border: 1px solid rgba(229, 9, 20, 0.4);
+  background: #000;
+}
+.case-file-thumb {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: contrast(1.15) brightness(0.9);
+  transition: transform var(--transition-slow);
+}
+.safehouse-case-file:hover .case-file-thumb {
+  transform: scale(1.05);
+}
+.photo-crosshairs {
+  position: absolute;
+  top: 50%; left: 50%;
+  width: 40px; height: 40px;
+  transform: translate(-50%, -50%);
+  border: 1px dashed rgba(229, 9, 20, 0.6);
+  border-radius: 50%;
+  pointer-events: none;
+}
+.photo-red-scanline {
+  position: absolute;
+  top: 0; left: 0; right: 0; height: 2px;
+  background: var(--crimson-bright);
+  box-shadow: 0 0 8px var(--crimson-bright);
+  opacity: 0.8;
+  animation: photoScan 3s linear infinite;
+}
+@keyframes photoScan {
+  0% { top: 0%; opacity: 0; }
+  10% { opacity: 0.9; }
+  90% { opacity: 0.9; }
+  100% { top: 100%; opacity: 0; }
+}
+.photo-watermark {
+  position: absolute;
+  bottom: 8px; right: 8px;
+  font-family: var(--font-mono);
+  font-size: 0.62rem;
+  background: rgba(0, 0, 0, 0.75);
+  border: 1px solid rgba(229, 9, 20, 0.5);
+  color: var(--crimson-bright);
+  padding: 1px 5px;
+  letter-spacing: 1px;
+}
+.case-file-photo-caption {
+  display: flex;
+  justify-content: space-between;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+}
+.dossier-subject-heading {
+  font-family: var(--font-heading);
+  font-size: 1.8rem;
+  color: #fff;
+  letter-spacing: 2px;
+  margin: 0.2rem 0;
+}
+.dossier-aliases {
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  color: #94a3b8;
+  margin-bottom: 0.85rem;
+}
+.alias-pill {
+  color: var(--crimson-bright);
+  font-weight: 800;
+  background: rgba(229, 9, 20, 0.15);
+  padding: 2px 7px;
+  border-radius: 3px;
+  border: 1px solid rgba(229, 9, 20, 0.3);
+}
+.dossier-lead-text {
+  font-size: 0.95rem;
+  color: var(--text-secondary);
+  line-height: 1.7;
+  margin-bottom: 1.25rem;
+}
+.dossier-action-bar {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+  flex-wrap: wrap;
+}
+.dossier-security-note {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  color: #64748b;
+}
+
+/* Dedicated Classified Modal: MR. NK */
+.mr-nk-modal-window {
+  max-width: 950px;
+  width: 95%;
+  background: #090a10;
+  border: 1px solid var(--crimson-primary);
+  box-shadow: 0 30px 80px rgba(0, 0, 0, 0.95), 0 0 50px var(--crimson-glow);
+  padding: 2.2rem;
+  position: relative;
+}
+.mr-nk-modal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid rgba(229, 9, 20, 0.35);
+  padding-bottom: 0.85rem;
+  margin-bottom: 1.5rem;
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+.mr-nk-stamp {
+  background: var(--crimson-primary);
+  color: #fff;
+  padding: 0.25rem 0.75rem;
+  font-weight: 900;
+  letter-spacing: 2px;
+  box-shadow: 0 0 10px rgba(229, 9, 20, 0.6);
+}
+.mr-nk-file-num {
+  color: var(--text-muted);
+  letter-spacing: 1px;
+}
+.mr-nk-modal-grid {
+  display: grid;
+  grid-template-columns: 320px 1fr;
+  gap: 2.25rem;
+  align-items: start;
+}
+.mr-nk-photo-wrapper {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 3/4;
+  border: 1px solid rgba(229, 9, 20, 0.55);
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+  background: #020204;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.9), inset 0 0 30px rgba(0, 0, 0, 0.8);
+}
+.mr-nk-full-photo {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  filter: contrast(1.15) brightness(0.95);
+}
+.target-bracket {
+  position: absolute;
+  width: 18px; height: 18px;
+  border-color: var(--crimson-bright);
+  border-style: solid;
+  pointer-events: none;
+}
+.target-bracket.top-left { top: 12px; left: 12px; border-width: 2px 0 0 2px; }
+.target-bracket.top-right { top: 12px; right: 12px; border-width: 2px 2px 0 0; }
+.target-bracket.bottom-left { bottom: 12px; left: 12px; border-width: 0 0 2px 2px; }
+.target-bracket.bottom-right { bottom: 12px; right: 12px; border-width: 0 2px 2px 0; }
+.reticle-center {
+  position: absolute;
+  top: 45%; left: 50%;
+  width: 50px; height: 50px;
+  transform: translate(-50%, -50%);
+  border: 1px dashed rgba(229, 9, 20, 0.5);
+  border-radius: 50%;
+  pointer-events: none;
+}
+.mugshot-scanline {
+  position: absolute;
+  top: 0; left: 0; right: 0; height: 3px;
+  background: linear-gradient(90deg, transparent, var(--crimson-bright), transparent);
+  box-shadow: 0 0 12px var(--crimson-bright);
+  animation: photoScan 3.5s linear infinite;
+  pointer-events: none;
+}
+.mugshot-stamp-overlay {
+  position: absolute;
+  bottom: 16px;
+  left: 50%;
+  transform: translateX(-50%) rotate(-4deg);
+  background: rgba(185, 28, 28, 0.9);
+  color: #fff;
+  border: 2px solid #fff;
+  padding: 4px 14px;
+  font-family: var(--font-heading);
+  font-size: 0.9rem;
+  letter-spacing: 3px;
+  font-weight: 900;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.8);
+  pointer-events: none;
+}
+.mr-nk-photo-meta {
+  margin-top: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  background: rgba(15, 17, 26, 0.7);
+  border: 1px solid rgba(229, 9, 20, 0.25);
+  padding: 0.75rem 1rem;
+  border-radius: var(--radius-sm);
+}
+.meta-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+.meta-row span {
+  color: #64748b;
+}
+
+.mr-nk-bold-name {
+  font-family: var(--font-heading);
+  font-size: 2.2rem;
+  font-weight: 900;
+  color: #fff;
+  letter-spacing: 2px;
+  margin: 0.35rem 0 0.2rem 0;
+  text-shadow: 0 0 20px rgba(229, 9, 20, 0.4);
+}
+.mr-nk-alias-badge {
+  font-family: var(--font-mono);
+  font-size: 0.82rem;
+  color: var(--crimson-bright);
+  letter-spacing: 1.5px;
+  margin-bottom: 1rem;
+}
+.mr-nk-quote {
+  font-family: var(--font-mono);
+  font-size: 0.85rem;
+  color: #cbd5e1;
+  background: rgba(229, 9, 20, 0.1);
+  border-left: 3px solid var(--crimson-bright);
+  padding: 0.7rem 1rem;
+  margin: 0 0 1.25rem 0;
+  font-style: italic;
+  line-height: 1.5;
+}
+.mr-nk-section-title {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  color: var(--amber-warning);
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  margin-top: 1.1rem;
+  margin-bottom: 0.4rem;
+  border-bottom: 1px dashed rgba(245, 158, 11, 0.3);
+  padding-bottom: 0.25rem;
+}
+.mr-nk-bio-text {
+  font-size: 0.92rem;
+  color: var(--text-secondary);
+  line-height: 1.65;
+  margin-bottom: 0.75rem;
+}
+.mr-nk-charges-list {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 1.5rem 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+}
+.mr-nk-charges-list li {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+  background: rgba(13, 14, 21, 0.6);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  padding: 0.5rem 0.85rem;
+  border-radius: var(--radius-sm);
+}
+.charge-code {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  color: var(--crimson-bright);
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+.charge-desc {
+  font-size: 0.82rem;
+  color: #94a3b8;
+  line-height: 1.45;
+}
+.mr-nk-modal-actions {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin-top: 1.5rem;
+  border-top: 1px solid rgba(229, 9, 20, 0.3);
+  padding-top: 1.25rem;
+}
+
+@media (max-width: 860px) {
+  .case-file-content-grid {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+  .case-file-photo-frame {
+    max-width: 200px;
+    margin: 0 auto;
+  }
+  .case-file-topbar {
+    justify-content: center;
+  }
+  .dossier-action-bar {
+    justify-content: center;
+  }
+  .mr-nk-modal-grid {
+    grid-template-columns: 1fr;
+  }
+  .mr-nk-photo-wrapper {
+    max-width: 260px;
+    margin: 0 auto;
+  }
+}

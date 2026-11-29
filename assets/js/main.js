@@ -24,6 +24,7 @@
     initWorkflowSequence();
     initArtLightbox();
     initGameDossiers();
+    initMrNKDossierModal();
     initGarageConfigurator();
     initF1Telemetry();
     initFilters();
@@ -785,7 +786,7 @@
     }
     renderCursor();
 
-    const interactiveSelectors = 'a, button, input, select, textarea, .art-card, .game-dossier-card, .supercar-tab-btn, .workflow-node, .showroom-arrow-btn';
+    const interactiveSelectors = 'a, button, input, select, textarea, .art-card, .game-dossier-card, .supercar-tab-btn, .workflow-node, .showroom-arrow-btn, .hero-classified-file-banner, .safehouse-case-file, .header-dossier-btn';
     document.querySelectorAll(interactiveSelectors).forEach((el) => {
       el.addEventListener('mouseenter', () => cursor.classList.add('hover'));
       el.addEventListener('mouseleave', () => cursor.classList.remove('hover'));
@@ -1461,6 +1462,68 @@
     });
     document.addEventListener('keydown', (e) => {
       if (e.key === 'Escape' && modal.classList.contains('active')) closeModal();
+    });
+  }
+
+  // ==========================================================================
+  // 13.5 CLASSIFIED CRIMINAL DOSSIER: MR. NK (NAKSHATRA ATISH MESHRAM)
+  // ==========================================================================
+  function initMrNKDossierModal() {
+    const modal = document.getElementById('mr-nk-classified-modal');
+    if (!modal) return;
+
+    const triggers = [
+      document.getElementById('header-btn-dossier'),
+      document.getElementById('hero-classified-trigger'),
+      document.getElementById('safehouse-case-file-trigger'),
+      document.getElementById('btn-open-mr-nk-dossier')
+    ].filter(Boolean);
+
+    const closeButtons = [
+      document.getElementById('mr-nk-modal-close-btn'),
+      document.getElementById('btn-close-mr-nk-modal')
+    ].filter(Boolean);
+
+    const openModal = () => {
+      modal.classList.add('active');
+      document.body.style.overflow = 'hidden';
+      playTactileClick();
+    };
+
+    const closeModal = () => {
+      modal.classList.remove('active');
+      document.body.style.overflow = '';
+      playTactileClick();
+    };
+
+    triggers.forEach((trigger) => {
+      trigger.addEventListener('click', (e) => {
+        e.stopPropagation();
+        openModal();
+      });
+      trigger.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          openModal();
+        }
+      });
+    });
+
+    closeButtons.forEach((btn) => {
+      btn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        closeModal();
+      });
+    });
+
+    modal.addEventListener('click', (e) => {
+      if (e.target === modal) closeModal();
+    });
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && modal.classList.contains('active')) {
+        closeModal();
+      }
     });
   }
 

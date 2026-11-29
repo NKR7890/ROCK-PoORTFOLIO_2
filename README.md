@@ -2,7 +2,7 @@
 
 > *"I DON'T JUST EXPLORE WORLDS. I BUILD THE SYSTEMS THAT BRING THEM TO LIFE."*
 
-Welcome to **PROJECT REDLINE**, an immersive, cinematic, dark futuristic survival-horror developer portfolio engineered by **Nakshatra Atish Meshram**.
+Welcome to **PROJECT REDLINE**, an immersive, cinematic, dark futuristic survival-horror developer portfolio engineered by **NAKSHATRA ATISH MESHRAM** (Codename: **MR. NK**).
 
 ---
 
@@ -17,6 +17,12 @@ The portfolio is structured around a high-contrast cinematic atmosphere combinin
 ---
 
 ## ⚡ Key Technical Features
+
+### 0. Classified Criminal Dossier: Subject "MR. NK"
+- **Identity**: **NAKSHATRA ATISH MESHRAM**
+- **Codename / Alias**: **"MR. NK"** — The Architect / High-Value Target
+- Interactive top-secret criminal record dossier accessible across the site (Header pill, Hero banner, and Safehouse case folder).
+- Clicking decrypts the Level 5 security file to reveal the biometric targeting frame, tactical red scanlines, uncontained threat level data, and high-resolution syndicate profile photo.
 
 ### 1. Real-Time Audio-Reactive Ambient Lighting Engine
 - Powered by the **Web Audio API** (`AudioContext` + `createMediaElementSource` + `AnalyserNode`).
