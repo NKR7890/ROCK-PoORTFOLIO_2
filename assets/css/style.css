@@ -1460,10 +1460,23 @@ body {
   transform: translateY(-6px);
   box-shadow: 0 16px 40px rgba(0, 0, 0, 0.85);
 }
-.game-card-media {
+.game-card-media,
+.game-media-frame {
   height: 220px;
   position: relative;
   overflow: hidden;
+  background: #020204;
+}
+.game-card-media::after,
+.game-media-frame::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(180deg, transparent 55%, rgba(2, 2, 4, 0.85) 100%);
+  pointer-events: none;
 }
 .game-card-img {
   width: 100%;
@@ -2101,6 +2114,23 @@ body {
   margin-bottom: 1.5rem;
 }
 
+.dossier-modal-media {
+  width: 100%;
+  max-height: 280px;
+  overflow: hidden;
+  border-radius: var(--radius-sm);
+  border: 1px solid rgba(229, 9, 20, 0.4);
+  margin-bottom: 1.25rem;
+  background: #020204;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.8), inset 0 0 20px rgba(0, 0, 0, 0.6);
+}
+.dossier-modal-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
 /* ==========================================================================
    Responsive Breakpoints
    ========================================================================== */
@@ -2151,3 +2181,1664 @@ body {
   }
 }
 
+
+
+/* ==========================================================================
+   PROJECT REDLINE — CINEMATIC SURVIVAL HORROR & DEVELOPER IDENTITY SUITE
+   ========================================================================== */
+
+/* --- Atmospheric Environmental Keyframes & Effects --- */
+@keyframes redStrobe {
+  0%, 100% { opacity: 0.85; filter: drop-shadow(0 0 15px rgba(229, 9, 20, 0.6)); }
+  50% { opacity: 0.3; filter: drop-shadow(0 0 4px rgba(229, 9, 20, 0.2)); }
+}
+
+@keyframes biohazardPulse {
+  0%, 100% { border-color: rgba(229, 9, 20, 0.4); box-shadow: 0 0 20px rgba(229, 9, 20, 0.15) inset; }
+  50% { border-color: rgba(255, 42, 75, 0.8); box-shadow: 0 0 35px rgba(229, 9, 20, 0.35) inset; }
+}
+
+@keyframes subtleGlitch {
+  0% { transform: translate(0, 0); }
+  20% { transform: translate(-2px, 1px); }
+  40% { transform: translate(2px, -1px); }
+  60% { transform: translate(-1px, -1px); }
+  80% { transform: translate(1px, 2px); }
+  100% { transform: translate(0, 0); }
+}
+
+@keyframes scanlineSweep {
+  0% { transform: translateY(-100%); }
+  100% { transform: translateY(1000%); }
+}
+
+/* Biohazard Hazard Caution Bar */
+.biohazard-stripe {
+  background: repeating-linear-gradient(
+    -45deg,
+    #0c0d12,
+    #0c0d12 10px,
+    rgba(229, 9, 20, 0.3) 10px,
+    rgba(229, 9, 20, 0.3) 20px
+  );
+  height: 4px;
+  width: 100%;
+  display: block;
+  margin: 1rem 0;
+}
+
+.distressed-panel {
+  background: rgba(8, 9, 13, 0.88);
+  border: 1px solid rgba(229, 9, 20, 0.25);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.85), 0 0 20px rgba(229, 9, 20, 0.08) inset;
+  position: relative;
+  backdrop-filter: blur(12px);
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+}
+
+.distressed-panel::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, var(--crimson-bright), transparent);
+}
+
+/* ==========================================================================
+   2. OPENING SEQUENCE — SURVIVE THE SYSTEM
+   ========================================================================== */
+#opening-sequence {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background: #020204;
+  z-index: 999999;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: #fff;
+  transition: opacity 0.8s cubic-bezier(0.16, 1, 0.3, 1), transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+  overflow: hidden;
+}
+
+#opening-sequence.dismissed {
+  opacity: 0;
+  transform: scale(1.05);
+  pointer-events: none;
+}
+
+.opening-faint-light {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 50vw;
+  height: 50vw;
+  background: radial-gradient(circle, rgba(229, 9, 20, 0.25) 0%, rgba(136, 8, 17, 0.08) 50%, transparent 75%);
+  pointer-events: none;
+  animation: redStrobe 4s infinite ease-in-out;
+}
+
+.opening-terminal-box {
+  position: relative;
+  z-index: 2;
+  max-width: 650px;
+  width: 90%;
+  padding: 2.5rem;
+  background: rgba(6, 7, 10, 0.92);
+  border: 1px solid rgba(229, 9, 20, 0.4);
+  box-shadow: 0 0 50px rgba(0, 0, 0, 0.9), 0 0 25px rgba(229, 9, 20, 0.2) inset;
+}
+
+.opening-boot-lines {
+  font-family: var(--font-mono);
+  font-size: 0.85rem;
+  color: #94a3b8;
+  line-height: 1.8;
+  margin-bottom: 2rem;
+  min-height: 110px;
+}
+
+.boot-line {
+  opacity: 0;
+  transform: translateY(6px);
+  transition: opacity 0.4s ease, transform 0.4s ease;
+}
+
+.boot-line.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.boot-line.warning {
+  color: var(--crimson-bright);
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.opening-title-container {
+  opacity: 0;
+  transform: scale(0.95);
+  transition: opacity 0.8s ease, transform 0.8s ease;
+  text-align: center;
+  border-top: 1px solid rgba(229, 9, 20, 0.3);
+  padding-top: 1.5rem;
+}
+
+.opening-title-container.visible {
+  opacity: 1;
+  transform: scale(1);
+}
+
+.opening-hero-title {
+  font-family: var(--font-display);
+  font-size: 2.2rem;
+  font-weight: 900;
+  letter-spacing: 4px;
+  color: #ffffff;
+  text-shadow: 0 0 20px rgba(229, 9, 20, 0.8);
+  margin-bottom: 0.5rem;
+}
+
+.opening-hero-subtitle {
+  font-family: var(--font-mono);
+  font-size: 0.85rem;
+  color: var(--crimson-bright);
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  margin-bottom: 2rem;
+}
+
+.opening-action-row {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.skip-intro-btn {
+  position: absolute;
+  top: 2rem;
+  right: 2rem;
+  background: rgba(12, 14, 20, 0.8);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  color: #94a3b8;
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  padding: 0.5rem 1.25rem;
+  letter-spacing: 1.5px;
+  cursor: pointer;
+  transition: all var(--transition-fast);
+  z-index: 10;
+}
+
+.skip-intro-btn:hover {
+  border-color: var(--crimson-bright);
+  color: #fff;
+  background: rgba(229, 9, 20, 0.15);
+  box-shadow: 0 0 15px rgba(229, 9, 20, 0.3);
+}
+
+/* ==========================================================================
+   3. HERO — OFFICIAL BRAND TAGLINE & SURVIVAL HORROR CITADEL
+   ========================================================================== */
+.hero-official-tagline {
+  margin: 1.5rem 0 2rem 0;
+  padding: 1.25rem 1.5rem;
+  background: rgba(10, 11, 16, 0.75);
+  border-left: 3px solid var(--crimson-primary);
+  border-right: 1px solid rgba(255, 255, 255, 0.05);
+  display: inline-block;
+  max-width: 850px;
+  text-align: left;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.7), 0 0 25px rgba(229, 9, 20, 0.1) inset;
+}
+
+.tagline-white {
+  display: block;
+  font-family: var(--font-display);
+  font-size: 1.15rem;
+  font-weight: 600;
+  color: #ffffff;
+  letter-spacing: 2px;
+  line-height: 1.4;
+  margin-bottom: 0.35rem;
+}
+
+.tagline-red {
+  display: block;
+  font-family: var(--font-display);
+  font-size: 1.35rem;
+  font-weight: 800;
+  color: var(--crimson-bright);
+  letter-spacing: 2.5px;
+  line-height: 1.4;
+  text-shadow: 0 0 18px rgba(229, 9, 20, 0.75);
+}
+
+.hero-environmental-meta {
+  display: flex;
+  gap: 1.5rem;
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  color: #64748b;
+  margin-top: 1.5rem;
+  flex-wrap: wrap;
+}
+
+.hero-environmental-meta span {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.indicator-blink {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--crimson-bright);
+  box-shadow: 0 0 8px var(--crimson-bright);
+  animation: redStrobe 1.5s infinite;
+}
+
+/* ==========================================================================
+   4. THE SAFEHOUSE — 6 PROFESSIONAL ROLES (DIVISIONS)
+   ========================================================================== */
+.divisions-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+  margin-top: 2.5rem;
+}
+
+@media (max-width: 1100px) {
+  .divisions-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 700px) {
+  .divisions-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.division-card {
+  background: rgba(10, 11, 16, 0.85);
+  border: 1px solid rgba(229, 9, 20, 0.22);
+  border-radius: var(--radius-sm);
+  padding: 1.75rem;
+  position: relative;
+  transition: transform var(--transition-mid), border-color var(--transition-mid), box-shadow var(--transition-mid);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.division-card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 30px;
+  height: 30px;
+  border-top: 2px solid var(--crimson-bright);
+  border-right: 2px solid var(--crimson-bright);
+  opacity: 0.5;
+  transition: opacity var(--transition-fast);
+}
+
+.division-card:hover {
+  transform: translateY(-5px);
+  border-color: rgba(229, 9, 20, 0.6);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.8), 0 0 25px rgba(229, 9, 20, 0.2);
+}
+
+.division-card:hover::before {
+  opacity: 1;
+}
+
+.division-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 1rem;
+}
+
+.division-role-num {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  color: var(--crimson-bright);
+  letter-spacing: 2px;
+  font-weight: 700;
+}
+
+.division-badge {
+  font-family: var(--font-mono);
+  font-size: 0.65rem;
+  background: rgba(229, 9, 20, 0.15);
+  color: var(--crimson-bright);
+  border: 1px solid rgba(229, 9, 20, 0.3);
+  padding: 0.25rem 0.6rem;
+  border-radius: 2px;
+  letter-spacing: 1px;
+}
+
+.division-title {
+  font-family: var(--font-heading);
+  font-size: 1.35rem;
+  color: #ffffff;
+  letter-spacing: 1.5px;
+  margin-bottom: 0.35rem;
+}
+
+.division-desc {
+  font-size: 0.88rem;
+  color: var(--text-secondary);
+  line-height: 1.6;
+  margin-bottom: 1.25rem;
+  flex-grow: 1;
+}
+
+.division-areas-title {
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  color: #64748b;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  margin-bottom: 0.75rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.06);
+  padding-top: 0.75rem;
+}
+
+.division-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+
+.division-pill {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  background: rgba(18, 20, 28, 0.85);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  color: #cbd5e1;
+  padding: 0.25rem 0.55rem;
+  border-radius: 2px;
+  transition: all var(--transition-fast);
+}
+
+.division-card:hover .division-pill {
+  border-color: rgba(229, 9, 20, 0.3);
+  color: #fff;
+}
+
+/* ==========================================================================
+   5. THE LABORATORY — SKILLS DASHBOARD & ARSENAL
+   ========================================================================== */
+.lab-dashboard-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 1.25rem;
+  margin-top: 2rem;
+}
+
+.skill-dossier-card {
+  background: rgba(9, 10, 15, 0.82);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: var(--radius-sm);
+  padding: 1.4rem;
+  position: relative;
+  transition: all var(--transition-fast);
+}
+
+.skill-dossier-card:hover {
+  border-color: rgba(229, 9, 20, 0.45);
+  transform: translateY(-3px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.8), 0 0 15px rgba(229, 9, 20, 0.12);
+}
+
+.skill-dossier-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.75rem;
+}
+
+.skill-name {
+  font-family: var(--font-heading);
+  font-size: 1.15rem;
+  color: #ffffff;
+  letter-spacing: 1px;
+}
+
+.skill-status-tag {
+  font-family: var(--font-mono);
+  font-size: 0.65rem;
+  padding: 0.2rem 0.5rem;
+  border-radius: 2px;
+  letter-spacing: 1px;
+  font-weight: 700;
+}
+
+.skill-status-tag.active {
+  background: rgba(229, 9, 20, 0.18);
+  border: 1px solid rgba(229, 9, 20, 0.5);
+  color: var(--crimson-bright);
+}
+
+.skill-status-tag.learning {
+  background: rgba(0, 240, 255, 0.12);
+  border: 1px solid rgba(0, 240, 255, 0.35);
+  color: var(--cyan-electric);
+}
+
+.skill-status-tag.foundation {
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  color: #94a3b8;
+}
+
+.skill-desc {
+  font-size: 0.82rem;
+  color: var(--text-secondary);
+  line-height: 1.5;
+  margin-bottom: 0.85rem;
+}
+
+.skill-related-proj {
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  color: #64748b;
+}
+
+.skill-related-proj span {
+  color: var(--crimson-bright);
+}
+
+/* ==========================================================================
+   6. FROM CONCEPT TO CREATION — WORKFLOW PROGRESSION
+   ========================================================================== */
+.workflow-pipeline {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 0.75rem;
+  margin-top: 2rem;
+  position: relative;
+}
+
+@media (max-width: 1024px) {
+  .workflow-pipeline {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+@media (max-width: 650px) {
+  .workflow-pipeline {
+    grid-template-columns: 1fr;
+  }
+}
+
+.workflow-node {
+  background: rgba(10, 11, 16, 0.85);
+  border: 1px solid rgba(229, 9, 20, 0.2);
+  border-radius: var(--radius-sm);
+  padding: 1.25rem 1rem;
+  position: relative;
+  transition: all var(--transition-fast);
+  display: flex;
+  flex-direction: column;
+}
+
+.workflow-node:hover, .workflow-node.active {
+  border-color: var(--crimson-bright);
+  box-shadow: 0 0 20px rgba(229, 9, 20, 0.25);
+  transform: translateY(-4px);
+}
+
+.workflow-step-num {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  font-weight: 800;
+  color: var(--crimson-bright);
+  letter-spacing: 2px;
+  margin-bottom: 0.35rem;
+}
+
+.workflow-step-title {
+  font-family: var(--font-heading);
+  font-size: 1.05rem;
+  color: #ffffff;
+  letter-spacing: 1px;
+  margin-bottom: 0.5rem;
+}
+
+.workflow-step-desc {
+  font-size: 0.78rem;
+  color: var(--text-secondary);
+  line-height: 1.5;
+}
+
+/* ==========================================================================
+   7. WORLDS I WANT TO BUILD & THE NEXT LEVEL
+   ========================================================================== */
+.worlds-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 1.25rem;
+  margin-top: 2rem;
+}
+
+.world-card {
+  background: rgba(12, 13, 19, 0.85);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-left: 3px solid var(--crimson-primary);
+  border-radius: var(--radius-sm);
+  padding: 1.5rem;
+  transition: all var(--transition-fast);
+}
+
+.world-card:hover {
+  border-left-color: var(--crimson-bright);
+  border-color: rgba(229, 9, 20, 0.4);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.8), 0 0 20px rgba(229, 9, 20, 0.15);
+  transform: translateY(-3px);
+}
+
+.world-title {
+  font-family: var(--font-heading);
+  font-size: 1.25rem;
+  color: #ffffff;
+  letter-spacing: 1px;
+  margin-bottom: 0.4rem;
+}
+
+.world-desc {
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+  line-height: 1.6;
+}
+
+.next-level-box {
+  background: rgba(8, 9, 14, 0.9);
+  border: 1px solid rgba(229, 9, 20, 0.3);
+  padding: 2.25rem;
+  margin-top: 2.5rem;
+  border-radius: var(--radius-sm);
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.9), 0 0 25px rgba(229, 9, 20, 0.1) inset;
+}
+
+.next-level-list {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+
+.next-level-item {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  font-family: var(--font-mono);
+  font-size: 0.85rem;
+  color: #cbd5e1;
+  background: rgba(16, 18, 26, 0.6);
+  padding: 0.85rem 1rem;
+  border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.next-level-item::before {
+  content: "▶";
+  color: var(--crimson-bright);
+  font-size: 0.7rem;
+}
+
+/* ==========================================================================
+   8. THE UNDERGROUND GARAGE — 7 SUPERCARS CINEMATIC SHOWROOM
+   ========================================================================== */
+.garage-showcase-hub {
+  background: rgba(6, 7, 10, 0.94);
+  border: 1px solid rgba(229, 9, 20, 0.3);
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.95), 0 0 40px rgba(229, 9, 20, 0.15) inset;
+  border-radius: var(--radius-sm);
+  padding: 2rem;
+  margin-top: 2rem;
+  position: relative;
+}
+
+.supercar-tabs-nav {
+  display: flex;
+  gap: 0.5rem;
+  overflow-x: auto;
+  padding-bottom: 1rem;
+  margin-bottom: 2rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  scrollbar-width: thin;
+  scrollbar-color: var(--crimson-primary) #0a0b10;
+}
+
+.supercar-tab-btn {
+  background: rgba(15, 17, 24, 0.8);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  color: #94a3b8;
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  padding: 0.65rem 1.1rem;
+  cursor: pointer;
+  letter-spacing: 1.5px;
+  white-space: nowrap;
+  transition: all var(--transition-fast);
+  border-radius: 2px;
+}
+
+.supercar-tab-btn:hover {
+  border-color: rgba(229, 9, 20, 0.4);
+  color: #fff;
+}
+
+.supercar-tab-btn.active {
+  background: rgba(229, 9, 20, 0.2);
+  border-color: var(--crimson-bright);
+  color: #fff;
+  box-shadow: 0 0 15px rgba(229, 9, 20, 0.4);
+  font-weight: 700;
+}
+
+.supercar-display-stage {
+  display: grid;
+  grid-template-columns: 1.3fr 1fr;
+  gap: 2.5rem;
+  align-items: center;
+}
+
+@media (max-width: 950px) {
+  .supercar-display-stage {
+    grid-template-columns: 1fr;
+  }
+}
+
+.supercar-media-container {
+  position: relative;
+  border: 1px solid rgba(229, 9, 20, 0.25);
+  background: #030407;
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.9), 0 0 30px rgba(229, 9, 20, 0.1) inset;
+}
+
+.supercar-img {
+  width: 100%;
+  height: auto;
+  display: block;
+  transition: opacity 0.3s ease;
+}
+
+.supercar-actions-bar {
+  display: flex;
+  gap: 0.75rem;
+  margin-top: 1rem;
+  flex-wrap: wrap;
+}
+
+.supercar-intel-pane {
+  display: flex;
+  flex-direction: column;
+}
+
+.supercar-flagship-tag {
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  color: var(--crimson-bright);
+  letter-spacing: 2px;
+  font-weight: 800;
+  margin-bottom: 0.5rem;
+}
+
+.supercar-name {
+  font-family: var(--font-heading);
+  font-size: 2.2rem;
+  color: #ffffff;
+  letter-spacing: 2px;
+  line-height: 1.1;
+  margin-bottom: 0.4rem;
+}
+
+.supercar-variant {
+  font-family: var(--font-mono);
+  font-size: 0.85rem;
+  color: #cbd5e1;
+  letter-spacing: 2px;
+  margin-bottom: 1.25rem;
+}
+
+.supercar-spec-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0.75rem;
+  background: rgba(12, 14, 20, 0.8);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  padding: 1.25rem;
+  border-radius: var(--radius-sm);
+  margin-bottom: 1.25rem;
+}
+
+.spec-cell-label {
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  color: #64748b;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+}
+
+.spec-cell-value {
+  font-family: var(--font-mono);
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: #ffffff;
+}
+
+.spec-cell-value.highlight {
+  color: var(--crimson-bright);
+}
+
+.supercar-mods-desc {
+  font-size: 0.88rem;
+  color: var(--text-secondary);
+  line-height: 1.6;
+  margin-bottom: 1rem;
+}
+
+.garage-disclaimer {
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  color: #64748b;
+  border-top: 1px solid rgba(255, 255, 255, 0.06);
+  padding-top: 1rem;
+  margin-top: 1.5rem;
+}
+
+/* ==========================================================================
+   9. THE SOUND LAB — BEYOND THE VISUALS (STUDIO & AUDIO SUITE)
+   ========================================================================== */
+.sound-lab-studio {
+  background: rgba(6, 7, 10, 0.92);
+  border: 1px solid rgba(229, 9, 20, 0.28);
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.95), 0 0 35px rgba(229, 9, 20, 0.12) inset;
+  border-radius: var(--radius-sm);
+  padding: 2.25rem;
+  margin-top: 2rem;
+}
+
+.sound-roles-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+  margin-bottom: 2.5rem;
+}
+
+@media (max-width: 900px) {
+  .sound-roles-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.sound-role-card {
+  background: rgba(12, 14, 20, 0.85);
+  border: 1px solid rgba(229, 9, 20, 0.22);
+  border-radius: var(--radius-sm);
+  padding: 1.75rem;
+  transition: all var(--transition-fast);
+}
+
+.sound-role-card:hover {
+  border-color: rgba(229, 9, 20, 0.55);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.8), 0 0 20px rgba(229, 9, 20, 0.2);
+  transform: translateY(-4px);
+}
+
+.sound-role-title {
+  font-family: var(--font-heading);
+  font-size: 1.35rem;
+  color: #ffffff;
+  letter-spacing: 1.5px;
+  margin-bottom: 0.4rem;
+}
+
+.sound-role-sub {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  color: var(--crimson-bright);
+  letter-spacing: 1.5px;
+  margin-bottom: 1rem;
+}
+
+.sound-console-deck {
+  background: rgba(10, 11, 16, 0.9);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  padding: 1.75rem;
+  border-radius: var(--radius-sm);
+  margin-top: 1.5rem;
+}
+
+.console-meter-row {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+  margin-bottom: 1.5rem;
+}
+
+.vu-meter-bar {
+  display: flex;
+  gap: 3px;
+  align-items: flex-end;
+  height: 36px;
+  background: #030407;
+  padding: 4px;
+  border: 1px solid #1a1e2b;
+}
+
+.vu-segment {
+  width: 6px;
+  height: 100%;
+  background: #111;
+  transition: background 0.1s ease;
+}
+
+.vu-segment.active-green { background: #10b981; }
+.vu-segment.active-amber { background: #f59e0b; }
+.vu-segment.active-red { background: #ef4444; }
+
+.waveform-canvas-box {
+  background: #040508;
+  border: 1px solid rgba(229, 9, 20, 0.3);
+  height: 90px;
+  width: 100%;
+  margin-bottom: 1.5rem;
+  position: relative;
+  overflow: hidden;
+}
+
+#sound-lab-waveform {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.stem-slots-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+
+.stem-slot-card {
+  background: rgba(15, 17, 24, 0.7);
+  border: 1px dashed rgba(229, 9, 20, 0.3);
+  padding: 1rem;
+  border-radius: var(--radius-sm);
+  text-align: center;
+}
+
+.stem-slot-card:hover {
+  border-color: var(--crimson-bright);
+}
+
+.stem-slot-title {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  color: #cbd5e1;
+  font-weight: 700;
+  margin-bottom: 0.35rem;
+}
+
+.stem-slot-hint {
+  font-size: 0.7rem;
+  color: #64748b;
+}
+
+/* ==========================================================================
+   10. COMMUNICATION ROOM & FOOTER SIGNATURE
+   ========================================================================== */
+.contact-emergency-terminal {
+  background: rgba(6, 7, 10, 0.95);
+  border: 1px solid rgba(229, 9, 20, 0.4);
+  box-shadow: 0 15px 50px rgba(0, 0, 0, 0.9), 0 0 30px rgba(229, 9, 20, 0.15) inset;
+  border-radius: var(--radius-sm);
+  padding: 2.25rem;
+}
+
+.terminal-header-strip {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid rgba(229, 9, 20, 0.3);
+  padding-bottom: 1rem;
+  margin-bottom: 1.5rem;
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+}
+
+.terminal-status-ok {
+  color: #10b981;
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.github-official-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+  background: rgba(18, 20, 28, 0.85);
+  border: 1px solid rgba(229, 9, 20, 0.35);
+  padding: 0.75rem 1.25rem;
+  border-radius: var(--radius-sm);
+  color: #fff;
+  text-decoration: none;
+  font-family: var(--font-mono);
+  font-size: 0.85rem;
+  letter-spacing: 1.5px;
+  transition: all var(--transition-fast);
+  margin-top: 1rem;
+}
+
+.github-official-badge:hover {
+  background: rgba(229, 9, 20, 0.2);
+  border-color: var(--crimson-bright);
+  box-shadow: 0 0 20px rgba(229, 9, 20, 0.4);
+  transform: translateY(-2px);
+}
+
+.footer-brand-signature {
+  text-align: center;
+  padding: 2rem 1.5rem;
+  border-top: 1px solid rgba(229, 9, 20, 0.2);
+  margin-top: 2rem;
+}
+
+/* ==========================================================================
+   CINEMATIC HERO BACKDROP & SHOWROOM TRANSITIONS SUITE
+   ========================================================================== */
+
+/* --- Hero Cinematic Backdrop with Crossfade & Ken Burns Zoom --- */
+.hero-cinematic-backdrop {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  z-index: 1;
+  pointer-events: none;
+}
+
+.hero-bg-slide {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-size: cover;
+  background-position: center;
+  opacity: 0;
+  transform: scale(1.08);
+  transition: opacity 2s cubic-bezier(0.16, 1, 0.3, 1), transform 12s ease-out;
+  filter: contrast(1.2) brightness(0.45) saturate(1.15);
+}
+
+.hero-bg-slide.active {
+  opacity: 0.65;
+  transform: scale(1);
+}
+
+.hero-bg-slide.slide-1 {
+  background-image: url('../images/bg-blood-eclipse-portal.jpg');
+}
+
+.hero-bg-slide.slide-2 {
+  background-image: url('../images/bg-gothic-cathedral-moon.jpg');
+}
+
+.hero-backdrop-vignette {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: radial-gradient(circle at center, rgba(6, 7, 10, 0.25) 0%, rgba(2, 2, 4, 0.85) 70%, #020204 100%),
+              linear-gradient(180deg, rgba(2, 2, 4, 0.7) 0%, transparent 40%, rgba(2, 2, 4, 0.95) 100%);
+  z-index: 2;
+}
+
+/* Ensure canvas and hero content stay layered above backdrop */
+#hero-canvas {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 3;
+  pointer-events: none;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 4;
+}
+
+/* --- Underground Garage Viewport & Transitions --- */
+.supercar-viewport-stage {
+  position: relative;
+  border: 1px solid rgba(229, 9, 20, 0.35);
+  background: #020306;
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.95), 0 0 35px rgba(229, 9, 20, 0.15) inset;
+}
+
+.supercar-img-wrapper {
+  position: relative;
+  width: 100%;
+  height: 380px;
+  background: #040508;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+@media (max-width: 768px) {
+  .supercar-img-wrapper {
+    height: 260px;
+  }
+}
+
+.supercar-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: opacity 0.45s cubic-bezier(0.16, 1, 0.3, 1), transform 8s ease-out;
+  filter: contrast(1.18) brightness(0.92) saturate(1.1);
+  transform: scale(1);
+}
+
+.supercar-img.zooming {
+  transform: scale(1.045);
+}
+
+.supercar-img.transitioning {
+  opacity: 0.15;
+  filter: contrast(1.4) brightness(1.3) hue-rotate(15deg);
+}
+
+/* Glitch Slice Flash Effect on Switch */
+.glitch-flash-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(229, 9, 20, 0.28);
+  mix-blend-mode: color-dodge;
+  opacity: 0;
+  pointer-events: none;
+  z-index: 6;
+}
+
+.glitch-flash-overlay.active {
+  animation: redlineGlitchFlash 0.3s ease-out forwards;
+}
+
+@keyframes redlineGlitchFlash {
+  0% { opacity: 0.8; transform: translateX(-5px); }
+  25% { opacity: 0.4; transform: translateX(5px); }
+  50% { opacity: 0.6; transform: translateX(-2px); }
+  100% { opacity: 0; transform: translateX(0); }
+}
+
+/* Scanline Sweep Animation */
+.scanline-sweep {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 4px;
+  background: linear-gradient(90deg, transparent, #ff1744, transparent);
+  box-shadow: 0 0 12px #ff1744;
+  opacity: 0;
+  z-index: 7;
+  pointer-events: none;
+}
+
+.scanline-sweep.sweeping {
+  opacity: 0.9;
+  animation: scanlineSweepDown 0.6s linear forwards;
+}
+
+@keyframes scanlineSweepDown {
+  0% { top: 0%; opacity: 1; }
+  100% { top: 100%; opacity: 0; }
+}
+
+/* Wet Floor Inverted Reflection */
+.showroom-floor-reflection {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 35%;
+  background: linear-gradient(0deg, rgba(4, 5, 8, 0.9) 0%, rgba(229, 9, 20, 0.1) 40%, transparent 100%);
+  pointer-events: none;
+  z-index: 5;
+}
+
+/* Showroom Arrow Buttons */
+.showroom-arrow-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 44px;
+  height: 44px;
+  background: rgba(8, 9, 14, 0.75);
+  border: 1px solid rgba(229, 9, 20, 0.4);
+  color: #fff;
+  font-size: 1.2rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  z-index: 10;
+  backdrop-filter: blur(8px);
+  transition: all var(--transition-fast);
+  border-radius: var(--radius-sm);
+}
+
+.showroom-arrow-btn:hover {
+  background: rgba(229, 9, 20, 0.25);
+  border-color: var(--crimson-bright);
+  color: var(--crimson-bright);
+  box-shadow: 0 0 15px rgba(229, 9, 20, 0.4);
+  transform: translateY(-50%) scale(1.08);
+}
+
+.showroom-arrow-btn.prev {
+  left: 1rem;
+}
+
+.showroom-arrow-btn.next {
+  right: 1rem;
+}
+
+/* Auto-Tour Control Bar & Progress */
+.showroom-tour-bar {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.75rem 1rem;
+  background: rgba(6, 7, 10, 0.95);
+  border-bottom: 1px solid rgba(229, 9, 20, 0.25);
+}
+
+.tour-progress-track {
+  flex-grow: 1;
+  height: 4px;
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 2px;
+  overflow: hidden;
+  position: relative;
+}
+
+.tour-progress-fill {
+  height: 100%;
+  width: 0%;
+  background: linear-gradient(90deg, var(--crimson-primary), var(--crimson-bright));
+  box-shadow: 0 0 8px var(--crimson-bright);
+  transition: width 0.1s linear;
+}
+
+/* Telemetry Number Reveal Flash */
+@keyframes specPulse {
+  0% { transform: translateY(3px); opacity: 0.4; color: var(--crimson-bright); }
+  100% { transform: translateY(0); opacity: 1; color: #ffffff; }
+}
+
+.spec-cell-value.updating {
+  animation: specPulse 0.35s ease-out;
+}
+
+/* ==========================================================================
+   AUDIO-REACTIVE AMBIENT LIGHTING & MULTI-THEME PLAYER SUITE
+   ========================================================================== */
+
+/* --- Fullscreen Audio-Reactive Ambient Lighting Halo --- */
+.ambient-lighting-halo {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  pointer-events: none;
+  z-index: 997;
+  opacity: 0.85;
+  transition: opacity 0.2s ease, box-shadow 0.1s ease;
+  box-shadow: inset 0 0 90px var(--ambient-color-glow, rgba(229, 9, 20, 0.4)),
+              inset 0 0 160px var(--ambient-color-dark, rgba(136, 8, 17, 0.25));
+}
+
+.ambient-lighting-halo.breathing {
+  animation: ambientBreathing 3.5s ease-in-out infinite;
+}
+
+@keyframes ambientBreathing {
+  0%, 100% {
+    opacity: 0.45;
+    box-shadow: inset 0 0 60px var(--ambient-color-glow, rgba(229, 9, 20, 0.3)),
+                inset 0 0 120px var(--ambient-color-dark, rgba(136, 8, 17, 0.15));
+  }
+  50% {
+    opacity: 0.95;
+    box-shadow: inset 0 0 110px var(--ambient-color-glow, rgba(229, 9, 20, 0.65)),
+                inset 0 0 200px var(--ambient-color-dark, rgba(136, 8, 17, 0.4));
+  }
+}
+
+.ambient-lighting-halo.static-glow {
+  opacity: 0.8;
+  box-shadow: inset 0 0 90px var(--ambient-color-glow, rgba(229, 9, 20, 0.45)),
+              inset 0 0 160px var(--ambient-color-dark, rgba(136, 8, 17, 0.3));
+}
+
+.ambient-lighting-halo.off {
+  opacity: 0 !important;
+}
+
+/* --- Floating Multi-Track Player Layout --- */
+.floating-soundtrack-bar {
+  position: fixed;
+  bottom: 1.5rem;
+  right: 1.5rem;
+  z-index: 995;
+  background: rgba(6, 7, 10, 0.95);
+  backdrop-filter: blur(16px);
+  border: 1px solid var(--border-crimson);
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.92), 0 0 20px rgba(229, 9, 20, 0.2) inset;
+  border-radius: var(--radius-sm);
+  padding: 0.75rem 1.25rem;
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+  max-width: 580px;
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.floating-soundtrack-bar .soundtrack-info {
+  display: flex;
+  flex-direction: column;
+  min-width: 170px;
+  flex-grow: 1;
+}
+
+.floating-soundtrack-bar .soundtrack-title {
+  font-family: var(--font-heading);
+  font-size: 0.92rem;
+  color: #fff;
+  letter-spacing: 1px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 220px;
+}
+
+.floating-soundtrack-bar .soundtrack-artist {
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  color: var(--crimson-bright);
+  letter-spacing: 0.5px;
+  margin-bottom: 4px;
+}
+
+.player-btn-group {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.btn-player-step {
+  background: rgba(18, 20, 28, 0.85);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  color: #cbd5e1;
+  width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  border-radius: 2px;
+  font-size: 0.75rem;
+  transition: all var(--transition-fast);
+}
+
+.btn-player-step:hover {
+  border-color: var(--crimson-bright);
+  color: #fff;
+  background: rgba(229, 9, 20, 0.2);
+}
+
+.btn-hud-drawer-toggle {
+  background: rgba(229, 9, 20, 0.15);
+  border: 1px solid rgba(229, 9, 20, 0.4);
+  color: #fff;
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  padding: 0.45rem 0.75rem;
+  letter-spacing: 1px;
+  cursor: pointer;
+  border-radius: 2px;
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  transition: all var(--transition-fast);
+}
+
+.btn-hud-drawer-toggle:hover, .btn-hud-drawer-toggle.active {
+  background: var(--crimson-primary);
+  border-color: var(--crimson-bright);
+  box-shadow: 0 0 15px rgba(229, 9, 20, 0.5);
+}
+
+/* --- Tactical Theme & Ambient Lighting Drawer --- */
+.ambient-theme-drawer {
+  position: fixed;
+  bottom: 5.5rem;
+  right: 1.5rem;
+  width: 440px;
+  max-width: calc(100vw - 3rem);
+  max-height: 520px;
+  background: rgba(6, 7, 10, 0.97);
+  border: 1px solid rgba(229, 9, 20, 0.45);
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.98), 0 0 35px rgba(229, 9, 20, 0.18) inset;
+  border-radius: var(--radius-sm);
+  z-index: 996;
+  backdrop-filter: blur(20px);
+  padding: 1.25rem;
+  overflow-y: auto;
+  opacity: 0;
+  transform: translateY(20px) scale(0.98);
+  pointer-events: none;
+  transition: opacity 0.3s cubic-bezier(0.16, 1, 0.3, 1), transform 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.ambient-theme-drawer.open {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+  pointer-events: auto;
+}
+
+.drawer-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid rgba(229, 9, 20, 0.3);
+  padding-bottom: 0.75rem;
+  margin-bottom: 1rem;
+}
+
+.drawer-title {
+  font-family: var(--font-heading);
+  font-size: 1.15rem;
+  color: #fff;
+  letter-spacing: 1.5px;
+}
+
+.drawer-nav-tabs {
+  display: flex;
+  gap: 0.4rem;
+  margin-bottom: 1rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  padding-bottom: 0.5rem;
+}
+
+.drawer-tab-btn {
+  background: transparent;
+  border: none;
+  color: #94a3b8;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 1px;
+  padding: 0.35rem 0.65rem;
+  cursor: pointer;
+  border-radius: 2px;
+  transition: all var(--transition-fast);
+}
+
+.drawer-tab-btn.active {
+  background: rgba(229, 9, 20, 0.2);
+  color: #fff;
+  font-weight: 700;
+  border: 1px solid rgba(229, 9, 20, 0.4);
+}
+
+/* Playlist Panel */
+.playlist-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.playlist-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: rgba(14, 16, 22, 0.8);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  padding: 0.65rem 0.85rem;
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  transition: all var(--transition-fast);
+}
+
+.playlist-item:hover {
+  background: rgba(229, 9, 20, 0.15);
+  border-color: rgba(229, 9, 20, 0.4);
+  transform: translateX(3px);
+}
+
+.playlist-item.active {
+  background: rgba(229, 9, 20, 0.22);
+  border-color: var(--crimson-bright);
+  box-shadow: 0 0 12px rgba(229, 9, 20, 0.3);
+}
+
+.playlist-item-meta {
+  display: flex;
+  flex-direction: column;
+}
+
+.playlist-item-title {
+  font-family: var(--font-heading);
+  font-size: 0.88rem;
+  color: #fff;
+  letter-spacing: 0.8px;
+}
+
+.playlist-item-artist {
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  color: #94a3b8;
+}
+
+.playlist-item-badge {
+  font-family: var(--font-mono);
+  font-size: 0.62rem;
+  color: var(--crimson-bright);
+  background: rgba(229, 9, 20, 0.15);
+  border: 1px solid rgba(229, 9, 20, 0.3);
+  padding: 0.2rem 0.45rem;
+  border-radius: 2px;
+}
+
+/* Theme Switcher Panel */
+.theme-options-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0.65rem;
+}
+
+.theme-card-btn {
+  background: rgba(14, 16, 22, 0.8);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: var(--radius-sm);
+  padding: 0.75rem;
+  text-align: left;
+  cursor: pointer;
+  transition: all var(--transition-fast);
+}
+
+.theme-card-btn:hover {
+  border-color: rgba(229, 9, 20, 0.5);
+  transform: translateY(-2px);
+}
+
+.theme-card-btn.active {
+  background: rgba(229, 9, 20, 0.2);
+  border-color: var(--crimson-bright);
+  box-shadow: 0 0 15px rgba(229, 9, 20, 0.35);
+}
+
+.theme-card-title {
+  font-family: var(--font-heading);
+  font-size: 0.85rem;
+  color: #fff;
+  margin-bottom: 0.2rem;
+}
+
+.theme-card-desc {
+  font-family: var(--font-mono);
+  font-size: 0.65rem;
+  color: #94a3b8;
+}
+
+/* Ambient Lighting Controls Panel */
+.ambient-controls-box {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.ambient-mode-row {
+  display: flex;
+  gap: 0.4rem;
+}
+
+.ambient-mode-btn {
+  flex: 1;
+  background: rgba(16, 18, 26, 0.85);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  color: #cbd5e1;
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  padding: 0.5rem 0.2rem;
+  text-align: center;
+  cursor: pointer;
+  border-radius: 2px;
+  transition: all var(--transition-fast);
+}
+
+.ambient-mode-btn:hover {
+  border-color: rgba(229, 9, 20, 0.4);
+  color: #fff;
+}
+
+.ambient-mode-btn.active {
+  background: rgba(229, 9, 20, 0.22);
+  border-color: var(--crimson-bright);
+  color: #fff;
+  font-weight: 700;
+  box-shadow: 0 0 10px rgba(229, 9, 20, 0.35);
+}
+
+.ambient-color-swatches {
+  display: flex;
+  gap: 0.6rem;
+  align-items: center;
+}
+
+.ambient-swatch {
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  cursor: pointer;
+  border: 2px solid transparent;
+  transition: transform var(--transition-fast), border-color var(--transition-fast);
+}
+
+.ambient-swatch:hover {
+  transform: scale(1.15);
+}
+
+.ambient-swatch.active {
+  border-color: #ffffff;
+  transform: scale(1.2);
+  box-shadow: 0 0 10px var(--ambient-color-glow);
+}
+
+.ambient-slider-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.ambient-slider-label {
+  display: flex;
+  justify-content: space-between;
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  color: #94a3b8;
+}
+
+/* Theme Color Override Presets */
+body.theme-urban-noir {
+  --crimson-primary: #f59e0b;
+  --crimson-bright: #fbbf24;
+  --crimson-glow: rgba(245, 158, 11, 0.45);
+  --border-crimson: rgba(245, 158, 11, 0.4);
+  --ambient-color-glow: rgba(245, 158, 11, 0.45);
+  --ambient-color-dark: rgba(180, 83, 9, 0.25);
+}
+
+body.theme-cyberpunk {
+  --crimson-primary: #00f0ff;
+  --crimson-bright: #38bdf8;
+  --crimson-glow: rgba(0, 240, 255, 0.45);
+  --border-crimson: rgba(0, 240, 255, 0.4);
+  --ambient-color-glow: rgba(0, 240, 255, 0.45);
+  --ambient-color-dark: rgba(14, 165, 233, 0.25);
+}
+
+body.theme-underground-touge {
+  --crimson-primary: #ef4444;
+  --crimson-bright: #ff3366;
+  --crimson-glow: rgba(239, 68, 68, 0.5);
+  --border-crimson: rgba(239, 68, 68, 0.45);
+  --ambient-color-glow: rgba(239, 68, 68, 0.5);
+  --ambient-color-dark: rgba(153, 27, 27, 0.3);
+}
+
+body.theme-gothic-requiem {
+  --crimson-primary: #818cf8;
+  --crimson-bright: #a5b4fc;
+  --crimson-glow: rgba(129, 140, 248, 0.45);
+  --border-crimson: rgba(129, 140, 248, 0.4);
+  --ambient-color-glow: rgba(129, 140, 248, 0.45);
+  --ambient-color-dark: rgba(49, 46, 129, 0.3);
+}

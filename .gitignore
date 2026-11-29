@@ -1,0 +1,8 @@
+# Ignore external / non-portfolio materials
+handson-ml3/
+handson-ml3-*
+
+# OS / temporary files
+.DS_Store
+*.tmp
+*.log

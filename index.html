@@ -3,14 +3,14 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>NAKSHATRA ATISH MESHRAM — Dark Cinematic Digital Identity</title>
-  <meta name="description" content="Personal digital universe of Nakshatra Atish Meshram — Underground Guitarist, Vocalist, Dark Sketch Artist, Gamer, and Aspiring Game Developer.">
-  <meta name="keywords" content="Nakshatra Meshram, Portfolio, Guitarist, Game Developer, Dark Art, Cyberpunk, NFS, Formula 1, Car Builds">
+  <title>PROJECT REDLINE — Dark Cinematic Survival Horror &amp; Developer Portfolio</title>
+  <meta name="description" content="PROJECT REDLINE: Official portfolio of Nakshatra Atish Meshram — Aspiring Game Developer, Backend Developer, QA Tester, 3D Environment Builder, Guitarist, and Sound Designer.">
+  <meta name="keywords" content="Nakshatra Atish Meshram, Project Redline, Game Developer, Survival Horror, Backend, Unreal Engine 5, 3D World Builder, JDM, Supercars, Guitarist">
   <meta name="author" content="Nakshatra Atish Meshram">
 
   <!-- Open Graph Metadata -->
-  <meta property="og:title" content="NAKSHATRA ATISH MESHRAM — Dark Cinematic Digital Identity">
-  <meta property="og:description" content="Music in my veins. Horsepower in my head. Worlds in my mind. Explore the interactive portfolio.">
+  <meta property="og:title" content="PROJECT REDLINE — Nakshatra Atish Meshram">
+  <meta property="og:description" content="I DON'T JUST EXPLORE WORLDS. I BUILD THE SYSTEMS THAT BRING THEM TO LIFE.">
   <meta property="og:type" content="website">
 
   <!-- Stylesheet -->
@@ -19,14 +19,51 @@
 </head>
 <body>
 
+  <!-- ========================================================================
+       2. OPENING SEQUENCE — SURVIVE THE SYSTEM
+       ======================================================================== -->
+  <div id="opening-sequence" role="dialog" aria-modal="true" aria-label="System Boot Protocol">
+    <button class="skip-intro-btn" id="skip-boot-btn" aria-label="Skip introductory boot sequence">
+      [ SKIP SYSTEM BOOT &gt;&gt; ]
+    </button>
+    <div class="opening-faint-light"></div>
+    
+    <div class="opening-terminal-box">
+      <div class="biohazard-stripe"></div>
+      <div class="opening-boot-lines" id="boot-terminal-log">
+        <div class="boot-line" data-step="1">&gt; SYSTEM STANDBY... CHECKING HARDWARE REGISTERS</div>
+        <div class="boot-line" data-step="2">&gt; CONNECTION ESTABLISHED... SECURE ENCLAVE 0x8F90</div>
+        <div class="boot-line warning" data-step="3">&gt; WARNING: UNKNOWN ENVIRONMENT DETECTED // ATMOSPHERE DEGRADATION</div>
+        <div class="boot-line" data-step="4">&gt; INITIALIZING PROJECT REDLINE SUBSYSTEMS...</div>
+      </div>
+
+      <div class="opening-title-container" id="boot-title-container">
+        <div class="division-role-num" style="letter-spacing: 4px; margin-bottom: 0.5rem;">CORE // SURVIVAL PROTOCOL</div>
+        <h1 class="opening-hero-title glitch-text" data-text="PROJECT REDLINE">PROJECT REDLINE</h1>
+        <div class="opening-hero-subtitle">ENTER AT YOUR OWN RISK.</div>
+
+        <div class="opening-action-row">
+          <button class="btn btn-primary" id="btn-enter-system">
+            <span>ENTER SYSTEM</span>
+            <span aria-hidden="true">&rarr;</span>
+          </button>
+        </div>
+      </div>
+      <div class="biohazard-stripe"></div>
+    </div>
+  </div>
+
   <!-- Custom Gritty Cursor -->
   <div class="custom-cursor" aria-hidden="true"></div>
   <div class="custom-cursor-dot" aria-hidden="true"></div>
 
-  <!-- Screen Atmospheric Overlays -->
+  <!-- Screen Atmospheric Overlays (Survival Horror First) -->
   <div class="crt-scanlines" aria-hidden="true"></div>
   <div class="film-grain" aria-hidden="true"></div>
   <div class="vignette-overlay" aria-hidden="true"></div>
+
+  <!-- Real-Time Audio-Reactive Ambient Red Lighting Halo -->
+  <div id="ambient-lighting-halo" class="ambient-lighting-halo" aria-hidden="true"></div>
 
   <!-- Hidden HTML5 Audio Element for Background Music -->
   <audio id="bg-audio" preload="auto" loop>
@@ -38,34 +75,32 @@
        Site Header / Navigation Bar & Audio HUD
        ======================================================================== -->
   <header class="site-header">
-    <a href="#hero" class="brand-wrapper" aria-label="Nakshatra Atish Meshram Home">
-      <div class="brand-mark">NM</div>
+    <a href="#hero" class="brand-wrapper" aria-label="PROJECT REDLINE Home">
+      <div class="brand-mark">PR</div>
       <div class="brand-text">
-        <span class="brand-title">NAKSHATRA</span>
-        <span class="brand-sub">CORE // 084</span>
+        <span class="brand-title">PROJECT REDLINE</span>
+        <span class="brand-sub">NAKSHATRA MESHRAM // 084</span>
       </div>
     </a>
 
-    <!-- Main Navigation Menu -->
+    <!-- Main Navigation Menu Across Narrative Locations -->
     <nav aria-label="Main Navigation">
       <ul class="nav-menu">
         <li><a href="#hero" class="nav-link active">HOME</a></li>
-        <li><a href="#about" class="nav-link">ABOUT</a></li>
-        <li><a href="#music" class="nav-link">MUSIC</a></li>
-        <li><a href="#soundtrack" class="nav-link">SOUNDTRACK</a></li>
-        <li><a href="#art" class="nav-link">ART</a></li>
-        <li><a href="#gaming" class="nav-link">GAMING</a></li>
-        <li><a href="#gamedev" class="nav-link">DEV</a></li>
-        <li><a href="#race-weekend" class="nav-link">F1</a></li>
+        <li><a href="#about" class="nav-link">SAFEHOUSE</a></li>
+        <li><a href="#skills" class="nav-link">LABORATORY</a></li>
+        <li><a href="#gamedev" class="nav-link">ARCHIVE</a></li>
         <li><a href="#the-garage" class="nav-link">GARAGE</a></li>
-        <li><a href="#contact" class="nav-link highlight">CONTACT</a></li>
+        <li><a href="#sound-lab" class="nav-link">SOUND LAB</a></li>
+        <li><a href="#gaming" class="nav-link">INTEL</a></li>
+        <li><a href="#contact" class="nav-link highlight">TRANSMIT</a></li>
       </ul>
     </nav>
 
     <!-- Header Actions & Audio HUD -->
     <div class="header-actions">
-      <button class="audio-hud-btn" id="header-audio-toggle" title="Toggle Midnight City Soundtrack">
-        <span class="hud-icon">▶</span>
+      <button class="audio-hud-btn" id="header-audio-toggle" title="Toggle Ambient Audio (Opt-In)">
+        <span class="hud-icon">&#9654;</span>
         <span class="hud-label">AUDIO: MUTED</span>
         <div class="audio-equalizer" aria-hidden="true">
           <span class="eq-bar"></span>
@@ -83,68 +118,181 @@
     </div>
   </header>
 
-  <!-- ========================================================================
-       Persistent Floating Soundtrack Player (Bottom Right)
-       ======================================================================== -->
-  <aside class="floating-soundtrack-bar" aria-label="Soundtrack Player">
-    <div class="soundtrack-disc" title="M83 - Midnight City Vinyl"></div>
+  <!-- Persistent Floating Multi-Track Audio Engine & Ambient HUD (Bottom Right) -->
+  <aside class="floating-soundtrack-bar" aria-label="Audio Engine HUD">
+    <div class="soundtrack-disc" id="player-disc" title="Audio Visualizer Core"></div>
+    
     <div class="soundtrack-info">
-      <span class="soundtrack-title">Midnight City [Night Drive]</span>
-      <span class="soundtrack-artist">M83 // SYNTHWAVE MIX</span>
+      <span class="soundtrack-title" id="hud-audio-title">The Last of Us [Theme]</span>
+      <span class="soundtrack-artist" id="hud-audio-artist">Gustavo Santaolalla // Survival Horror</span>
       <div class="playback-bar">
         <input type="range" class="timeline-slider" id="audio-timeline" min="0" max="100" value="0" aria-label="Audio timeline">
-        <span id="audio-time">0:00 / 0:36</span>
+        <span id="audio-time">0:00 / 0:00</span>
       </div>
     </div>
-    <div class="soundtrack-controls">
-      <canvas class="canvas-visualizer" width="60" height="20" aria-hidden="true"></canvas>
-      <button class="btn-sound-ctrl" id="floating-play-btn" title="Play / Pause Audio">▶</button>
+
+    <!-- Playback Step Controls & Theme / Ambient FX Toggle -->
+    <div class="player-btn-group">
+      <button class="btn-player-step" id="btn-player-prev" title="Previous Track">&#9198;</button>
+      <button class="btn-sound-ctrl" id="floating-play-btn" title="Play / Pause Audio">&#9654;</button>
+      <button class="btn-player-step" id="btn-player-next" title="Next Track">&#9197;</button>
+      <canvas class="canvas-visualizer" width="50" height="20" aria-hidden="true" style="margin: 0 4px;"></canvas>
+      <button class="btn-hud-drawer-toggle" id="btn-toggle-ambient-drawer" title="Open Theme &amp; Ambient Lighting Engine">
+        <span>&#127915; THEME &amp; FX</span>
+      </button>
+    </div>
+  </aside>
+
+  <!-- Tactical Theme & Audio-Reactive Ambient Lighting Drawer -->
+  <aside class="ambient-theme-drawer" id="ambient-theme-drawer" role="dialog" aria-label="Theme &amp; Ambient Lighting Engine">
+    <div class="drawer-header">
+      <span class="classified-tag">HUD CONTROLS</span>
+      <h4 class="drawer-title">THEME &amp; AMBIENT AUDIO FX</h4>
+      <button class="btn-player-step" id="btn-close-ambient-drawer" aria-label="Close Drawer">&times;</button>
+    </div>
+
+    <!-- Drawer Navigation Tabs -->
+    <div class="drawer-nav-tabs">
+      <button class="drawer-tab-btn active" data-drawer-tab="playlist">SOUNDTRACKS (6)</button>
+      <button class="drawer-tab-btn" data-drawer-tab="themes">VISUAL THEMES</button>
+      <button class="drawer-tab-btn" data-drawer-tab="ambient">AMBIENT LIGHTING (RED)</button>
+    </div>
+
+    <!-- Tab 1: Soundtracks Playlist -->
+    <div class="drawer-tab-pane" id="pane-playlist">
+      <div class="playlist-list" id="soundtrack-playlist-container">
+        <!-- Populated dynamically via JS with active states -->
+      </div>
+    </div>
+
+    <!-- Tab 2: Visual Atmospheric Themes -->
+    <div class="drawer-tab-pane" id="pane-themes" style="display: none;">
+      <div class="theme-options-grid">
+        <button class="theme-card-btn active" data-theme="survival-horror">
+          <div class="theme-card-title">SURVIVAL HORROR</div>
+          <div class="theme-card-desc">Blood-Red Strobe &bull; Void Blacks (Default)</div>
+        </button>
+        <button class="theme-card-btn" data-theme="urban-noir">
+          <div class="theme-card-title">URBAN NOIR</div>
+          <div class="theme-card-desc">GTA IV Amber &bull; Rainy Asphalt Streetlights</div>
+        </button>
+        <button class="theme-card-btn" data-theme="cyberpunk">
+          <div class="theme-card-title">CYBERPUNK</div>
+          <div class="theme-card-desc">Electric Cyan &bull; Los Santos Synth</div>
+        </button>
+        <button class="theme-card-btn" data-theme="underground-touge">
+          <div class="theme-card-title">NFS TOUGE</div>
+          <div class="theme-card-desc">Nitro Crimson &bull; Midnight Touge Smoke</div>
+        </button>
+        <button class="theme-card-btn" data-theme="gothic-requiem">
+          <div class="theme-card-title">GOTHIC REQUIEM</div>
+          <div class="theme-card-desc">Expedition 33 Lunar &bull; Silver Requiem</div>
+        </button>
+      </div>
+    </div>
+
+    <!-- Tab 3: Ambient Red Lighting Controls -->
+    <div class="drawer-tab-pane" id="pane-ambient" style="display: none;">
+      <div class="ambient-controls-box">
+        <div>
+          <div class="ambient-slider-label">
+            <span>AMBIENT MODE</span>
+            <span id="ambient-mode-label" style="color: var(--crimson-bright); font-weight: 700;">AUDIO REACTIVE</span>
+          </div>
+          <div class="ambient-mode-row" style="margin-top: 0.5rem;">
+            <button class="ambient-mode-btn active" data-ambient-mode="reactive">AUDIO REACTIVE</button>
+            <button class="ambient-mode-btn" data-ambient-mode="pulse">PULSE</button>
+            <button class="ambient-mode-btn" data-ambient-mode="static">STATIC</button>
+            <button class="ambient-mode-btn" data-ambient-mode="off">OFF</button>
+          </div>
+        </div>
+
+        <div class="ambient-slider-group">
+          <div class="ambient-slider-label">
+            <span>AMBIENT GLOW INTENSITY</span>
+            <span id="ambient-intensity-val">85%</span>
+          </div>
+          <input type="range" id="ambient-intensity-slider" min="10" max="100" value="85" class="timeline-slider">
+        </div>
+
+        <div>
+          <div class="ambient-slider-label" style="margin-bottom: 0.5rem;">
+            <span>AMBIENT LIGHTING HUE</span>
+          </div>
+          <div class="ambient-color-swatches">
+            <div class="ambient-swatch active" data-glow-color="rgba(229, 9, 20, 0.5)" data-dark-color="rgba(136, 8, 17, 0.3)" style="background: #e50914;" title="Blood Red"></div>
+            <div class="ambient-swatch" data-glow-color="rgba(245, 158, 11, 0.5)" data-dark-color="rgba(180, 83, 9, 0.3)" style="background: #f59e0b;" title="Amber Streetlight"></div>
+            <div class="ambient-swatch" data-glow-color="rgba(0, 240, 255, 0.5)" data-dark-color="rgba(14, 165, 233, 0.3)" style="background: #00f0ff;" title="Cyber Cyan"></div>
+            <div class="ambient-swatch" data-glow-color="rgba(129, 140, 248, 0.5)" data-dark-color="rgba(49, 46, 129, 0.3)" style="background: #818cf8;" title="Lunar Indigo"></div>
+          </div>
+        </div>
+
+        <div class="dossier-meta-footer" style="margin-top: 0.5rem; font-size: 0.7rem;">
+          <span>SPECTRUM: 20Hz - 20kHz FAST FOURIER</span>
+          <span style="color: var(--crimson-bright);">BEAT TRACKING: ACTIVE</span>
+        </div>
+      </div>
     </div>
   </aside>
 
   <!-- ========================================================================
-       1. HERO SECTION — The First Impression
+       3. HERO — THE ABANDONED DIGITAL WORLD
        ======================================================================== -->
   <section class="hero-section" id="hero">
+    <!-- Cinematic Backdrop Slides (Blood Eclipse & Gothic Cathedral) -->
+    <div class="hero-cinematic-backdrop" aria-hidden="true">
+      <div class="hero-bg-slide slide-1 active"></div>
+      <div class="hero-bg-slide slide-2"></div>
+      <div class="hero-backdrop-vignette"></div>
+    </div>
     <canvas id="hero-canvas"></canvas>
 
     <div class="hero-content">
       <div class="hero-classified-bar">
-        <span>ID: NM-084</span>
-        <span>LOCATION: UNDERGROUND PROTOCOL</span>
-        <span class="status-live">● SYS.STATUS: ONLINE</span>
+        <span>SYS.ID: PR-084</span>
+        <span>ZONE: MIDNIGHT SECTOR 04</span>
+        <span class="status-live"><span class="indicator-blink"></span> SYS.STATUS: SURVIVAL PROTOCOL ACTIVE</span>
       </div>
 
       <div class="hero-name-container">
-        <h1 class="hero-name glitch-text" data-text="NAKSHATRA ATISH MESHRAM">
-          <span class="first-name">NAKSHATRA</span>
-          <span class="last-name">ATISH MESHRAM</span>
+        <h1 class="hero-name glitch-text" data-text="IN A WORLD OF CHAOS, I CREATE.">
+          IN A WORLD OF CHAOS, I CREATE.
         </h1>
       </div>
 
       <div class="identity-statement">
-        <span class="highlight-word">GUITARIST</span>. 
-        <span class="highlight-word">SINGER</span>. 
-        <span class="highlight-word">ARTIST</span>. 
-        <span class="highlight-word">GAMER</span>. 
-        <span class="highlight-word">GAME DEVELOPER</span>.
+        <span class="highlight-word">ASPIRING GAME DEVELOPER</span> &bull; 
+        <span class="highlight-word">COMPUTER SCIENCE STUDENT</span> &bull; 
+        <span class="highlight-word">DIGITAL WORLD BUILDER</span>
       </div>
 
-      <p class="hero-tagline">
-        "Creating sounds, sketching worlds, and building experiences. Somewhere between six strings, four wheels, and infinite worlds."
+      <!-- OFFICIAL BRAND TAGLINE — PROJECT REDLINE -->
+      <div class="hero-official-tagline">
+        <span class="tagline-white">"I DON'T JUST EXPLORE WORLDS.</span>
+        <span class="tagline-red">I BUILD THE SYSTEMS THAT BRING THEM TO LIFE."</span>
+      </div>
+
+      <p class="hero-tagline" style="max-width: 750px;">
+        Exploring code, building experiences and creating worlds inspired by the unknown. Between dark corridors, roaring V12 engines, and atmospheric soundscapes.
       </p>
 
       <div class="hero-cta-group">
         <a href="#about" class="btn btn-primary">
-          <span>EXPLORE MY WORLD</span>
-          <span aria-hidden="true">→</span>
+          <span>ENTER MY WORLD</span>
+          <span aria-hidden="true">&rarr;</span>
         </a>
-        <a href="#art" class="btn btn-outline">
-          <span>VIEW MY WORK</span>
+        <a href="#gamedev" class="btn btn-outline">
+          <span>EXPLORE PROJECTS</span>
         </a>
-        <button class="btn btn-cyan btn-play-soundtrack" id="hero-play-midnight">
-          <span>INITIALIZE SOUNDTRACK [▶]</span>
-        </button>
+        <a href="assets/resume.pdf" download="Nakshatra_Meshram_Resume.pdf" class="btn btn-cyan" style="border-color: var(--crimson-bright); color: #fff;">
+          <span>DOWNLOAD RESUME [PDF]</span>
+        </a>
+      </div>
+
+      <div class="hero-environmental-meta">
+        <span><span class="indicator-blink"></span> EMERGENCY LIGHTING: ON</span>
+        <span>VOLUMETRIC FOG DENSITY: 88%</span>
+        <span>ATMOSPHERE: 50% SURVIVAL HORROR // 25% CYBERPUNK // 15% AUTOMOTIVE // 10% DEV CORE</span>
       </div>
 
       <div class="hero-hud-footer">
@@ -152,618 +300,469 @@
           <span>PRIMARY FREQ: 105 BPM (B MINOR)</span>
         </div>
         <a href="#about" class="scroll-indicator">
-          <span>SCROLL DOWN</span>
-          <span class="scroll-arrow" aria-hidden="true">▼</span>
+          <span>DESCEND TO SAFEHOUSE</span>
+          <span class="scroll-arrow" aria-hidden="true">&#9660;</span>
         </a>
         <div>
-          <span>EST. LATENCY: 12ms // NIGHT MODE</span>
+          <span>GITHUB: NKR7890 // VERIFIED</span>
         </div>
       </div>
     </div>
   </section>
 
   <!-- ========================================================================
-       2. ABOUT ME — Beyond The Screen
+       4. LOCATION A: THE SAFEHOUSE — ABOUT ME & DEVELOPER IDENTITY EXPANSION
        ======================================================================== -->
   <section class="section" id="about">
     <div class="section-header">
-      <div class="classified-tag">DOSSIER // SECTION 01</div>
-      <h2 class="section-title">ABOUT <span class="accent">ME</span></h2>
-      <p class="section-desc">Independent, curious, rebellious, and deeply connected to music, art, games, and high-octane engineering.</p>
+      <div class="classified-tag">SAFEHOUSE // SECTION 01</div>
+      <h2 class="section-title">MORE THAN A PLAYER. <span class="accent">A WORLD BUILDER.</span></h2>
+      <p class="section-desc">GAME DEVELOPER | BACKEND DEVELOPER | GAME TESTER | ENVIRONMENT DEVELOPER</p>
     </div>
 
-    <div class="about-grid">
-      <!-- Visual Column -->
-      <div class="about-visual-column">
-        <div class="about-portrait-frame tactical-box">
-          <img src="assets/images/avatar-silhouette.svg" alt="Nakshatra Silhouette with Guitar" class="about-portrait-img">
-          <div class="portrait-overlay-meta">
-            <div>
-              <span class="classified-tag" style="margin-bottom: 0;">SUBJECT: NAKSHATRA</span>
-              <p style="font-family: var(--font-mono); font-size: 0.72rem; color: #888; margin-top: 4px;">OPERATOR / MULTIDISCIPLINARY CREATIVE</p>
-            </div>
-            <span style="font-family: var(--font-mono); font-size: 0.8rem; color: var(--crimson-bright);">SYS.V2.0</span>
-          </div>
-        </div>
-        <span class="handwritten-annotation">"Lost in sound, sketched in graphite, fueled by octane."</span>
-      </div>
-
-      <!-- Text / Editorial Column -->
-      <div class="about-text-column">
-        <blockquote class="quote-block">
-          "I'm drawn to things that make you feel something — a guitar riff that stays in your head, a drawing that tells a story without words, or a game world that makes you forget you're sitting in front of a screen. I explore music, visual art, gaming, and game development because each gives me a different way to create and experience worlds."
-        </blockquote>
-
-        <p style="color: var(--text-secondary); margin-bottom: 1.25rem; font-size: 1.05rem; line-height: 1.8;">
-          I am not a corporate professional with sanitized resumes. My work is raw, atmospheric, and cinematic—steeped in the dark noir grit of graphic novels, psychological survival thrillers, and the deafening rush of high-performance engines at midnight.
-        </p>
-
-        <p style="color: var(--text-secondary); margin-bottom: 2rem; font-size: 1.05rem; line-height: 1.8;">
-          Whether I am holding a guitar and singing into a condenser mic, rendering gothic architecture under moonlight, or building interactive prototypes in game engines, the goal remains identical: crafting immersion so potent you forget the physical room around you.
-        </p>
-
-        <!-- The 4 Main Disciplines -->
-        <div class="about-pillars">
-          <div class="pillar-card">
-            <div class="pillar-icon">🎸</div>
-            <h3 class="pillar-title">SOUND</h3>
-            <p class="pillar-desc">Electric & acoustic guitar, lead vocals, alt-rock riffs, and nocturnal harmonies.</p>
-          </div>
-          <div class="pillar-card">
-            <div class="pillar-icon">🖋️</div>
-            <h3 class="pillar-title">ART</h3>
-            <p class="pillar-desc">Noir graphite sketches, dark gothic paintings, and surrealist concept art.</p>
-          </div>
-          <div class="pillar-card">
-            <div class="pillar-icon">🎮</div>
-            <h3 class="pillar-title">PLAY</h3>
-            <p class="pillar-desc">Immersive atmospheric worlds, survival horror dread, and open-world grit.</p>
-          </div>
-          <div class="pillar-card">
-            <div class="pillar-icon">⚡</div>
-            <h3 class="pillar-title">CREATE</h3>
-            <p class="pillar-desc">Aspiring game creator, interactive storytelling, and Unreal Engine mechanics.</p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ========================================================================
-       3. MUSIC SECTION — Sound Is My Language
-       ======================================================================== -->
-  <section class="section" id="music">
-    <div class="section-header">
-      <div class="classified-tag">ACOUSTICS // SECTION 02</div>
-      <h2 class="section-title">SOUND IS MY <span class="accent">LANGUAGE</span></h2>
-      <p class="section-desc">Guitarist, vocalist, and sound sculptor. Capturing raw valve-tube distortion, acoustic warmth, and late-night emotion.</p>
-    </div>
-
-    <!-- Underground Studio Spotlight Hero -->
-    <div class="music-studio-hero">
-      <div class="music-hero-text">
-        <h3>SIMULTANEOUS STRINGS &amp; VOCALS</h3>
-        <p>
-          Playing guitar while singing is second nature. From stripped-down acoustic ballads drenched in reverb to heavy overdriven rock progressions that vibrate the floorboards, music is where adrenaline and raw introspection collide.
-        </p>
-        <div style="display: flex; gap: 1rem; flex-wrap: wrap;">
-          <a href="https://youtube.com" target="_blank" rel="noopener" class="btn btn-primary">
-            <span>YOUTUBE SESSIONS</span>
-          </a>
-          <a href="https://instagram.com" target="_blank" rel="noopener" class="btn btn-outline">
-            <span>INSTAGRAM CLIPS</span>
-          </a>
-        </div>
-      </div>
-
-      <!-- Interactive Audio Player Card -->
-      <div class="audio-interactive-card active tactical-box">
-        <div class="track-header">
-          <div class="track-details">
-            <h4>OVERDRIVE // MIDNIGHT RIFF</h4>
-            <span>ORIGINAL SESSION TAKE • STEREO 44.1kHz</span>
-          </div>
-          <span style="font-family: var(--font-mono); font-size: 0.8rem; color: var(--crimson-bright);">[REC] ACTIVE</span>
-        </div>
-
-        <div class="waveform-container" aria-hidden="true">
-          <div class="waveform-bars">
-            <div class="waveform-bar" style="height: 35%;"></div>
-            <div class="waveform-bar" style="height: 60%;"></div>
-            <div class="waveform-bar" style="height: 90%;"></div>
-            <div class="waveform-bar" style="height: 45%;"></div>
-            <div class="waveform-bar" style="height: 75%;"></div>
-            <div class="waveform-bar" style="height: 100%;"></div>
-            <div class="waveform-bar" style="height: 85%;"></div>
-            <div class="waveform-bar" style="height: 50%;"></div>
-            <div class="waveform-bar" style="height: 95%;"></div>
-            <div class="waveform-bar" style="height: 70%;"></div>
-            <div class="waveform-bar" style="height: 40%;"></div>
-            <div class="waveform-bar" style="height: 80%;"></div>
-            <div class="waveform-bar" style="height: 65%;"></div>
-            <div class="waveform-bar" style="height: 30%;"></div>
-            <div class="waveform-bar" style="height: 85%;"></div>
-          </div>
-        </div>
-
-        <div style="display: flex; justify-content: space-between; align-items: center;">
-          <span style="font-family: var(--font-mono); font-size: 0.72rem; color: #888;">GENRE: HEAVY ALT-ROCK / NOCTURNE</span>
-          <button class="btn btn-primary btn-play-soundtrack" style="padding: 0.4rem 1rem; font-size: 0.8rem;">
-            <span>TOGGLE PLAYBACK</span>
-          </button>
-        </div>
+    <!-- Official Brand Tagline Reprise -->
+    <div style="text-align: center; margin-bottom: 2rem;">
+      <div class="hero-official-tagline">
+        <span class="tagline-white">"I DON'T JUST EXPLORE WORLDS.</span>
+        <span class="tagline-red">I BUILD THE SYSTEMS THAT BRING THEM TO LIFE."</span>
       </div>
     </div>
 
-    <!-- Music Showcase Grid -->
-    <div class="music-grid">
-      <!-- Card 1: Electric Riffs -->
-      <div class="performance-card tactical-box">
-        <div class="performance-media">
-          <img src="assets/images/music-guitar-studio.svg" alt="Underground Recording Studio" class="performance-img">
-          <button class="play-overlay-btn btn-play-soundtrack" aria-label="Play guitar performance">▶</button>
-        </div>
-        <div class="performance-body">
-          <h4>OVERDRIVEN ELECTRIC GUITAR</h4>
-          <p>Heavy riffs, screaming tube saturation, and soaring guitar leads inspired by 2000s alternative rock and cyberpunk electronic aggression.</p>
-          <div class="dossier-meta-footer">
-            <span>GEAR: CUSTOM STRAT / HIGH-GAIN TUBE HEAD</span>
-            <span style="color: var(--crimson-bright);">OVERDRIVE</span>
-          </div>
-        </div>
-      </div>
-
-      <!-- Card 2: Acoustic & Vocals -->
-      <div class="performance-card tactical-box">
-        <div class="performance-media">
-          <img src="assets/images/music-vocals.svg" alt="Studio Condenser Microphone and Acoustic" class="performance-img">
-          <button class="play-overlay-btn btn-play-soundtrack" aria-label="Play vocal session">▶</button>
-        </div>
-        <div class="performance-body">
-          <h4>RAW VOCALS &amp; ACOUSTIC COVERS</h4>
-          <p>Intimate fingerstyle acoustic sessions paired with emotive, unfiltered lead vocals recorded under warm late-night studio lighting.</p>
-          <div class="dossier-meta-footer">
-            <span>MIC: LARGE CONDENSER • ACOUSTIC DREADNOUGHT</span>
-            <span style="color: var(--crimson-bright);">VOCALS</span>
-          </div>
-        </div>
-      </div>
-
-      <!-- Card 3: Instrumental Production -->
-      <div class="performance-card tactical-box">
-        <div class="performance-media">
-          <img src="assets/images/artist-linkin-park.svg" alt="Soundtrack Concept and Rhythm" class="performance-img">
-          <button class="play-overlay-btn btn-play-soundtrack" aria-label="Play production track">▶</button>
-        </div>
-        <div class="performance-body">
-          <h4>CINEMATIC AUDIO TEXTURES</h4>
-          <p>Layered synthesizers, aggressive basslines, and punchy drum breaks designed for game soundtracks and high-speed night drives.</p>
-          <div class="dossier-meta-footer">
-            <span>FMT: 24-BIT STEMS • ANALOG TAPE WARMTH</span>
-            <span style="color: var(--crimson-bright);">PROD</span>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ========================================================================
-       4. MY SOUNDTRACK — The Soundtrack To My World
-       ======================================================================== -->
-  <section class="section" id="soundtrack">
-    <div class="section-header">
-      <div class="classified-tag">FREQUENCY ARCHIVE // SECTION 03</div>
-      <h2 class="section-title">MY <span class="accent">SOUNDTRACK</span></h2>
-      <p class="section-desc">A late-night listening room and vintage music archive. The moods, emotions, and frequencies that fuel my creative engine.</p>
-    </div>
-
-    <!-- Personal Statement Banner -->
-    <div class="soundtrack-intro-banner">
-      <p class="soundtrack-quote">
-        "Somewhere between distorted guitars, midnight melodies, dreamy vocals, and songs that hit a little too close to home, music became more than something I listen to. It's something I want to create."
+    <!-- Authentic Personal Introduction -->
+    <div class="tactical-box" style="max-width: 900px; margin: 0 auto 2.5rem auto; border-left: 3px solid var(--crimson-bright);">
+      <div class="classified-tag" style="margin-bottom: 0.75rem;">OPERATOR BIOGRAPHY // AUTHENTIC STATEMENT</div>
+      <p style="font-size: 1.05rem; color: #f1f5f9; line-height: 1.8; margin-bottom: 1rem;">
+        "I am a Computer Science student exploring the world of software development and interactive technologies. From developing game mechanics and building backend systems to testing gameplay and creating immersive 3D environments, I enjoy understanding how digital experiences are designed, developed and brought to life."
       </p>
-      <div style="font-family: var(--font-mono); font-size: 0.75rem; color: var(--crimson-bright); border-left: 2px solid var(--crimson-bright); padding-left: 1rem;">
-        VAULT // 06 ARTISTS<br>
-        MOOD: LATE-NIGHT NOIR
+      <div class="dossier-meta-footer" style="margin-top: 1rem; padding-top: 0.75rem;">
+        <span>STATUS: ACTIVE COMPUTER SCIENCE UNDERGRADUATE</span>
+        <span style="color: var(--crimson-bright);">FOCUS: AAA HORROR, SYSTEMS &amp; ENGINE ARCHITECTURE</span>
       </div>
     </div>
 
-    <!-- Featured Centerpiece: Midnight City Card -->
-    <div class="midnight-city-card">
-      <div class="mc-vinyl-wrap btn-play-soundtrack" title="Click to spin vinyl and play Midnight City">
-        <div class="mc-vinyl-center">M83</div>
-      </div>
-      <div class="mc-meta">
-        <h3>MIDNIGHT CITY</h3>
-        <span class="mc-artist">M83 // "HURRY UP, WE'RE DREAMING" (105 BPM • B MINOR)</span>
-        <p>
-          The definitive nocturnal anthem. Shimmering synth pads, rolling electronic bass, and that soaring vocoded saxophone hook. The ultimate sonic companion for racing through neon-lit streets at 2 AM.
+    <!-- 6 Professional Roles Interactive Profile Cards -->
+    <div style="text-align: center; margin-top: 2rem;">
+      <span class="classified-tag">CORE DIVISIONS // TECHNICAL PATHWAYS</span>
+      <h3 style="font-family: var(--font-heading); font-size: 1.8rem; color: #fff; letter-spacing: 2px;">
+        AREAS OF INTEREST &amp; LEARNING DISCIPLINES
+      </h3>
+    </div>
+
+    <div class="divisions-grid">
+      <!-- ROLE 01: GAME DEVELOPER -->
+      <div class="division-card">
+        <div class="division-header">
+          <span class="division-role-num">ROLE 01</span>
+          <span class="division-badge">INTEREST &amp; PROTOTYPING</span>
+        </div>
+        <h4 class="division-title">GAME DEVELOPER</h4>
+        <div class="division-role-num" style="font-size: 0.7rem; margin-bottom: 0.5rem;">GAME DEVELOPMENT DIVISION</div>
+        <p class="division-desc">
+          Interested in designing and developing interactive gaming experiences, gameplay systems and mechanics.
         </p>
-      </div>
-      <div>
-        <button class="btn btn-primary btn-play-soundtrack" id="btn-mc-card-play">
-          <span>PLAY TRACK</span>
-        </button>
-      </div>
-    </div>
-
-    <!-- Mood Filter Chips -->
-    <div class="mood-filter-bar">
-      <button class="mood-chip active" data-mood="all">ALL FREQUENCIES</button>
-      <button class="mood-chip" data-mood="after-midnight">AFTER MIDNIGHT</button>
-      <button class="mood-chip" data-mood="broken-frequencies">BROKEN FREQUENCIES</button>
-      <button class="mood-chip" data-mood="slow-motion">SLOW MOTION</button>
-      <button class="mood-chip" data-mood="psychedelic">PSYCHEDELIC ESCAPE</button>
-      <button class="mood-chip" data-mood="soul-stories">SOUL &amp; STORIES</button>
-    </div>
-
-    <!-- 6 Featured Artists Cards -->
-    <div class="soundtrack-artists-grid">
-      <!-- 1. Linkin Park -->
-      <div class="artist-card tactical-box" data-mood="broken-frequencies">
-        <div class="artist-card-media">
-          <img src="assets/images/artist-linkin-park.svg" alt="Linkin Park" class="artist-card-img">
-        </div>
-        <div class="artist-card-body">
-          <h4 class="artist-name">LINKIN PARK</h4>
-          <span class="artist-mood-tag">BROKEN FREQUENCIES • NU-METAL / ALT ROCK</span>
-          <p class="artist-desc">
-            Raw emotional catharsis, Chester's unforgettable vocal intensity, and distorted riffs that defined an entire generation of rebellious, introspective souls.
-          </p>
-          <div class="dossier-meta-footer">
-            <span>INSPIRATION: VOCAL POWER &amp; GUITAR CRUNCH</span>
-          </div>
+        <div class="division-areas-title">AREAS OF INTEREST &amp; ACTIVE STUDY</div>
+        <div class="division-pills">
+          <span class="division-pill">Game mechanics</span>
+          <span class="division-pill">Gameplay programming</span>
+          <span class="division-pill">Character interactions</span>
+          <span class="division-pill">Game physics</span>
+          <span class="division-pill">Unreal Engine 5</span>
+          <span class="division-pill">C++ game programming</span>
+          <span class="division-pill">Blueprint scripting</span>
+          <span class="division-pill">Game prototyping</span>
         </div>
       </div>
 
-      <!-- 2. The Neighbourhood -->
-      <div class="artist-card tactical-box" data-mood="after-midnight">
-        <div class="artist-card-media">
-          <img src="assets/images/artist-neighbourhood.svg" alt="The Neighbourhood" class="artist-card-img">
+      <!-- ROLE 02: BACKEND DEVELOPER -->
+      <div class="division-card">
+        <div class="division-header">
+          <span class="division-role-num">ROLE 02</span>
+          <span class="division-badge">SYSTEM ARCHITECTURE</span>
         </div>
-        <div class="artist-card-body">
-          <h4 class="artist-name">THE NEIGHBOURHOOD</h4>
-          <span class="artist-mood-tag">AFTER MIDNIGHT • DARK ALT POP / R&amp;B</span>
-          <p class="artist-desc">
-            High-contrast black-and-white visual aesthetic, moody 808s, and nocturnal atmosphere. Songs that feel like walking through empty city streets in a leather jacket.
-          </p>
-          <div class="dossier-meta-footer">
-            <span>INSPIRATION: MONOCHROMATIC MOOD &amp; GROOVE</span>
-          </div>
-        </div>
-      </div>
-
-      <!-- 3. Cigarettes After Sex -->
-      <div class="artist-card tactical-box" data-mood="slow-motion">
-        <div class="artist-card-media">
-          <img src="assets/images/artist-cas.svg" alt="Cigarettes After Sex" class="artist-card-img">
-        </div>
-        <div class="artist-card-body">
-          <h4 class="artist-name">CIGARETTES AFTER SEX</h4>
-          <span class="artist-mood-tag">SLOW MOTION • AMBIENT DREAM POP</span>
-          <p class="artist-desc">
-            Gentle tremolo guitars, whispered androgynous vocals, and slow reverbs that stretch time. Pure late-night intimacy and melancholic romanticism.
-          </p>
-          <div class="dossier-meta-footer">
-            <span>INSPIRATION: REVERB SPACE &amp; DELICATE TEMPO</span>
-          </div>
+        <h4 class="division-title">BACKEND DEVELOPER</h4>
+        <div class="division-role-num" style="font-size: 0.7rem; margin-bottom: 0.5rem;">SYSTEM ARCHITECTURE DIVISION</div>
+        <p class="division-desc">
+          Interested in developing the systems that power applications, games and digital platforms behind the scenes.
+        </p>
+        <div class="division-areas-title">AREAS OF INTEREST &amp; ACTIVE STUDY</div>
+        <div class="division-pills">
+          <span class="division-pill">Server-side programming</span>
+          <span class="division-pill">APIs and integrations</span>
+          <span class="division-pill">Database management</span>
+          <span class="division-pill">Authentication systems</span>
+          <span class="division-pill">Data handling</span>
+          <span class="division-pill">Application architecture</span>
+          <span class="division-pill">Multiplayer game backend concepts</span>
+          <span class="division-pill">Cloud technologies</span>
         </div>
       </div>
 
-      <!-- 4. Lana Del Rey -->
-      <div class="artist-card tactical-box" data-mood="slow-motion">
-        <div class="artist-card-media">
-          <img src="assets/images/artist-lana.svg" alt="Lana Del Rey" class="artist-card-img">
+      <!-- ROLE 03: GAME TESTER -->
+      <div class="division-card">
+        <div class="division-header">
+          <span class="division-role-num">ROLE 03</span>
+          <span class="division-badge">QUALITY ASSURANCE</span>
         </div>
-        <div class="artist-card-body">
-          <h4 class="artist-name">LANA DEL REY</h4>
-          <span class="artist-mood-tag">SLOW MOTION • CINEMATIC MELANCHOLY</span>
-          <p class="artist-desc">
-            Faded Hollywood glamour, dark romance, vintage Americana, and poetic storytelling drenched in sadness. Songs that play like classic cinema soundtracks.
-          </p>
-          <div class="dossier-meta-footer">
-            <span>INSPIRATION: LYRICAL DEPTH &amp; CINEMATIC STRINGS</span>
-          </div>
-        </div>
-      </div>
-
-      <!-- 5. Arijit Singh -->
-      <div class="artist-card tactical-box" data-mood="soul-stories">
-        <div class="artist-card-media">
-          <img src="assets/images/artist-arijit.svg" alt="Arijit Singh" class="artist-card-img">
-        </div>
-        <div class="artist-card-body">
-          <h4 class="artist-name">ARIJIT SINGH</h4>
-          <span class="artist-mood-tag">SOUL &amp; STORIES • SOULFUL MELODIES</span>
-          <p class="artist-desc">
-            Soul-piercing vocal expression, nuanced vibrato, and heartfelt acoustic melodies that convey heartache and longing with unmatched vocal authenticity.
-          </p>
-          <div class="dossier-meta-footer">
-            <span>INSPIRATION: VOCAL DYNAMICS &amp; MELODIC SOUL</span>
-          </div>
+        <h4 class="division-title">GAME TESTER</h4>
+        <div class="division-role-num" style="font-size: 0.7rem; margin-bottom: 0.5rem;">QUALITY ASSURANCE DIVISION</div>
+        <p class="division-desc">
+          Interested in testing games, discovering bugs, analyzing gameplay and improving the player experience.
+        </p>
+        <div class="division-areas-title">AREAS OF INTEREST &amp; ACTIVE STUDY</div>
+        <div class="division-pills">
+          <span class="division-pill">Functional testing</span>
+          <span class="division-pill">Gameplay testing</span>
+          <span class="division-pill">Bug identification</span>
+          <span class="division-pill">Performance testing</span>
+          <span class="division-pill">Game balancing</span>
+          <span class="division-pill">Compatibility testing</span>
+          <span class="division-pill">Reproducible bug reports</span>
+          <span class="division-pill">User experience testing</span>
         </div>
       </div>
 
-      <!-- 6. Tame Impala -->
-      <div class="artist-card tactical-box" data-mood="psychedelic">
-        <div class="artist-card-media">
-          <img src="assets/images/artist-tame-impala.svg" alt="Tame Impala" class="artist-card-img">
+      <!-- ROLE 04: 3D ENVIRONMENT DEVELOPER -->
+      <div class="division-card">
+        <div class="division-header">
+          <span class="division-role-num">ROLE 04</span>
+          <span class="division-badge">WORLD DESIGN</span>
         </div>
-        <div class="artist-card-body">
-          <h4 class="artist-name">TAME IMPALA</h4>
-          <span class="artist-mood-tag">PSYCHEDELIC ESCAPE • PSYCH-POP / SYNTH</span>
-          <p class="artist-desc">
-            Hypnotic basslines, phased drums, and kaleidoscopic synthesizer production. Kevin Parker's obsessive studio precision creates worlds you get lost inside.
-          </p>
-          <div class="dossier-meta-footer">
-            <span>INSPIRATION: ANALOG SYNTHESIS &amp; RHYTHMIC SWAGGER</span>
-          </div>
+        <h4 class="division-title">3D ENVIRONMENT DEVELOPER</h4>
+        <div class="division-role-num" style="font-size: 0.7rem; margin-bottom: 0.5rem;">WORLD DESIGN DIVISION</div>
+        <p class="division-desc">
+          Passionate about creating immersive digital environments, landscapes and atmospheric game worlds.
+        </p>
+        <div class="division-areas-title">AREAS OF INTEREST &amp; ACTIVE STUDY</div>
+        <div class="division-pills">
+          <span class="division-pill">Blender</span>
+          <span class="division-pill">Unreal Engine 5</span>
+          <span class="division-pill">3D modelling</span>
+          <span class="division-pill">Environment design</span>
+          <span class="division-pill">Landscape creation</span>
+          <span class="division-pill">Lighting and shadows</span>
+          <span class="division-pill">Material design</span>
+          <span class="division-pill">Level design</span>
+          <span class="division-pill">Atmospheric storytelling</span>
+          <span class="division-pill">Environmental composition</span>
+        </div>
+      </div>
+
+      <!-- ROLE 05: SOFTWARE DEVELOPER -->
+      <div class="division-card">
+        <div class="division-header">
+          <span class="division-role-num">ROLE 05</span>
+          <span class="division-badge">APPLICATION DEV</span>
+        </div>
+        <h4 class="division-title">SOFTWARE DEVELOPER</h4>
+        <div class="division-role-num" style="font-size: 0.7rem; margin-bottom: 0.5rem;">APPLICATION DEVELOPMENT DIVISION</div>
+        <p class="division-desc">
+          Interested in programming, problem-solving and building useful applications through code.
+        </p>
+        <div class="division-areas-title">AREAS OF INTEREST &amp; ACTIVE STUDY</div>
+        <div class="division-pills">
+          <span class="division-pill">C</span>
+          <span class="division-pill">C++</span>
+          <span class="division-pill">Python</span>
+          <span class="division-pill">JavaScript</span>
+          <span class="division-pill">Web development</span>
+          <span class="division-pill">Software architecture</span>
+          <span class="division-pill">Algorithms and data structures</span>
+        </div>
+      </div>
+
+      <!-- ROLE 06: TECH & EMBEDDED SYSTEMS -->
+      <div class="division-card">
+        <div class="division-header">
+          <span class="division-role-num">ROLE 06</span>
+          <span class="division-badge">EXPERIMENTAL TECH</span>
+        </div>
+        <h4 class="division-title">TECH &amp; EMBEDDED EXPLORER</h4>
+        <div class="division-role-num" style="font-size: 0.7rem; margin-bottom: 0.5rem;">EXPERIMENTAL TECHNOLOGY DIVISION</div>
+        <p class="division-desc">
+          Exploring the relationship between hardware and software through embedded systems and emerging technologies.
+        </p>
+        <div class="division-areas-title">AREAS OF INTEREST &amp; ACTIVE STUDY</div>
+        <div class="division-pills">
+          <span class="division-pill">ESP32</span>
+          <span class="division-pill">Arduino</span>
+          <span class="division-pill">Sensors</span>
+          <span class="division-pill">Electronics</span>
+          <span class="division-pill">IoT concepts</span>
+          <span class="division-pill">Artificial intelligence</span>
+          <span class="division-pill">Automation</span>
         </div>
       </div>
     </div>
   </section>
 
   <!-- ========================================================================
-       5. ART SECTION — Sketches From Another World
+       5. LOCATION B: THE LABORATORY — SKILLS DASHBOARD & ARSENAL
        ======================================================================== -->
-  <section class="section" id="art">
+  <section class="section" id="skills">
     <div class="section-header">
-      <div class="classified-tag">VISUAL GALLERY // SECTION 04</div>
-      <h2 class="section-title">SKETCHES FROM <span class="accent">ANOTHER WORLD</span></h2>
-      <p class="section-desc">Dark noir sketches, psychological concept art, gothic architecture, and surrealist paintings exploring human mystery.</p>
+      <div class="classified-tag">LABORATORY // SECTION 02</div>
+      <h2 class="section-title">SKILLS DASHBOARD // <span class="accent">MY ARSENAL</span></h2>
+      <p class="section-desc">An interactive technical dashboard mapping current capabilities, active learning pathways, and technology stacks. Transparent, realistic, and unvarnished.</p>
     </div>
 
-    <!-- Gallery Categories Filter -->
-    <div class="gallery-filter-bar">
-      <button class="art-filter-btn active" data-filter="all">ALL ARTWORKS</button>
-      <button class="art-filter-btn" data-filter="dark-art">DARK ART</button>
-      <button class="art-filter-btn" data-filter="paintings">PAINTINGS</button>
-      <button class="art-filter-btn" data-filter="sketches">PENCIL SKETCHES</button>
-      <button class="art-filter-btn" data-filter="portraits">PORTRAITS</button>
-      <button class="art-filter-btn" data-filter="experimental">EXPERIMENTAL</button>
+    <!-- Skills Dashboard Grid -->
+    <div class="lab-dashboard-grid">
+      <!-- Programming Languages -->
+      <div class="skill-dossier-card">
+        <div class="skill-dossier-top">
+          <span class="skill-name">C &amp; C++</span>
+          <span class="skill-status-tag active">CORE FOCUS</span>
+        </div>
+        <p class="skill-desc">Low-level memory management, pointers, game engine loops, and core data structures.</p>
+        <div class="skill-related-proj">STATUS: <span>ACTIVE LEARNING &bull; UE5 INTEGRATION</span></div>
+      </div>
+
+      <div class="skill-dossier-card">
+        <div class="skill-dossier-top">
+          <span class="skill-name">Python</span>
+          <span class="skill-status-tag active">CORE FOCUS</span>
+        </div>
+        <p class="skill-desc">Scripting, algorithm implementations, machine learning foundations, automation, and data handling.</p>
+        <div class="skill-related-proj">PROJECT: <span>HANDS-ON ML REPO &bull; AUTOMATION</span></div>
+      </div>
+
+      <div class="skill-dossier-card">
+        <div class="skill-dossier-top">
+          <span class="skill-name">JavaScript &amp; Web</span>
+          <span class="skill-status-tag active">ACTIVE</span>
+        </div>
+        <p class="skill-desc">Modern ES6+, DOM manipulation, Web Audio API synthesis, HTML5 Canvas volumetric visuals, and CSS architecture.</p>
+        <div class="skill-related-proj">PROJECT: <span>PROJECT REDLINE PORTFOLIO</span></div>
+      </div>
+
+      <!-- Game Development -->
+      <div class="skill-dossier-card">
+        <div class="skill-dossier-top">
+          <span class="skill-name">Unreal Engine 5</span>
+          <span class="skill-status-tag learning">ACTIVE STUDY</span>
+        </div>
+        <p class="skill-desc">Lumen real-time global illumination, Nanite virtualized geometry, Blueprints visual scripting, and survival horror environments.</p>
+        <div class="skill-related-proj">PROJECT: <span>PROJECT VOIDFALL PROTOTYPE</span></div>
+      </div>
+
+      <div class="skill-dossier-card">
+        <div class="skill-dossier-top">
+          <span class="skill-name">Unity &amp; C#</span>
+          <span class="skill-status-tag learning">PROTOTYPING</span>
+        </div>
+        <p class="skill-desc">Component architecture, custom wheel colliders, raycasting mechanics, and arcade racing physics prototyping.</p>
+        <div class="skill-related-proj">PROJECT: <span>DRIFT PROTOCOL // 04</span></div>
+      </div>
+
+      <!-- Backend Development -->
+      <div class="skill-dossier-card">
+        <div class="skill-dossier-top">
+          <span class="skill-name">Backend &amp; APIs</span>
+          <span class="skill-status-tag learning">ACTIVE STUDY</span>
+        </div>
+        <p class="skill-desc">RESTful API architecture, client-server communication, JSON data contracts, and authentication protocols.</p>
+        <div class="skill-related-proj">STATUS: <span>SERVER ARCHITECTURE R&amp;D</span></div>
+      </div>
+
+      <div class="skill-dossier-card">
+        <div class="skill-dossier-top">
+          <span class="skill-name">Database Systems</span>
+          <span class="skill-status-tag foundation">ACADEMIC</span>
+        </div>
+        <p class="skill-desc">Relational data modeling, SQL queries, schema design, and basic indexing principles in Computer Science.</p>
+        <div class="skill-related-proj">STATUS: <span>ACADEMIC FOUNDATION</span></div>
+      </div>
+
+      <!-- Game Testing & QA -->
+      <div class="skill-dossier-card">
+        <div class="skill-dossier-top">
+          <span class="skill-name">Quality Assurance &amp; QA</span>
+          <span class="skill-status-tag active">ACTIVE STUDY</span>
+        </div>
+        <p class="skill-desc">Reproducible bug filing, regression verification, gameplay boundary stress testing, and performance profiling.</p>
+        <div class="skill-related-proj">STATUS: <span>BUG REPORTS &bull; PLAYTEST PROTOCOLS</span></div>
+      </div>
+
+      <!-- 3D Modelling & Environment -->
+      <div class="skill-dossier-card">
+        <div class="skill-dossier-top">
+          <span class="skill-name">Blender 3D</span>
+          <span class="skill-status-tag learning">ACTIVE STUDY</span>
+        </div>
+        <p class="skill-desc">Hard-surface modeling, industrial corridor props, atmospheric lighting, UV unwrapping, and asset export to UE5.</p>
+        <div class="skill-related-proj">PROJECT: <span>UNDERGROUND GARAGE PROPS</span></div>
+      </div>
+
+      <!-- Embedded Systems -->
+      <div class="skill-dossier-card">
+        <div class="skill-dossier-top">
+          <span class="skill-name">Arduino &amp; ESP32</span>
+          <span class="skill-status-tag learning">EXPLORATION</span>
+        </div>
+        <p class="skill-desc">Microcontroller firmware in C/C++, sensor reading, PWM actuation, and hardware telemetry communication.</p>
+        <div class="skill-related-proj">STATUS: <span>HARDWARE LAB EXPERIMENTS</span></div>
+      </div>
+
+      <!-- Tools -->
+      <div class="skill-dossier-card">
+        <div class="skill-dossier-top">
+          <span class="skill-name">Git &amp; GitHub</span>
+          <span class="skill-status-tag active">CORE TOOL</span>
+        </div>
+        <p class="skill-desc">Version control, branching strategies, commit cleanliness, and repository management.</p>
+        <div class="skill-related-proj">PROFILE: <span>GITHUB.COM/NKR7890</span></div>
+      </div>
+
+      <div class="skill-dossier-card">
+        <div class="skill-dossier-top">
+          <span class="skill-name">Linux &amp; Shell</span>
+          <span class="skill-status-tag active">ENVIRONMENT</span>
+        </div>
+        <p class="skill-desc">UNIX terminal commands, bash scripting, process control, and development environment configuration.</p>
+        <div class="skill-related-proj">STATUS: <span>DAILY WORKFLOW</span></div>
+      </div>
     </div>
 
-    <!-- Masonry Gallery Grid -->
-    <div class="art-masonry-grid">
-      <!-- User Uploaded Art 1: Fallen Angel Statue -->
-      <div class="art-item-card tall tactical-box" data-category="dark-art" 
-           data-desc="A brooding stone monument in an overgrown fog-shrouded cemetery. Feathered raven wings spread in solemn silence beneath a floating celestial halo. Concept exploration in gothic solemnity and mortality.">
-        <div class="art-image-wrapper">
-          <img src="assets/images/art-fallen-angel.jpg" alt="Fallen Seraphim in the Mist" class="art-img">
-          <div class="art-hover-overlay">
-            <span class="art-overlay-category">DARK ART // GOTHIC</span>
-            <h3 class="art-overlay-title">FALLEN SERAPHIM</h3>
-            <p class="art-overlay-meta">Stone, mist &amp; raven feathers. Click to view high-resolution dossier.</p>
-          </div>
-        </div>
-      </div>
+    <!-- DEVELOPMENT WORKFLOW: FROM CONCEPT TO CREATION -->
+    <div style="margin-top: 4rem;">
+      <div class="classified-tag">SYSTEM PROTOCOL // MISSION PIPELINE</div>
+      <h3 style="font-family: var(--font-heading); font-size: 1.8rem; color: #fff; letter-spacing: 2px;">
+        FROM CONCEPT TO CREATION
+      </h3>
+      <p style="color: var(--text-secondary); font-size: 0.9rem; margin-top: 0.35rem;">
+        My ideal development workflow presented as an interactive seven-stage mission progression.
+      </p>
 
-      <!-- User Uploaded Art 2: Gothic Cathedral Moonlight -->
-      <div class="art-item-card tall tactical-box" data-category="dark-art"
-           data-desc="Towering gothic cathedral buttresses and intricate rose windows bathed in the cold light of a full moon. A solitary armored figure gazes out over the midnight abyss from the cathedral parapet.">
-        <div class="art-image-wrapper">
-          <img src="assets/images/art-gothic-cathedral.jpg" alt="Nocturne Cathedral" class="art-img">
-          <div class="art-hover-overlay">
-            <span class="art-overlay-category">DARK ART // NOIR FANTASY</span>
-            <h3 class="art-overlay-title">NOCTURNE CATHEDRAL</h3>
-            <p class="art-overlay-meta">Cold moonlight, towering spires &amp; stone gargoyles.</p>
-          </div>
+      <div class="workflow-pipeline">
+        <!-- 01 CONCEPT -->
+        <div class="workflow-node active">
+          <span class="workflow-step-num">01 // STEP</span>
+          <h4 class="workflow-step-title">CONCEPT</h4>
+          <p class="workflow-step-desc">Develop an idea and define the player experience, mood, and core fantasy.</p>
         </div>
-      </div>
 
-      <!-- User Uploaded Art 3: Eldritch Surreal Staircase -->
-      <div class="art-item-card tactical-box" data-category="paintings"
-           data-desc="Oil study of an ascending silhouette on a creaking wooden staircase, while writhing, cosmic darkness with ancient unblinking eyes coils up the cracked plaster walls. Psychological horror rendered through vivid brushstrokes.">
-        <div class="art-image-wrapper">
-          <img src="assets/images/art-eldritch-staircase.jpg" alt="Descent into the Unknown" class="art-img">
-          <div class="art-hover-overlay">
-            <span class="art-overlay-category">PAINTINGS // SURREALISM</span>
-            <h3 class="art-overlay-title">THE WATCHING WALLS</h3>
-            <p class="art-overlay-meta">Oil on canvas. Swirling shadows, eldritch eyes, and the climb toward the light.</p>
-          </div>
+        <!-- 02 DESIGN -->
+        <div class="workflow-node">
+          <span class="workflow-step-num">02 // STEP</span>
+          <h4 class="workflow-step-title">DESIGN</h4>
+          <p class="workflow-step-desc">Plan gameplay systems, technical architecture, and environment layouts.</p>
         </div>
-      </div>
 
-      <!-- Artwork 4: Noir Pencil Sketch -->
-      <div class="art-item-card tactical-box" data-category="sketches"
-           data-desc="Heavy graphite crosshatching capturing the world-weary visage of a noir detective under harsh streetlamp shadows. Study in contrast, facial anatomy, and graphic novel storytelling.">
-        <div class="art-image-wrapper">
-          <img src="assets/images/art-pencil-noir.svg" alt="Noir Detective Charcoal Study" class="art-img">
-          <div class="art-hover-overlay">
-            <span class="art-overlay-category">PENCIL SKETCHES // PORTRAITS</span>
-            <h3 class="art-overlay-title">THE WEARY DETECTIVE</h3>
-            <p class="art-overlay-meta">6B graphite &amp; charcoal on heavy textured paper.</p>
-          </div>
+        <!-- 03 DEVELOP -->
+        <div class="workflow-node">
+          <span class="workflow-step-num">03 // STEP</span>
+          <h4 class="workflow-step-title">DEVELOP</h4>
+          <p class="workflow-step-desc">Write modular code, build core mechanics, and implement game loop systems.</p>
+        </div>
+
+        <!-- 04 BUILD THE WORLD -->
+        <div class="workflow-node">
+          <span class="workflow-step-num">04 // STEP</span>
+          <h4 class="workflow-step-title">BUILD WORLD</h4>
+          <p class="workflow-step-desc">Create 3D environments, set up volumetric lighting, materials, and atmospheric props.</p>
+        </div>
+
+        <!-- 05 TEST -->
+        <div class="workflow-node">
+          <span class="workflow-step-num">05 // STEP</span>
+          <h4 class="workflow-step-title">TEST</h4>
+          <p class="workflow-step-desc">Identify bugs, verify functional bounds, stress test, and evaluate gameplay balance.</p>
+        </div>
+
+        <!-- 06 OPTIMIZE -->
+        <div class="workflow-node">
+          <span class="workflow-step-num">06 // STEP</span>
+          <h4 class="workflow-step-title">OPTIMIZE</h4>
+          <p class="workflow-step-desc">Improve frame rates, memory footprints, code cleanliness, and user experience polish.</p>
+        </div>
+
+        <!-- 07 RELEASE -->
+        <div class="workflow-node">
+          <span class="workflow-step-num">07 // STEP</span>
+          <h4 class="workflow-step-title">RELEASE</h4>
+          <p class="workflow-step-desc">Package builds, prepare documentation, and deploy the finished experience for exploration.</p>
         </div>
       </div>
+    </div>
+
+    <!-- WORLDS I WANT TO BUILD -->
+    <div style="margin-top: 4rem;">
+      <div class="classified-tag">CREATIVE HORIZONS // FUTURE VISIONS</div>
+      <h3 style="font-family: var(--font-heading); font-size: 1.8rem; color: #fff; letter-spacing: 2px;">
+        WORLDS I WANT TO BUILD
+      </h3>
+      <p style="color: var(--text-secondary); font-size: 0.9rem; margin-top: 0.35rem;">
+        The cinematic genres and environmental archetypes that inspire my ongoing research and game development aspirations.
+      </p>
+
+      <div class="worlds-grid">
+        <div class="world-card">
+          <h4 class="world-title">CYBERPUNK CITIES</h4>
+          <p class="world-desc">Densely layered vertical metropolises, rain-slicked neon alleys, technological decay, and corporate monoliths.</p>
+        </div>
+
+        <div class="world-card">
+          <h4 class="world-title">SURVIVAL HORROR</h4>
+          <p class="world-desc">Abandoned biohazard facilities, blood-red emergency strobe lighting, unsettling emptiness, and claustrophobic corridors.</p>
+        </div>
+
+        <div class="world-card">
+          <h4 class="world-title">ZOMBIE SURVIVAL</h4>
+          <p class="world-desc">Post-apocalyptic barricades, resource scarcity, tension-building audio cues, and desperate systemic survival gameplay.</p>
+        </div>
+
+        <div class="world-card">
+          <h4 class="world-title">OPEN-WORLD EXPLORATION</h4>
+          <p class="world-desc">Expansive cinematic horizons, environmental storytelling, seamless weather transitions, and unrestrained discovery.</p>
+        </div>
+
+        <div class="world-card">
+          <h4 class="world-title">UNDERGROUND RACING</h4>
+          <p class="world-desc">Midnight touge mountain passes, Daikoku parking meetups, tire smoke, and custom high-horsepower tuner culture.</p>
+        </div>
+
+        <div class="world-card">
+          <h4 class="world-title">REALISTIC 3D LANDSCAPES</h4>
+          <p class="world-desc">Naturalistic geological formations, atmospheric fog scattering, photorealistic procedural foliage, and dynamic day-night cycles.</p>
+        </div>
+
+        <div class="world-card">
+          <h4 class="world-title">INTERACTIVE STORYTELLING</h4>
+          <p class="world-desc">Branching narrative systems, morally complex characters, psychological tension, and consequences that resonate.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- FUTURE CAREER OBJECTIVE: THE NEXT LEVEL -->
+    <div class="next-level-box">
+      <div class="classified-tag">CAREER TRAJECTORY // STRATEGIC OBJECTIVE</div>
+      <h3 style="font-family: var(--font-heading); font-size: 1.8rem; color: #fff; letter-spacing: 2px;">
+        THE NEXT LEVEL
+      </h3>
+      <p style="color: var(--text-secondary); font-size: 0.95rem; margin-top: 0.5rem; line-height: 1.7;">
+        Grounded in my computer science studies and driven by a relentless curiosity for how great games and robust software are engineered. My long-term roadmap focuses on disciplined technical growth:
+      </p>
+
+      <ul class="next-level-list">
+        <li class="next-level-item">Becoming a skilled and versatile game developer</li>
+        <li class="next-level-item">Learning advanced Unreal Engine 5 C++ architecture and shaders</li>
+        <li class="next-level-item">Building complete, highly atmospheric 3D game environments</li>
+        <li class="next-level-item">Developing reliable, scalable backend and network systems</li>
+        <li class="next-level-item">Understanding professional game testing, QA metrics &amp; CI/CD</li>
+        <li class="next-level-item">Creating original, emotionally resonant interactive experiences</li>
+        <li class="next-level-item">Combining programming, AI logic, and 3D technology seamlessly</li>
+      </ul>
     </div>
   </section>
 
   <!-- ========================================================================
-       6. GAMING SECTION — Worlds That Shaped My Imagination
-       ======================================================================== -->
-  <section class="section" id="gaming">
-    <div class="section-header">
-      <div class="classified-tag">CLASSIFIED DOSSIERS // SECTION 05</div>
-      <h2 class="section-title">WORLDS THAT <span class="accent">SHAPED MY IMAGINATION</span></h2>
-      <p class="section-desc">Interactive archives of the video games whose atmospheres, soundscapes, and storytelling redefined how I perceive interactive media.</p>
-    </div>
-
-    <div class="gaming-grid">
-      <!-- 1. NFS Most Wanted 2005 -->
-      <div class="game-dossier-card tactical-box">
-        <div class="game-card-media">
-          <img src="assets/images/game-nfs-mw.svg" alt="Need for Speed Most Wanted 2005" class="game-card-img">
-          <div class="dossier-stamp">ARCHIVE #01</div>
-        </div>
-        <div class="game-card-body">
-          <h3 class="game-title">NEED FOR SPEED: MOST WANTED (2005)</h3>
-          <span class="game-genre-tag">STREET RACING // ROCKPORT PD // HIGH HEAT</span>
-          <p class="game-notes">
-            Street racing perfection. The iconic silver-and-blue BMW M3 GTR, razor-sharp police pursuits, autumn yellow bloom, and relentless rock/breakbeat adrenaline.
-          </p>
-          <div class="dossier-meta-footer">
-            <button class="btn btn-outline btn-inspect-dossier" data-game="nfs-mw" style="padding: 0.35rem 0.8rem; font-size: 0.72rem;">
-              INSPECT DOSSIER
-            </button>
-            <span>STATUS: COMPLETED</span>
-          </div>
-        </div>
-      </div>
-
-      <!-- 2. GTA Vice City -->
-      <div class="game-dossier-card tactical-box">
-        <div class="game-card-media">
-          <img src="assets/images/game-vice-city.svg" alt="Grand Theft Auto Vice City" class="game-card-img">
-          <div class="dossier-stamp">ARCHIVE #02</div>
-        </div>
-        <div class="game-card-body">
-          <h3 class="game-title">GRAND THEFT AUTO: VICE CITY</h3>
-          <span class="game-genre-tag">NEON NOSTALGIA // SYNTH-DRIVEN // 1986</span>
-          <p class="game-notes">
-            Pastel pinks and electric cyan, palm tree silhouettes at dusk, synthwave radio, and Tommy Vercetti taking over a sun-soaked criminal empire.
-          </p>
-          <div class="dossier-meta-footer">
-            <button class="btn btn-outline btn-inspect-dossier" data-game="vice-city" style="padding: 0.35rem 0.8rem; font-size: 0.72rem;">
-              INSPECT DOSSIER
-            </button>
-            <span>STATUS: REVERED</span>
-          </div>
-        </div>
-      </div>
-
-      <!-- 3. GTA IV -->
-      <div class="game-dossier-card tactical-box">
-        <div class="game-card-media">
-          <img src="assets/images/game-gta4.svg" alt="Grand Theft Auto IV" class="game-card-img">
-          <div class="dossier-stamp">ARCHIVE #03</div>
-        </div>
-        <div class="game-card-body">
-          <h3 class="game-title">GRAND THEFT AUTO IV</h3>
-          <span class="game-genre-tag">URBAN ISOLATION // GRITTY REALISM // LIBERTY CITY</span>
-          <p class="game-notes">
-            Cold, grey, and brutally grounded. Niko Bellic's somber immigrant tragedy amidst rain-drenched Broker streets and unapologetic Russian mafia noir.
-          </p>
-          <div class="dossier-meta-footer">
-            <button class="btn btn-outline btn-inspect-dossier" data-game="gta4" style="padding: 0.35rem 0.8rem; font-size: 0.72rem;">
-              INSPECT DOSSIER
-            </button>
-            <span>STATUS: MASTERPIECE</span>
-          </div>
-        </div>
-      </div>
-
-      <!-- 4. Cyberpunk 2077 -->
-      <div class="game-dossier-card tactical-box">
-        <div class="game-card-media">
-          <img src="assets/images/game-cyberpunk.svg" alt="Cyberpunk 2077" class="game-card-img">
-          <div class="dossier-stamp">ARCHIVE #04</div>
-        </div>
-        <div class="game-card-body">
-          <h3 class="game-title">CYBERPUNK 2077</h3>
-          <span class="game-genre-tag">FUTURISTIC DYSTOPIA // CYBERNETICS // NIGHT CITY</span>
-          <p class="game-notes">
-            Towering megabuildings piercing toxic clouds, chrome implants, rainy neon alleys, and existential struggles against corporate omnipotence.
-          </p>
-          <div class="dossier-meta-footer">
-            <button class="btn btn-outline btn-inspect-dossier" data-game="cyberpunk" style="padding: 0.35rem 0.8rem; font-size: 0.72rem;">
-              INSPECT DOSSIER
-            </button>
-            <span>STATUS: REPLAYED</span>
-          </div>
-        </div>
-      </div>
-
-      <!-- 5. Resident Evil Series -->
-      <div class="game-dossier-card tactical-box">
-        <div class="game-card-media">
-          <img src="assets/images/game-resident-evil.svg" alt="Resident Evil Series" class="game-card-img">
-          <div class="dossier-stamp">ARCHIVE #05</div>
-        </div>
-        <div class="game-card-body">
-          <h3 class="game-title">RESIDENT EVIL SERIES</h3>
-          <span class="game-genre-tag">SURVIVAL HORROR // BIOHAZARD // PSYCHOLOGICAL TENSION</span>
-          <p class="game-notes">
-            The eerie silence of the Spencer Mansion, Raccoon City police sirens fading into screams, scarcity of ammunition, and relentless psychological dread.
-          </p>
-          <div class="dossier-meta-footer">
-            <button class="btn btn-outline btn-inspect-dossier" data-game="resident-evil" style="padding: 0.35rem 0.8rem; font-size: 0.72rem;">
-              INSPECT DOSSIER
-            </button>
-            <span>STATUS: SURVIVED</span>
-          </div>
-        </div>
-      </div>
-
-      <!-- 6. GTA V -->
-      <div class="game-dossier-card tactical-box">
-        <div class="game-card-media">
-          <img src="assets/images/game-gta5.svg" alt="Grand Theft Auto V" class="game-card-img">
-          <div class="dossier-stamp">ARCHIVE #06</div>
-        </div>
-        <div class="game-card-body">
-          <h3 class="game-title">GRAND THEFT AUTO V</h3>
-          <span class="game-genre-tag">OPEN-WORLD FREEDOM // LOS SANTOS // HEIST CHAOS</span>
-          <p class="game-notes">
-            Sprawling sunshine satire, Vinewood smog, high-stakes bank heists, and cinematic multi-protagonist mayhem across Southern San Andreas.
-          </p>
-          <div class="dossier-meta-footer">
-            <button class="btn btn-outline btn-inspect-dossier" data-game="gta5" style="padding: 0.35rem 0.8rem; font-size: 0.72rem;">
-              INSPECT DOSSIER
-            </button>
-            <span>STATUS: COMPLETED</span>
-          </div>
-        </div>
-      </div>
-
-      <!-- 7. The Wolf Among Us -->
-      <div class="game-dossier-card tactical-box">
-        <div class="game-card-media">
-          <img src="assets/images/game-wolf-among-us.svg" alt="The Wolf Among Us" class="game-card-img">
-          <div class="dossier-stamp">ARCHIVE #07</div>
-        </div>
-        <div class="game-card-body">
-          <h3 class="game-title">THE WOLF AMONG US</h3>
-          <span class="game-genre-tag">FABLETOWN NOIR // MATURE GRAPHIC NOVEL // BIGBY WOLF</span>
-          <p class="game-notes">
-            Hard-boiled detective noir with fairytale creatures trapped in modern grime. Bruised neon purples, cigarette smoke, and moral complexity.
-          </p>
-          <div class="dossier-meta-footer">
-            <button class="btn btn-outline btn-inspect-dossier" data-game="wolf-among-us" style="padding: 0.35rem 0.8rem; font-size: 0.72rem;">
-              INSPECT DOSSIER
-            </button>
-            <span>STATUS: COMPLETED</span>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ========================================================================
-       7. GAME DEVELOPMENT — From Player To Creator
+       6. LOCATION C: THE MISSION ARCHIVE — PROJECTS (CLASSIFIED RECORDS)
        ======================================================================== -->
   <section class="section" id="gamedev">
     <div class="section-header">
-      <div class="classified-tag">ENGINE LAB // SECTION 06</div>
-      <h2 class="section-title">FROM PLAYER TO <span class="accent">CREATOR</span></h2>
-      <p class="section-desc">Bridging curiosity, mechanics, volumetric shaders, and interactive storytelling. Developing atmospheric prototypes.</p>
-    </div>
-
-    <!-- Tech Stack Overview -->
-    <div class="dev-overview-card tactical-box">
-      <h3 style="font-family: var(--font-heading); font-size: 1.4rem; color: #fff; letter-spacing: 1.5px;">
-        TOOLCHAIN &amp; DEVELOPMENT STACK
-      </h3>
-      <div class="tech-stack-ribbon">
-        <span class="tech-badge">UNREAL ENGINE 5</span>
-        <span class="tech-badge">UNITY 3D</span>
-        <span class="tech-badge">C++ PROGRAMMING</span>
-        <span class="tech-badge">C# SCRIPTING</span>
-        <span class="tech-badge">BLENDER 3D</span>
-        <span class="tech-badge">HLSL / GLSL SHADERS</span>
-        <span class="tech-badge">FMOD AUDIO ENGINE</span>
-        <span class="tech-badge">GIT VERSION CONTROL</span>
-      </div>
+      <div class="classified-tag">MISSION ARCHIVE // SECTION 03</div>
+      <h2 class="section-title">CLASSIFIED <span class="accent">PROJECT RECORDS</span></h2>
+      <p class="section-desc">Mission dossiers of game prototypes, engine experiments, and machine learning neural network systems. Code, architecture, and live builds.</p>
     </div>
 
     <!-- Projects Grid -->
@@ -774,10 +773,10 @@
           <img src="assets/images/gamedev-voidfall.svg" alt="Project Voidfall Screenshot" class="dev-card-img">
         </div>
         <div class="dev-card-body">
-          <span class="project-status-badge">IN ACTIVE PROTOTYPING</span>
-          <h3 class="dev-card-title">PROJECT: VOIDFALL</h3>
+          <span class="project-status-badge">CONTAINMENT LEVEL 4 // ALPHA PROTOTYPE</span>
+          <h3 class="dev-card-title">MISSION 01: PROJECT VOIDFALL</h3>
           <p class="dev-card-desc">
-            First-person psychological survival horror prototype built in Unreal Engine 5. Explores claustrophobic underground research corridors, volumetric fog, dynamic flashlight shadows, and sanity degradation mechanics.
+            First-person psychological survival horror prototype built in Unreal Engine 5. Explores claustrophobic underground research corridors, volumetric fog, dynamic flashlight shadows, sound occlusion, and sanity degradation mechanics.
           </p>
 
           <table class="project-spec-table">
@@ -791,22 +790,18 @@
                 <td>Unreal Engine 5.3 (Lumen &amp; Nanite)</td>
               </tr>
               <tr>
-                <td>STATUS</td>
-                <td>Playable Alpha Mechanics</td>
-              </tr>
-              <tr>
-                <td>CHALLENGE</td>
-                <td>Volumetric fog optimization &amp; dynamic audio occlusion</td>
+                <td>TECHNIQUE</td>
+                <td>Volumetric fog optimization, C++ game loops &amp; dynamic audio occlusion</td>
               </tr>
             </tbody>
           </table>
 
-          <div style="display: flex; gap: 0.8rem;">
-            <a href="https://github.com" target="_blank" rel="noopener" class="btn btn-outline" style="padding: 0.5rem 1rem; font-size: 0.8rem;">
-              GITHUB REPO
+          <div style="display: flex; gap: 0.8rem; flex-wrap: wrap;">
+            <a href="https://github.com/NKR7890" target="_blank" rel="noopener" class="btn btn-outline" style="padding: 0.5rem 1rem; font-size: 0.8rem;">
+              GITHUB REPO &rarr;
             </a>
-            <button class="btn btn-primary" style="padding: 0.5rem 1rem; font-size: 0.8rem;" onclick="alert('Project Voidfall demo build is packaged for internal testing. Contact for access.')">
-              REQUEST DEMO
+            <button class="btn btn-primary" style="padding: 0.5rem 1rem; font-size: 0.8rem;" onclick="alert('Project Voidfall: Playable alpha build is packaged for internal testing. Contact via Transmit terminal for access.')">
+              REQUEST INTEL DEMO
             </button>
           </div>
         </div>
@@ -818,10 +813,10 @@
           <img src="assets/images/car-skyline-r34.svg" alt="Project Drift Protocol" class="dev-card-img">
         </div>
         <div class="dev-card-body">
-          <span class="project-status-badge">PHYSICS R&amp;D</span>
-          <h3 class="dev-card-title">DRIFT PROTOCOL // 04</h3>
+          <span class="project-status-badge">PHYSICS R&amp;D // VEHICLE DYNAMICS</span>
+          <h3 class="dev-card-title">MISSION 02: DRIFT PROTOCOL // 04</h3>
           <p class="dev-card-desc">
-            Physics-based arcade midnight drift simulator inspired by 90s JDM touge battles and Need for Speed handling models. Custom slip-angle friction math, tire smoke particles, and dynamic counter-steering feedback.
+            Physics-based arcade midnight drift simulator inspired by 90s JDM touge battles and Need for Speed Underground handling models. Custom slip-angle friction math, tire smoke particles, and dynamic counter-steering feedback.
           </p>
 
           <table class="project-spec-table">
@@ -832,22 +827,61 @@
               </tr>
               <tr>
                 <td>ENGINE</td>
-                <td>Unity 2023 (Custom Wheel Colliders)</td>
-              </tr>
-              <tr>
-                <td>STATUS</td>
-                <td>Tire Physics &amp; Slip Calculation Complete</td>
+                <td>Unity (Custom Wheel Colliders &amp; Raycasts)</td>
               </tr>
               <tr>
                 <td>CHALLENGE</td>
-                <td>Balancing realistic weight transfer with arcade accessibility</td>
+                <td>Balancing realistic weight transfer with accessible arcade drift physics</td>
               </tr>
             </tbody>
           </table>
 
-          <div style="display: flex; gap: 0.8rem;">
-            <a href="https://github.com" target="_blank" rel="noopener" class="btn btn-outline" style="padding: 0.5rem 1rem; font-size: 0.8rem;">
-              SOURCE CODE
+          <div style="display: flex; gap: 0.8rem; flex-wrap: wrap;">
+            <a href="https://github.com/NKR7890" target="_blank" rel="noopener" class="btn btn-outline" style="padding: 0.5rem 1rem; font-size: 0.8rem;">
+              VIEW GITHUB CODE &rarr;
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Project 3: Machine Learning & Deep Vision Lab -->
+      <div class="dev-project-card tactical-box">
+        <div class="dev-card-media" style="background: #060810; display: flex; align-items: center; justify-content: center; min-height: 200px;">
+          <div style="font-family: var(--font-mono); color: var(--crimson-bright); font-size: 1.1rem; text-align: center; padding: 1.5rem;">
+            [TENSORFLOW &amp; KERAS // NEURAL NETWORKS]<br>
+            <span style="font-size: 0.8rem; color: #94a3b8;">Deep Computer Vision, RNNs &amp; Reinforcement Learning</span>
+          </div>
+        </div>
+        <div class="dev-card-body">
+          <span class="project-status-badge" style="border-color: var(--cyan-electric); color: var(--cyan-electric); background: rgba(0,240,255,0.1);">AI SYSTEMS LAB // SCIKIT &amp; TF</span>
+          <h3 class="dev-card-title">MISSION 03: HANDS-ON ML NEURAL LABS</h3>
+          <p class="dev-card-desc">
+            Comprehensive implementations of deep learning neural networks: Convolutional Neural Networks (CNNs) for computer vision, Recurrent Neural Networks (RNNs) for sequential analysis, Autoencoders, and Reinforcement Learning game agents.
+          </p>
+
+          <table class="project-spec-table">
+            <tbody>
+              <tr>
+                <td>STACK</td>
+                <td>Python 3, TensorFlow, Keras, NumPy, Matplotlib</td>
+              </tr>
+              <tr>
+                <td>MODULES</td>
+                <td>19 Deep Learning Labs, GPU Docker containers, Reinforcement Learning</td>
+              </tr>
+              <tr>
+                <td>LOCAL DOCS</td>
+                <td>Interactive Jupyter Notebooks &amp; Walkthrough scripts</td>
+              </tr>
+            </tbody>
+          </table>
+
+          <div style="display: flex; gap: 0.8rem; flex-wrap: wrap;">
+            <a href="handson-ml3-video-walkthrough-script.html" target="_blank" class="btn btn-outline" style="padding: 0.5rem 1rem; font-size: 0.8rem;">
+              OPEN LAB SCRIPT &rarr;
+            </a>
+            <a href="https://github.com/NKR7890" target="_blank" rel="noopener" class="btn btn-primary" style="padding: 0.5rem 1rem; font-size: 0.8rem;">
+              VIEW REPOSITORY
             </a>
           </div>
         </div>
@@ -856,128 +890,129 @@
   </section>
 
   <!-- ========================================================================
-       8. FORMULA 1 — Race Weekend
-       ======================================================================== -->
-  <section class="section" id="race-weekend">
-    <div class="section-header">
-      <div class="classified-tag">MOTORSPORT // SECTION 07</div>
-      <h2 class="section-title">RACE <span class="accent">WEEKEND</span></h2>
-      <p class="section-desc">The drama of night races, glowing titanium skid plates, 350 km/h slipstreams, and the merciless precision of telemetry data.</p>
-    </div>
-
-    <div class="f1-showcase-container">
-      <!-- User's Vintage Ferrari F1 Driver Image -->
-      <div class="f1-driver-frame tactical-box">
-        <img src="assets/images/f1-vintage-ferrari.jpg" alt="Vintage Ferrari F1 Driver in Helmet" class="f1-driver-img">
-        <div class="portrait-overlay-meta">
-          <div>
-            <span class="classified-tag" style="margin-bottom: 0;">CLASSIC F1 ERA</span>
-            <p style="font-family: var(--font-mono); font-size: 0.72rem; color: #aaa; margin-top: 4px;">RAW MECHANICAL PURITY // ZERO DRIVER AIDS</p>
-          </div>
-          <span style="font-family: var(--font-mono); font-size: 0.8rem; color: var(--crimson-bright);">MONZA V12</span>
-        </div>
-      </div>
-
-      <!-- Telemetry Dashboard -->
-      <div class="f1-telemetry-hud tactical-box">
-        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1.5rem; border-bottom: 1px solid var(--border-dim); padding-bottom: 1rem;">
-          <div>
-            <span style="font-family: var(--font-mono); font-size: 0.7rem; color: var(--crimson-bright); display: block;">CIRCUIT TELEMETRY MONITOR</span>
-            <h3 id="f1-track-name" style="font-family: var(--font-heading); font-size: 1.5rem; color: #fff;">AUTODROMO NAZIONALE MONZA</h3>
-          </div>
-          <div>
-            <select id="f1-circuit-select" class="form-select" style="padding: 0.4rem 0.8rem; font-size: 0.8rem;" aria-label="Select F1 Circuit">
-              <option value="monza">MONZA (ITALY)</option>
-              <option value="spa">SPA (BELGIUM)</option>
-              <option value="suzuka">SUZUKA (JAPAN)</option>
-              <option value="silverstone">SILVERSTONE (UK)</option>
-              <option value="singapore">MARINA BAY (NIGHT)</option>
-            </select>
-          </div>
-        </div>
-
-        <div class="hud-telemetry-grid">
-          <div class="hud-tele-metric">
-            <span class="hud-tele-label">RECORD LAP</span>
-            <div class="hud-tele-val" id="f1-lap-time">1:18.887</div>
-          </div>
-          <div class="hud-tele-metric">
-            <span class="hud-tele-label">MAX SPEED</span>
-            <div class="hud-tele-val" id="f1-top-speed">354 KM/H</div>
-          </div>
-          <div class="hud-tele-metric">
-            <span class="hud-tele-label">TRACK LENGTH</span>
-            <div class="hud-tele-val" id="f1-track-length">5.793 KM</div>
-          </div>
-        </div>
-
-        <div style="margin-bottom: 1.5rem;">
-          <img src="assets/images/f1-telemetry-monza.svg" alt="Monza Track Telemetry" style="width: 100%; height: 210px; object-fit: cover; border: 1px solid var(--border-dim); border-radius: var(--radius-sm);">
-        </div>
-
-        <p style="color: var(--text-secondary); font-size: 0.9rem; line-height: 1.6;">
-          "Motorsport is where physics, engineering obsession, and human bravery converge. Braking from 340 km/h down to 70 km/h in two seconds at Prima Variante pulling 5G under braking—it is pure violent art."
-        </p>
-      </div>
-    </div>
-
-    <!-- Editorial Personal Notes on F1 -->
-    <div class="f1-curated-dossier">
-      <div class="f1-info-card tactical-box">
-        <h4>DRIVING &amp; RACE CRAFT</h4>
-        <p>Studying throttle modulation, late-braking maneuvers into chicanes, and the delicate art of tire thermal management over high-degradation 50-lap stints.</p>
-      </div>
-      <div class="f1-info-card tactical-box">
-        <h4>AERODYNAMICS &amp; GROUND EFFECT</h4>
-        <p>The dark sorcery of Venturi tunnels, ride-height stiffness, downforce vs. straight-line drag compromises, and DRS vortex management at high velocities.</p>
-      </div>
-      <div class="f1-info-card tactical-box">
-        <h4>NIGHT RACING DRAMA</h4>
-        <p>Nothing rivals the visual violence of night races—glowing red brake discs at 1,000°C, floodlit curbs, sparks scattering across the asphalt, and relentless humidity.</p>
-      </div>
-    </div>
-  </section>
-
-  <!-- ========================================================================
-       9. AUTOMOTIVE CULTURE — The Garage // Built Not Bought
+       7. LOCATION D: THE UNDERGROUND GARAGE — FUTURISTIC SUPERCARS
        ======================================================================== -->
   <section class="section" id="the-garage">
     <div class="section-header">
-      <div class="classified-tag">MIDNIGHT BUILDS // SECTION 08</div>
-      <h2 class="section-title">THE GARAGE // <span class="accent">BUILT NOT BOUGHT</span></h2>
-      <p class="section-desc">Underground garage at midnight: concrete walls, tire smoke, V12 intake roar, and the uncompromising art of mechanical customization.</p>
+      <div class="classified-tag">UNDERGROUND GARAGE // SECTION 04</div>
+      <h2 class="section-title">THE UNDERGROUND GARAGE // <span class="accent">FUTURISTIC SUPERCARS</span></h2>
+      <p class="section-desc">An atmospheric industrial garage at midnight: concrete walls, wet reflective floors, blood-red LED headlights, carbon-fiber widebodies, and dramatic automotive lighting.</p>
     </div>
 
-    <!-- Featured Masterpiece: Lamborghini Diablo -->
-    <div class="garage-hero-card tactical-box">
-      <div class="garage-hero-split">
-        <div class="garage-hero-media">
-          <img src="assets/images/garage-diablo.jpg" alt="Lamborghini Diablo V12 at Vintage Gas Station" class="garage-hero-img">
-        </div>
-        <div class="garage-hero-info">
-          <span class="classified-tag" style="margin-bottom: 0.5rem;">DREAM BUILD // ICONIC SUPERCARS</span>
-          <h3>LAMBORGHINI DIABLO</h3>
-          <span class="car-engine-spec">5.7L NATURALLY ASPIRATED V12 // 492 HP // 4.1s 0-60</span>
-          <p>
-            Combining jaw-dropping aesthetics with raw, unbridled power, the Diablo is the epitome of Italian engineering and retro supercar excess. Its V12 engine roars to life with mechanical fury, propelling you into an era where cars demanded absolute physical respect. Scissor doors, pop-up headlamps, deep dish alloys, and zero driver assists.
-          </p>
-          <div class="dossier-meta-footer">
-            <span>DRIVETRAIN: REAR-MID ENGINE • MANUAL GATED SHIFTER</span>
-            <span style="color: var(--crimson-bright);">TOP SPEED: 202 MPH</span>
+    <!-- 7 Supercar Interactive Showroom Hub -->
+    <div class="garage-showcase-hub">
+      <!-- Selector Tabs for All 7 Supercars -->
+      <div class="supercar-tabs-nav" role="tablist" aria-label="Supercar Selector">
+        <button class="supercar-tab-btn active" data-car="countach" role="tab" aria-selected="true">LAMBORGHINI COUNTACH // CYBER</button>
+        <button class="supercar-tab-btn" data-car="kimera" role="tab" aria-selected="false">KIMERA EVO37 // REDLINE</button>
+        <button class="supercar-tab-btn" data-car="clk" role="tab" aria-selected="false">MERCEDES CLK GTR // GT1</button>
+        <button class="supercar-tab-btn" data-car="hoonicorn" role="tab" aria-selected="false">HOONICORN V2 // MUSTANG</button>
+        <button class="supercar-tab-btn" data-car="pikespeak" role="tab" aria-selected="false">PIKES PEAK // TIME ATTACK</button>
+        <button class="supercar-tab-btn" data-car="gt40" role="tab" aria-selected="false">FORD GT40 // LE MANS #6</button>
+        <button class="supercar-tab-btn" data-car="f40" role="tab" aria-selected="false">FERRARI F40 // PROTOTYPE</button>
+      </div>
+
+      <!-- Main Display Stage with Animated Transitions & Auto-Tour -->
+      <div class="supercar-display-stage">
+        <div class="supercar-viewport-stage">
+          <!-- Cinematic Tour Header Bar -->
+          <div class="showroom-tour-bar">
+            <button class="btn btn-outline" id="btn-toggle-tour" style="padding: 0.35rem 0.85rem; font-size: 0.72rem;">
+              <span>&#8635; AUTO TOUR: <strong id="tour-status" style="color: var(--crimson-bright);">ACTIVE</strong></span>
+            </button>
+            <div class="tour-progress-track">
+              <div class="tour-progress-fill" id="tour-progress-fill"></div>
+            </div>
+            <span style="font-family: var(--font-mono); font-size: 0.7rem; color: #64748b;">SHOWROOM 4K</span>
+          </div>
+
+          <div class="supercar-img-wrapper">
+            <!-- Prev & Next Overlay Buttons -->
+            <button class="showroom-arrow-btn prev" id="showroom-prev-btn" aria-label="Previous Supercar">&#10094;</button>
+            <button class="showroom-arrow-btn next" id="showroom-next-btn" aria-label="Next Supercar">&#10095;</button>
+
+            <!-- Active Graded Image -->
+            <img id="supercar-active-img" src="assets/images/car-countach-cyber.jpg" alt="Lamborghini Countach Cyber Widebody" class="supercar-img">
+            
+            <!-- Animated Glitch & Scanline Sweep Overlays -->
+            <div class="glitch-flash-overlay" id="glitch-flash"></div>
+            <div class="scanline-sweep" id="scanline-sweep"></div>
+            <div class="showroom-floor-reflection"></div>
+          </div>
+          
+          <!-- Interactive Lighting & Sound Actions -->
+          <div class="supercar-actions-bar" style="padding: 0.85rem 1rem; background: rgba(8, 9, 14, 0.95); border-top: 1px solid rgba(229, 9, 20, 0.25);">
+            <button class="btn btn-primary" id="btn-garage-rev-engine" style="padding: 0.45rem 1rem; font-size: 0.78rem;">
+              <span>&#128266; REV ENGINE [AUDIO]</span>
+            </button>
+            <button class="btn btn-outline" id="btn-toggle-headlights" style="padding: 0.45rem 1rem; font-size: 0.78rem;">
+              <span>HEADLIGHTS: <span id="status-headlights" style="color: var(--crimson-bright);">ON</span></span>
+            </button>
+            <button class="btn btn-outline" id="btn-toggle-underglow" style="padding: 0.45rem 1rem; font-size: 0.78rem;">
+              <span>UNDERGLOW: <span id="status-underglow" style="color: var(--crimson-bright);">BLOOD RED</span></span>
+            </button>
           </div>
         </div>
+
+        <!-- Telemetry & Specs Breakdown -->
+        <div class="supercar-intel-pane">
+          <span class="supercar-flagship-tag" id="car-flagship-tag">FLAGSHIP 01 // SLAMMED AERO MONSTER</span>
+          <h3 class="supercar-name" id="car-display-name">LAMBORGHINI COUNTACH</h3>
+          <div class="supercar-variant" id="car-display-variant">CYBERPUNK WIDEBODY // TOYO TIRES</div>
+
+          <p class="supercar-mods-desc" id="car-display-desc">
+            Slammed ultra-wide stance, custom chassis-mounted GT wing, aggressive front canards, deep-dish custom alloys wrapped in Toyo Proxes, and dark obsidian carbon finish.
+          </p>
+
+          <div class="supercar-spec-grid">
+            <div class="spec-cell">
+              <div class="spec-cell-label">POWERTRAIN</div>
+              <div class="spec-cell-value" id="spec-powertrain">5.2L NATURALLY ASPIRATED V12</div>
+            </div>
+            <div class="spec-cell">
+              <div class="spec-cell-label">POWER OUTPUT</div>
+              <div class="spec-cell-value highlight" id="spec-power">580 HP // REAR-MID ENGINE</div>
+            </div>
+            <div class="spec-cell">
+              <div class="spec-cell-label">0-60 MPH</div>
+              <div class="spec-cell-value" id="spec-060">3.6 SECONDS</div>
+            </div>
+            <div class="spec-cell">
+              <div class="spec-cell-label">TOP SPEED</div>
+              <div class="spec-cell-value highlight" id="spec-topspeed">208 MPH</div>
+            </div>
+            <div class="spec-cell">
+              <div class="spec-cell-label">AERO SUITE</div>
+              <div class="spec-cell-value" id="spec-aero">CHASSIS GT WING &amp; SPLITTER</div>
+            </div>
+            <div class="spec-cell">
+              <div class="spec-cell-label">DRIVETRAIN</div>
+              <div class="spec-cell-value" id="spec-drivetrain">REAR-WHEEL DRIVE // 5-SPEED GATED</div>
+            </div>
+          </div>
+
+          <div class="dossier-meta-footer">
+            <span>FINISH: OBSIDIAN MATTE &bull; BLOOD-RED ACCENTS</span>
+            <span style="color: var(--crimson-bright);">SECTOR: UNDERGROUND GARAGE</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Required Ethical Disclaimer -->
+      <div class="garage-disclaimer">
+        <strong>LEGAL &amp; ATTRIBUTION NOTICE:</strong> All featured vehicles represent original futuristic aesthetic concept tributes and digital design studies. I do not claim personal ownership or original OEM vehicle design of these legendary automobiles.
       </div>
     </div>
 
     <!-- Interactive Configurator: "Build Your Dream Car" -->
-    <div class="car-configurator-box tactical-box">
+    <div class="car-configurator-box tactical-box" style="margin-top: 3rem;">
       <div style="border-bottom: 1px solid var(--border-dim); padding-bottom: 1rem; margin-bottom: 1.5rem; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem;">
         <div>
-          <span class="classified-tag">INTERACTIVE CONCEPT</span>
-          <h3 style="font-family: var(--font-heading); font-size: 1.6rem; color: #fff; letter-spacing: 1.5px;">BUILD YOUR DREAM MACHINE</h3>
+          <span class="classified-tag">INTERACTIVE LAB</span>
+          <h3 style="font-family: var(--font-heading); font-size: 1.6rem; color: #fff; letter-spacing: 1.5px;">BUILD YOUR CUSTOM REDLINE MACHINE</h3>
         </div>
         <button class="btn btn-primary" id="btn-rev-engine" style="padding: 0.45rem 1.1rem; font-size: 0.8rem;">
-          <span>🔊 REV ENGINE</span>
+          <span>&#128266; REV ENGINE</span>
         </button>
       </div>
 
@@ -985,21 +1020,12 @@
         <!-- Live SVG Render Pane -->
         <div class="car-canvas-preview">
           <svg id="car-render-svg" viewBox="0 0 600 280" width="100%" height="220" style="overflow: visible;">
-            <!-- Ground shadow -->
             <ellipse cx="300" cy="245" rx="260" ry="14" fill="#000" opacity="0.8"/>
-            
-            <!-- Rear Aero Wing (Dynamically Toggled) -->
             <path id="car-aero-path" d="M70 120 H200 L180 140 H90 Z" fill="#181820" stroke="#ff2a4b" stroke-width="1.5"/>
-
-            <!-- Main Car Body Shell -->
             <path id="car-body-path" d="M80 220 C90 190 140 160 210 150 L340 145 C410 145 470 170 510 200 L540 220 C545 225 540 235 520 238 L75 238 C65 235 70 225 80 220 Z" 
                   fill="#e50914" stroke="#ffffff" stroke-width="0.8" style="transition: fill 0.3s; filter: drop-shadow(0 0 15px rgba(229, 9, 20, 0.4));"/>
-            
-            <!-- Cabin Glass Canopy -->
             <path d="M210 150 L270 115 L380 115 L430 150 Z" fill="#0a0c10" stroke="#334155" stroke-width="1.5"/>
             <path d="M280 120 L370 120 L410 148 L230 148 Z" fill="#111827" opacity="0.8"/>
-
-            <!-- Wheels (Front & Rear) -->
             <circle cx="160" cy="235" r="32" fill="#090a0f" stroke="#475569" stroke-width="4"/>
             <circle cx="160" cy="235" r="18" fill="#181a24" stroke="#ff2a4b" stroke-width="2"/>
             <circle cx="440" cy="235" r="32" fill="#090a0f" stroke="#475569" stroke-width="4"/>
@@ -1008,9 +1034,9 @@
 
           <!-- Live Estimated Telemetry Output -->
           <div style="display: flex; gap: 2rem; margin-top: 1.5rem; font-family: var(--font-mono); font-size: 0.8rem; color: #888;">
-            <div>EST. POWER: <span id="cfg-bhp" style="color: var(--crimson-bright); font-weight: bold;">492 HP</span></div>
-            <div>0-60 MPH: <span id="cfg-060" style="color: #fff; font-weight: bold;">4.1s</span></div>
-            <div>CURB WEIGHT: <span id="cfg-weight" style="color: var(--cyan-electric); font-weight: bold;">1,575 KG</span></div>
+            <div>EST. POWER: <span id="cfg-bhp" style="color: var(--crimson-bright); font-weight: bold;">720 HP</span></div>
+            <div>0-60 MPH: <span id="cfg-060" style="color: #fff; font-weight: bold;">3.2s</span></div>
+            <div>CURB WEIGHT: <span id="cfg-weight" style="color: var(--cyan-electric); font-weight: bold;">1,100 KG</span></div>
           </div>
         </div>
 
@@ -1048,59 +1074,213 @@
         </div>
       </div>
     </div>
+  </section>
 
-    <!-- Additional Garage Builds Grid -->
-    <div class="garage-cards-grid">
-      <!-- Build 1: Skyline R34 -->
-      <div class="car-build-card tactical-box">
-        <div class="car-build-media">
-          <img src="assets/images/car-skyline-r34.svg" alt="Nissan Skyline GT-R R34" class="car-build-img">
-        </div>
-        <div class="car-build-body">
-          <h4 style="font-family: var(--font-heading); font-size: 1.4rem; color: #fff; margin-bottom: 0.3rem;">NISSAN SKYLINE GT-R (R34)</h4>
-          <span style="font-family: var(--font-mono); font-size: 0.75rem; color: #c084fc; display: block; margin-bottom: 0.8rem;">CATEGORY: JDM LEGENDS // RB26DETT</span>
-          <p style="font-size: 0.9rem; color: var(--text-secondary); line-height: 1.6; margin-bottom: 1.25rem;">
-            Twin-turbocharged inline-6, ATTESA E-TS Pro all-wheel drive, Midnight Purple III paintwork, Volk TE37 forged wheels, and titanium exhaust. The ultimate expression of 90s Japanese technological supremacy.
-          </p>
-          <div class="dossier-meta-footer">
-            <span>POWER: 620 BHP (EST.)</span>
-            <span style="color: var(--crimson-bright);">TOKYO MIDNIGHT</span>
-          </div>
+  <!-- ========================================================================
+       8. THE SOUND LAB — BEYOND THE VISUALS (MUSIC & GAME AUDIO)
+       ======================================================================== -->
+  <section class="section" id="sound-lab">
+    <div class="section-header">
+      <div class="classified-tag">ACOUSTICS LAB // SECTION 05</div>
+      <h2 class="section-title">THE SOUND LAB // <span class="accent">BEYOND THE VISUALS</span></h2>
+      <p class="section-desc">A dark recording studio inside a futuristic underground game-development facility. Audio waveforms, glowing red sound meters, mixing-console interface, and atmospheric sound design.</p>
+    </div>
+
+    <!-- 3 Creative Identity Role Cards -->
+    <div class="sound-roles-grid">
+      <!-- Role 1: Singer / Vocalist -->
+      <div class="sound-role-card">
+        <div class="classified-tag" style="margin-bottom: 0.5rem;">VOCAL TRACKS</div>
+        <h4 class="sound-role-title">SINGER / VOCALIST</h4>
+        <div class="sound-role-sub">MELODIC EXPRESSION &bull; VOCAL RECORDINGS</div>
+        <p style="font-size: 0.88rem; color: var(--text-secondary); line-height: 1.6; margin-bottom: 1rem;">
+          Passionate about vocal performance and emotional delivery. Exploring melodic phrasing, dynamic intensity, and expressive acoustic recordings.
+        </p>
+        <div class="division-pills">
+          <span class="division-pill">Vocal performance</span>
+          <span class="division-pill">Melodic expression</span>
+          <span class="division-pill">Musical interpretation</span>
+          <span class="division-pill">Vocal recordings</span>
         </div>
       </div>
 
-      <!-- Build 2: Porsche 964 Turbo -->
-      <div class="car-build-card tactical-box">
-        <div class="car-build-media">
-          <img src="assets/images/car-porsche-964.svg" alt="Porsche 911 964 Turbo" class="car-build-img">
-        </div>
-        <div class="car-build-body">
-          <h4 style="font-family: var(--font-heading); font-size: 1.4rem; color: #fff; margin-bottom: 0.3rem;">PORSCHE 911 (964) TURBO</h4>
-          <span style="font-family: var(--font-mono); font-size: 0.75rem; color: #ef4444; display: block; margin-bottom: 0.8rem;">CATEGORY: RESTOMODS &amp; CLASSICS</span>
-          <p style="font-size: 0.9rem; color: var(--text-secondary); line-height: 1.6; margin-bottom: 1.25rem;">
-            Air-cooled 3.6L boxer turbo, widebody rear flares, whale-tail spoiler, and modern coilover suspension. Slate graphite paint with blood red leather bucket seats. Unforgiving mechanical purity.
-          </p>
-          <div class="dossier-meta-footer">
-            <span>POWER: 450 BHP</span>
-            <span style="color: var(--crimson-bright);">AIR-COOLED</span>
-          </div>
+      <!-- Role 2: Guitarist -->
+      <div class="sound-role-card">
+        <div class="classified-tag" style="margin-bottom: 0.5rem;">SIX STRINGS</div>
+        <h4 class="sound-role-title">GUITARIST</h4>
+        <div class="sound-role-sub">RIFFS &bull; ATMOSPHERIC MELODIES &bull; EXPERIMENTATION</div>
+        <p style="font-size: 0.88rem; color: var(--text-secondary); line-height: 1.6; margin-bottom: 1rem;">
+          Exploring tube-driven tone, dark atmospheric progressions, heavy distortion, melodic leads, and moody arrangements inspired by alternative and post-rock.
+        </p>
+        <div class="division-pills">
+          <span class="division-pill">Guitar playing</span>
+          <span class="division-pill">Riffs &amp; melodies</span>
+          <span class="division-pill">Musical arrangements</span>
+          <span class="division-pill">Tone sculpting</span>
         </div>
       </div>
 
-      <!-- Build 3: BMW M3 GTR -->
-      <div class="car-build-card tactical-box">
-        <div class="car-build-media">
-          <img src="assets/images/car-m3-gtr.svg" alt="BMW M3 GTR E46" class="car-build-img">
+      <!-- Role 3: Game Audio & Sound Engineer -->
+      <div class="sound-role-card">
+        <div class="classified-tag" style="margin-bottom: 0.5rem;">AUDIO SYSTEMS</div>
+        <h4 class="sound-role-title">GAME AUDIO &amp; SOUND ENGINEER</h4>
+        <div class="sound-role-sub">HORROR AMBIENCE &bull; FOLEY &bull; INTERACTIVE AUDIO</div>
+        <p style="font-size: 0.88rem; color: var(--text-secondary); line-height: 1.6; margin-bottom: 1rem;">
+          Designing unsettling horror ambience, mechanical warnings, footsteps, environmental reverberation, and dynamic interactive audio implementation.
+        </p>
+        <div class="division-pills">
+          <span class="division-pill">Environmental sound</span>
+          <span class="division-pill">Horror ambience</span>
+          <span class="division-pill">Cinematic audio</span>
+          <span class="division-pill">Sound mixing &amp; optimization</span>
         </div>
-        <div class="car-build-body">
-          <h4 style="font-family: var(--font-heading); font-size: 1.4rem; color: #fff; margin-bottom: 0.3rem;">BMW M3 GTR (E46)</h4>
-          <span style="font-family: var(--font-mono); font-size: 0.75rem; color: #38bdf8; display: block; margin-bottom: 0.8rem;">CATEGORY: TRACK WEAPONS // P60B40 V8</span>
-          <p style="font-size: 0.9rem; color: var(--text-secondary); line-height: 1.6; margin-bottom: 1.25rem;">
-            Straight-cut gear whine, side-exit race exhausts, carbon fiber widebody, and the heart of the legendary 2005 Rockport street racing folklore. Raw race pedigree brought to the street.
-          </p>
-          <div class="dossier-meta-footer">
-            <span>POWER: 444 BHP</span>
-            <span style="color: var(--crimson-bright);">ALMS CHAMPION</span>
+      </div>
+    </div>
+
+    <!-- Interactive Official Soundtrack Station (6 Audio Transmissions) -->
+    <div class="tactical-box" style="margin-bottom: 2rem; border-left: 3px solid var(--crimson-bright);">
+      <div style="display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid rgba(229, 9, 20, 0.3); padding-bottom: 0.85rem; margin-bottom: 1.25rem; flex-wrap: wrap; gap: 1rem;">
+        <div>
+          <span class="classified-tag">BACKGROUND TRANSMISSIONS</span>
+          <h3 style="font-family: var(--font-heading); font-size: 1.6rem; color: #fff; letter-spacing: 1.5px;">
+            ATMOSPHERIC SOUNDTRACK ARCHIVE // 6 CHANNELS
+          </h3>
+        </div>
+        <div style="font-family: var(--font-mono); font-size: 0.75rem; color: var(--crimson-bright);">
+          &#9679; REAL-TIME AMBIENT RED LIGHTING LINKED
+        </div>
+      </div>
+
+      <p style="color: var(--text-secondary); font-size: 0.9rem; margin-bottom: 1.5rem;">
+        Select any transmission channel below to stream in the background. The website's perimeter ambient red lighting dynamically pulses in real-time to the bass frequencies and rhythm.
+      </p>
+
+      <div class="theme-options-grid" id="sound-lab-jukebox-grid" style="grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1rem;">
+        <div class="theme-card-btn active" data-track-idx="0" style="cursor: pointer;">
+          <div style="display: flex; justify-content: space-between; align-items: flex-start;">
+            <span class="division-role-num">CH 01 // SURVIVAL HORROR</span>
+            <span class="playlist-item-badge">PLAYING</span>
+          </div>
+          <div class="theme-card-title" style="font-size: 1.05rem; margin-top: 0.35rem;">The Last of Us [Theme]</div>
+          <div class="theme-card-desc">Gustavo Santaolalla &bull; Acoustic Guitar &bull; Dark Solitude</div>
+        </div>
+
+        <div class="theme-card-btn" data-track-idx="1" style="cursor: pointer;">
+          <div style="display: flex; justify-content: space-between; align-items: flex-start;">
+            <span class="division-role-num">CH 02 // URBAN NOIR</span>
+            <span class="playlist-item-badge" style="color: var(--amber-warning); border-color: rgba(245,158,11,0.4);">GTA IV</span>
+          </div>
+          <div class="theme-card-title" style="font-size: 1.05rem; margin-top: 0.35rem;">Soviet Connection</div>
+          <div class="theme-card-desc">Michael Hunter &bull; Rainy Asphalt &bull; String Tension</div>
+        </div>
+
+        <div class="theme-card-btn" data-track-idx="2" style="cursor: pointer;">
+          <div style="display: flex; justify-content: space-between; align-items: flex-start;">
+            <span class="division-role-num">CH 03 // CYBERPUNK</span>
+            <span class="playlist-item-badge" style="color: var(--cyan-electric); border-color: rgba(0,240,255,0.4);">GTA V</span>
+          </div>
+          <div class="theme-card-title" style="font-size: 1.05rem; margin-top: 0.35rem;">Welcome to Los Santos</div>
+          <div class="theme-card-desc">Oh No &bull; West Coast Synth &bull; Heist Atmosphere</div>
+        </div>
+
+        <div class="theme-card-btn" data-track-idx="3" style="cursor: pointer;">
+          <div style="display: flex; justify-content: space-between; align-items: flex-start;">
+            <span class="division-role-num">CH 04 // UNDERGROUND TOUGE</span>
+            <span class="playlist-item-badge" style="color: #ff3366; border-color: rgba(255,51,102,0.4);">NFS MW</span>
+          </div>
+          <div class="theme-card-title" style="font-size: 1.05rem; margin-top: 0.35rem;">Nine Thou [Superstars Remix]</div>
+          <div class="theme-card-desc">Styles of Beyond &bull; V8 Straight Whine &bull; High Octane</div>
+        </div>
+
+        <div class="theme-card-btn" data-track-idx="4" style="cursor: pointer;">
+          <div style="display: flex; justify-content: space-between; align-items: flex-start;">
+            <span class="division-role-num">CH 05 // GOTHIC REQUIEM</span>
+            <span class="playlist-item-badge" style="color: #818cf8; border-color: rgba(129,140,248,0.4);">EXPEDITION 33</span>
+          </div>
+          <div class="theme-card-title" style="font-size: 1.05rem; margin-top: 0.35rem;">Alicia [Main Menu Theme]</div>
+          <div class="theme-card-desc">Clair Obscur: Expedition 33 &bull; Dark Melodic Piano &bull; Melancholy</div>
+        </div>
+
+        <div class="theme-card-btn" data-track-idx="5" style="cursor: pointer;">
+          <div style="display: flex; justify-content: space-between; align-items: flex-start;">
+            <span class="division-role-num">CH 06 // NEON CRUISE</span>
+            <span class="playlist-item-badge">SYNTHWAVE</span>
+          </div>
+          <div class="theme-card-title" style="font-size: 1.05rem; margin-top: 0.35rem;">Midnight City [Night Drive]</div>
+          <div class="theme-card-desc">M83 &bull; Late-Night Highway &bull; Dreamy Synth Progression</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Interactive Mixing Console Deck -->
+    <div class="sound-console-deck tactical-box">
+      <div style="display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid rgba(229, 9, 20, 0.3); padding-bottom: 1rem; margin-bottom: 1.5rem; flex-wrap: wrap; gap: 1rem;">
+        <div>
+          <span class="classified-tag">STUDIO DECK</span>
+          <h3 style="font-family: var(--font-heading); font-size: 1.5rem; color: #fff; letter-spacing: 1.5px;">UNDERGROUND SOUND ENGINE &amp; MIXER</h3>
+        </div>
+        <div style="display: flex; gap: 0.75rem; align-items: center;">
+          <button class="btn btn-primary" id="btn-toggle-drone" style="padding: 0.4rem 1rem; font-size: 0.78rem;">
+            <span>&#127911; HORROR DRONE: <span id="drone-status">OFF</span></span>
+          </button>
+          <button class="btn btn-outline" id="btn-toggle-geiger" style="padding: 0.4rem 1rem; font-size: 0.78rem;">
+            <span>GEIGER TICKS: <span id="geiger-status">OFF</span></span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Real-Time Waveform Visualizer -->
+      <div class="waveform-canvas-box">
+        <canvas id="sound-lab-waveform" width="800" height="90"></canvas>
+      </div>
+
+      <!-- Glowing VU Meters Simulation -->
+      <div class="console-meter-row">
+        <div style="font-family: var(--font-mono); font-size: 0.75rem; color: #94a3b8;">MASTER OUTPUT [L/R]:</div>
+        <div class="vu-meter-bar" id="vu-meter-left">
+          <span class="vu-segment active-green"></span>
+          <span class="vu-segment active-green"></span>
+          <span class="vu-segment active-green"></span>
+          <span class="vu-segment active-green"></span>
+          <span class="vu-segment active-green"></span>
+          <span class="vu-segment active-amber"></span>
+          <span class="vu-segment active-amber"></span>
+          <span class="vu-segment active-red"></span>
+        </div>
+        <div class="vu-meter-bar" id="vu-meter-right">
+          <span class="vu-segment active-green"></span>
+          <span class="vu-segment active-green"></span>
+          <span class="vu-segment active-green"></span>
+          <span class="vu-segment active-green"></span>
+          <span class="vu-segment active-green"></span>
+          <span class="vu-segment active-amber"></span>
+          <span class="vu-segment active-amber"></span>
+          <span class="vu-segment active-red"></span>
+        </div>
+        <div style="font-family: var(--font-mono); font-size: 0.75rem; color: var(--crimson-bright); margin-left: auto;">
+          PEAK: -1.2 dB &bull; SAMPLE RATE: 48 kHz
+        </div>
+      </div>
+
+      <!-- Custom Stems / Work Slots Framework -->
+      <div style="border-top: 1px solid rgba(255, 255, 255, 0.08); padding-top: 1.5rem;">
+        <span class="classified-tag">CUSTOM TRACK SLOTS // READY FOR DROP-IN</span>
+        <div class="stem-slots-container">
+          <div class="stem-slot-card">
+            <div class="stem-slot-title">[STEM 01] LEAD VOCALS</div>
+            <div class="stem-slot-hint">Ready for custom microphone recordings &amp; singing takes.</div>
+          </div>
+          <div class="stem-slot-card">
+            <div class="stem-slot-title">[STEM 02] ELECTRIC GUITAR</div>
+            <div class="stem-slot-hint">Ready for high-gain valve distortion &amp; atmospheric riffs.</div>
+          </div>
+          <div class="stem-slot-card">
+            <div class="stem-slot-title">[STEM 03] HORROR AMBIENCE</div>
+            <div class="stem-slot-hint">Synthesized sub-bass drone and biohazard emergency alarms.</div>
+          </div>
+          <div class="stem-slot-card">
+            <div class="stem-slot-title">[STEM 04] GAME FOLEY</div>
+            <div class="stem-slot-hint">Footsteps on wet metal grates, mechanical latch sound design.</div>
           </div>
         </div>
       </div>
@@ -1108,79 +1288,305 @@
   </section>
 
   <!-- ========================================================================
-       10. CONTACT SECTION — Let's Create Something
+       INTEL ARCHIVES: ART, GAMING DOSSIERS, & F1 MOTORSPORT (PRESERVED & UPGRADED)
        ======================================================================== -->
-  <section class="section" id="contact">
+  <!-- Art Gallery -->
+  <section class="section" id="art">
     <div class="section-header">
-      <div class="classified-tag">DIRECT TRANSMISSION // SECTION 09</div>
-      <h2 class="section-title">HAVE AN IDEA? <span class="accent">LET'S BRING IT TO LIFE.</span></h2>
-      <p class="section-desc">Open for music collaborations, custom art commissions, game dev brainstorming, or automotive build discussions.</p>
+      <div class="classified-tag">VISUAL GALLERY // SECTION 06</div>
+      <h2 class="section-title">SKETCHES FROM <span class="accent">ANOTHER WORLD</span></h2>
+      <p class="section-desc">Dark noir sketches, psychological concept art, gothic architecture, and raw pencil renderings born from late-night solitude.</p>
     </div>
 
-    <div class="contact-grid">
-      <!-- Contact Info & Socials -->
-      <div class="contact-info-panel">
-        <h3>COMMUNICATION CHANNELS</h3>
-        <p>
-          Whether you want to lay down heavy guitar riffs, build a gritty survival horror prototype, commission dark gothic illustrations, or talk car tuning over black coffee—reach out directly.
-        </p>
+    <!-- Gallery Categories Filter -->
+    <div class="art-filter-bar">
+      <button class="filter-btn active" data-filter="all">ALL WORKS</button>
+      <button class="filter-btn" data-filter="gothic">GOTHIC ARCHITECTURE</button>
+      <button class="filter-btn" data-filter="dark">DARK NOIR / FIGURES</button>
+      <button class="filter-btn" data-filter="concept">SURREAL CONCEPT</button>
+    </div>
 
-        <div class="contact-methods">
-          <a href="mailto:nakshatra.meshram@example.com" class="contact-method-link">
-            <span>✉️</span>
-            <span>nakshatra.meshram@example.com</span>
-          </a>
-          <a href="https://instagram.com" target="_blank" rel="noopener" class="contact-method-link">
-            <span>📷</span>
-            <span>instagram.com/nakshatra_creates</span>
-          </a>
-          <a href="https://youtube.com" target="_blank" rel="noopener" class="contact-method-link">
-            <span>▶️</span>
-            <span>youtube.com/@nakshatramusic</span>
-          </a>
-          <a href="https://github.com" target="_blank" rel="noopener" class="contact-method-link">
-            <span>⚡</span>
-            <span>github.com/nakshatrameshram</span>
-          </a>
+    <!-- Art Showcase Grid -->
+    <div class="art-gallery-grid">
+      <!-- Art 1: Gothic Cathedral -->
+      <div class="art-card tactical-box" data-category="gothic" data-title="GOTHIC CATHEDRAL SPIRE" data-desc="Pencil and ink study of towering gothic cathedral spires piercing into a stormy midnight sky. Heavy contrast, distressed shadows, and sacred architectural geometry." data-img="assets/images/bg-gothic-cathedral-moon.jpg">
+        <div class="art-card-media">
+          <img src="assets/images/bg-gothic-cathedral-moon.jpg" alt="Gothic Cathedral Drawing" class="art-card-img" loading="lazy">
+          <div class="art-hover-overlay">
+            <span class="btn-inspect">INSPECT SKETCH [&#128065;]</span>
+          </div>
         </div>
-
-        <!-- Terminal Status Display -->
-        <div id="contact-status-msg" style="display: none; padding: 1rem; border: 1px solid var(--crimson-bright); font-family: var(--font-mono); font-size: 0.8rem; background: rgba(0,0,0,0.8); border-radius: var(--radius-sm);">
+        <div class="art-card-info">
+          <span class="art-category-tag">GOTHIC ARCHITECTURE</span>
+          <h3 class="art-card-title">GOTHIC CATHEDRAL SPIRE</h3>
+          <p class="art-card-meta">GRAPHITE ON PAPER &bull; 2024</p>
         </div>
       </div>
 
-      <!-- Tactical Terminal Form -->
-      <div class="contact-form-panel tactical-box">
-        <form id="contact-terminal-form" novalidate>
+      <!-- Art 2: Fallen Angel -->
+      <div class="art-card tactical-box" data-category="dark" data-title="THE FALLEN ANGEL" data-desc="Emotional and dark figurative rendering exploring human fragility, rebellion, and grief. Heavy shading with charcoal and 6B graphite." data-img="assets/images/art-fallen-angel.jpg">
+        <div class="art-card-media">
+          <img src="assets/images/art-fallen-angel.jpg" alt="The Fallen Angel Artwork" class="art-card-img" loading="lazy">
+          <div class="art-hover-overlay">
+            <span class="btn-inspect">INSPECT SKETCH [&#128065;]</span>
+          </div>
+        </div>
+        <div class="art-card-info">
+          <span class="art-category-tag">DARK NOIR / FIGURES</span>
+          <h3 class="art-card-title">THE FALLEN ANGEL</h3>
+          <p class="art-card-meta">CHARCOAL &amp; BLENDING STUMP</p>
+        </div>
+      </div>
+
+      <!-- Art 3: Eldritch Staircase -->
+      <div class="art-card tactical-box" data-category="concept" data-title="ELDRITCH DESCENT" data-desc="Surreal psychological staircase leading into an unknown subterranean abyss. Explores perspective distortion, liminal architecture, and quiet dread." data-img="assets/images/bg-blood-eclipse-portal.jpg">
+        <div class="art-card-media">
+          <img src="assets/images/bg-blood-eclipse-portal.jpg" alt="Eldritch Descent Artwork" class="art-card-img" loading="lazy">
+          <div class="art-hover-overlay">
+            <span class="btn-inspect">INSPECT SKETCH [&#128065;]</span>
+          </div>
+        </div>
+        <div class="art-card-info">
+          <span class="art-category-tag">SURREAL CONCEPT</span>
+          <h3 class="art-card-title">ELDRITCH DESCENT</h3>
+          <p class="art-card-meta">GRAPHITE CONCEPT STUDY</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gaming Dossiers -->
+  <section class="section" id="gaming">
+    <div class="section-header">
+      <div class="classified-tag">CLASSIFIED INTEL // SECTION 07</div>
+      <h2 class="section-title">WORLDS THAT <span class="accent">SHAPED MY IMAGINATION</span></h2>
+      <p class="section-desc">Interactive archives of the video games whose atmospheres, soundscapes, and design philosophies inspire PROJECT REDLINE.</p>
+    </div>
+
+    <div class="gaming-grid">
+      <!-- Game 1: Resident Evil Requiem -->
+      <div class="game-dossier-card tactical-box" data-game="resident-evil" data-title="RESIDENT EVIL: REQUIEM" data-genre="SURVIVAL HORROR // BIOHAZARD ARCHITECTURE &amp; TENSION" data-body="The pinnacle masterclass in resource scarcity, biohazard environments, dynamic flashlight shadows, and quiet psychological dread. Resident Evil's abandoned underground laboratories, desolate biohazard ruins, and ominous crimson emergency beacons directly established the aesthetic foundation of PROJECT REDLINE." data-img="assets/images/game-resident-evil.jpg">
+        <div class="game-card-media">
+          <img src="assets/images/game-resident-evil.jpg" alt="Resident Evil Requiem Dossier" class="game-card-img" loading="lazy">
+          <div class="dossier-stamp">ARCHIVE #01</div>
+        </div>
+        <div class="game-card-body">
+          <span class="game-genre-badge">SURVIVAL HORROR</span>
+          <h3 class="game-title">RESIDENT EVIL</h3>
+          <p class="game-snippet">
+            Biohazard research facilities, red emergency lighting, and tension-driven resource conservation.
+          </p>
+          <button class="btn-link-action">OPEN DOSSIER &rarr;</button>
+        </div>
+      </div>
+
+      <!-- Game 2: Cyberpunk 2077 -->
+      <div class="game-dossier-card tactical-box" data-game="cyberpunk" data-title="CYBERPUNK 2077 // NIGHT CITY" data-genre="DYSTOPIAN MEGAPOLIS // RAYTRACED ATMOSPHERE" data-body="Night City is an absolute pinnacle of architectural scale, rain-soaked reflections, high-tech decay, and aggressive underground automotive culture. The Quadra Turbo-R and towering Arasaka mega-complexes directly inspired the volumetric city backdrop of PROJECT REDLINE." data-img="assets/images/game-cyberpunk.jpg">
+        <div class="game-card-media">
+          <img src="assets/images/game-cyberpunk.jpg" alt="Cyberpunk 2077 Dossier" class="game-card-img" loading="lazy">
+          <div class="dossier-stamp">ARCHIVE #02</div>
+        </div>
+        <div class="game-card-body">
+          <span class="game-genre-badge" style="color: var(--cyan-electric); border-color: rgba(0,240,255,0.4);">CYBERPUNK</span>
+          <h3 class="game-title">CYBERPUNK 2077</h3>
+          <p class="game-snippet">
+            Vertical architecture, technological decay, wet asphalt reflections, and dark futuristic street culture.
+          </p>
+          <button class="btn-link-action">OPEN DOSSIER &rarr;</button>
+        </div>
+      </div>
+
+      <!-- Game 3: Need for Speed Most Wanted -->
+      <div class="game-dossier-card tactical-box" data-game="nfs-mw" data-title="NEED FOR SPEED: MOST WANTED (2005)" data-genre="UNDERGROUND STREET RACING // MECHANICAL FURY" data-body="Rockport's raw autumn gloom, straight-cut transmission whines, aggressive widebody kits, and the timeless chase between the street racer and relentless sirens. The BMW M3 GTR under the rusted overpass inspired the visceral automotive DNA of the Underground Garage." data-img="assets/images/game-nfs-mw.jpg">
+        <div class="game-card-media">
+          <img src="assets/images/game-nfs-mw.jpg" alt="NFS Most Wanted Dossier" class="game-card-img" loading="lazy">
+          <div class="dossier-stamp">ARCHIVE #03</div>
+        </div>
+        <div class="game-card-body">
+          <span class="game-genre-badge" style="color: var(--amber-warning); border-color: rgba(245,158,11,0.4);">STREET RACING</span>
+          <h3 class="game-title">NFS MOST WANTED</h3>
+          <p class="game-snippet">
+            The pulse of automotive customization, V8 straight-cut gear whine, autumn amber bloom, and high-stakes pursuits.
+          </p>
+          <button class="btn-link-action">OPEN DOSSIER &rarr;</button>
+        </div>
+      </div>
+
+      <!-- Game 4: Grand Theft Auto IV -->
+      <div class="game-dossier-card tactical-box" data-game="gta4" data-title="GRAND THEFT AUTO IV // LIBERTY CITY" data-genre="GRITTY URBAN REALISM // EUPHORIA PHYSICS" data-body="Cold, grey, and brutally grounded. Niko Bellic's somber tragedy amidst rain-drenched Broker streets, realistic suspension inertia, emergency sirens, and melancholic string tension. A masterclass in grounded open-world worldbuilding." data-img="assets/images/game-gta4.jpg">
+        <div class="game-card-media">
+          <img src="assets/images/game-gta4.jpg" alt="GTA IV Dossier" class="game-card-img" loading="lazy">
+          <div class="dossier-stamp">ARCHIVE #04</div>
+        </div>
+        <div class="game-card-body">
+          <span class="game-genre-badge">URBAN NOIR</span>
+          <h3 class="game-title">GRAND THEFT AUTO IV</h3>
+          <p class="game-snippet">
+            Grim urban immersion, weighted physics simulation, rain-slicked asphalt, and melancholic cinematic storytelling.
+          </p>
+          <button class="btn-link-action">OPEN DOSSIER &rarr;</button>
+        </div>
+      </div>
+
+      <!-- Game 5: Grand Theft Auto: Vice City -->
+      <div class="game-dossier-card tactical-box" data-game="vice-city" data-title="GRAND THEFT AUTO: VICE CITY" data-genre="NEON NOSTALGIA // SYNTH-DRIVEN // 1986 VENGEANCE" data-body="Tommy Vercetti's ruthless rise through sun-soaked corruption, pastel neon reflections, synth-driven soundtracks, and blood-soaked vengeance. Ray Liotta's gritty narration and iconic 80s aesthetic provide the high-contrast crimson energy of PROJECT REDLINE." data-img="assets/images/game-vice-city.jpg">
+        <div class="game-card-media">
+          <img src="assets/images/game-vice-city.jpg" alt="GTA Vice City Dossier" class="game-card-img" loading="lazy">
+          <div class="dossier-stamp">ARCHIVE #05</div>
+        </div>
+        <div class="game-card-body">
+          <span class="game-genre-badge" style="color: var(--crimson-bright); border-color: rgba(229,9,20,0.5);">CRIMSON NOIR</span>
+          <h3 class="game-title">GTA VICE CITY</h3>
+          <p class="game-snippet">
+            Blood-red noir vengeance, 80s synth atmosphere, and ruthless criminal empire ascendance.
+          </p>
+          <button class="btn-link-action">OPEN DOSSIER &rarr;</button>
+        </div>
+      </div>
+
+      <!-- Game 6: Grand Theft Auto V -->
+      <div class="game-dossier-card tactical-box" data-game="gta5" data-title="GRAND THEFT AUTO V // LOS SANTOS" data-genre="OPEN-WORLD FREEDOM // MULTI-PROTAGONIST HEIST CHAOS" data-body="Sprawling midnight freeways, Vinewood Hills smog, synchronized multi-perspective bank heists, and vast open-world density across Southern San Andreas. A testament to immense scale, environmental lighting, and dynamic game systems." data-img="assets/images/game-gta5.jpg">
+        <div class="game-card-media">
+          <img src="assets/images/game-gta5.jpg" alt="GTA V Dossier" class="game-card-img" loading="lazy">
+          <div class="dossier-stamp">ARCHIVE #06</div>
+        </div>
+        <div class="game-card-body">
+          <span class="game-genre-badge" style="color: #60a5fa; border-color: rgba(96,165,250,0.4);">OPEN WORLD</span>
+          <h3 class="game-title">GRAND THEFT AUTO V</h3>
+          <p class="game-snippet">
+            Vast midnight metropolis, tactical multi-protagonist heists, and intricate open-world simulation.
+          </p>
+          <button class="btn-link-action">OPEN DOSSIER &rarr;</button>
+        </div>
+      </div>
+
+      <!-- Game 7: The Wolf Among Us -->
+      <div class="game-dossier-card tactical-box" data-game="wolf-among-us" data-title="THE WOLF AMONG US // FABLETOWN NOIR" data-genre="FABLETOWN NOIR // MATURE GRAPHIC NOVEL // BIGBY WOLF" data-body="Hard-boiled detective noir with fairytale creatures trapped in modern metropolitan decay. Bruised neon purples, glowing cigarette smoke, moral ambiguity, and the terrifying emergence of Bigby Wolf's true beast form." data-img="assets/images/game-wolf-among-us.jpg">
+        <div class="game-card-media">
+          <img src="assets/images/game-wolf-among-us.jpg" alt="The Wolf Among Us Dossier" class="game-card-img" loading="lazy">
+          <div class="dossier-stamp">ARCHIVE #07</div>
+        </div>
+        <div class="game-card-body">
+          <span class="game-genre-badge" style="color: #c084fc; border-color: rgba(192,132,252,0.4);">NEO-NOIR</span>
+          <h3 class="game-title">THE WOLF AMONG US</h3>
+          <p class="game-snippet">
+            Bruised neon noir, detective mystery, gritty moral tension, and dark folkloric brutality.
+          </p>
+          <button class="btn-link-action">OPEN DOSSIER &rarr;</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Formula 1 Section -->
+  <section class="section" id="race-weekend">
+    <div class="section-header">
+      <div class="classified-tag">MOTORSPORT // SECTION 08</div>
+      <h2 class="section-title">RACE <span class="accent">WEEKEND</span></h2>
+      <p class="section-desc">The drama of night races, glowing titanium skid plates, 350 km/h straights, and the razor-thin margin between engineering perfection and disaster.</p>
+    </div>
+
+    <div class="f1-showcase-container tactical-box">
+      <div class="f1-media-pane">
+        <img src="assets/images/f1-vintage-ferrari.jpg" alt="Vintage Formula 1 Racer" class="f1-hero-img">
+      </div>
+      <div class="f1-info-pane">
+        <span class="classified-tag" style="margin-bottom: 0.5rem;">TELEMETRY &bull; TEMPLE OF SPEED</span>
+        <h3 style="font-family: var(--font-heading); font-size: 2rem; color: #fff; letter-spacing: 2px;">AUTODROMO NAZIONALE MONZA</h3>
+        <span class="car-engine-spec" style="color: var(--crimson-bright);">MAX V-MAX: 356.4 KM/H &bull; DRS ZONE 2 &bull; CURVA PARABOLICA</span>
+        <p style="color: var(--text-secondary); font-size: 0.95rem; line-height: 1.7; margin-bottom: 1.5rem;">
+          Monza at dusk: the historic banking swallowed by shadows, turbo-hybrid power units barking on downshifts into the Prima Variante, and red incandescent brake discs glowing through the darkness.
+        </p>
+
+        <div style="display: flex; gap: 1rem; flex-wrap: wrap;">
+          <div class="spec-cell">
+            <div class="spec-cell-label">LAP RECORD</div>
+            <div class="spec-cell-value" style="color: var(--cyan-electric);">1:18.887 (HAMILTON)</div>
+          </div>
+          <div class="spec-cell">
+            <div class="spec-cell-label">FULL THROTTLE</div>
+            <div class="spec-cell-value" style="color: var(--crimson-bright);">76% PER LAP</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       9. LOCATION E: THE COMMUNICATION ROOM — CONTACT
+       ======================================================================== -->
+  <section class="section" id="contact">
+    <div class="section-header">
+      <div class="classified-tag">COMMUNICATION ROOM // SECTION 09</div>
+      <h2 class="section-title">TRANSMIT TO <span class="accent">PROJECT REDLINE</span></h2>
+      <p class="section-desc">Direct encrypted transmission terminal. Open for game development collaborations, backend architecture discussions, sound design inquiries, and technical brainstorming.</p>
+    </div>
+
+    <div class="contact-grid">
+      <!-- Emergency Terminal Left -->
+      <div class="contact-emergency-terminal">
+        <div class="terminal-header-strip">
+          <span>TERMINAL // PR-084-UPLINK</span>
+          <span class="terminal-status-ok">&#9679; LINK: SECURE ENCRYPTED</span>
+        </div>
+
+        <h3 style="font-family: var(--font-heading); font-size: 1.6rem; color: #fff; letter-spacing: 1.5px; margin-bottom: 0.75rem;">
+          SYSTEM OPERATOR INTEL
+        </h3>
+        <p style="color: var(--text-secondary); font-size: 0.9rem; line-height: 1.7; margin-bottom: 1.5rem;">
+          Whether you want to build a gritty survival horror prototype, collaborate on backend server architecture, talk guitar tone and foley sound design, or discuss JDM supercar builds—transmit your coordinates directly.
+        </p>
+
+        <div style="margin-bottom: 1.5rem;">
+          <div style="font-family: var(--font-mono); font-size: 0.75rem; color: #64748b; margin-bottom: 0.4rem;">OFFICIAL GITHUB REPOSITORY:</div>
+          <a href="https://github.com/NKR7890" target="_blank" rel="noopener" class="github-official-badge">
+            <span style="font-size: 1.2rem;">&#128187;</span>
+            <span>https://github.com/NKR7890</span>
+          </a>
+        </div>
+
+        <div style="margin-top: 2rem; border-top: 1px solid rgba(255, 255, 255, 0.08); padding-top: 1rem;">
+          <div style="font-family: var(--font-mono); font-size: 0.75rem; color: #8892b0;">
+            DEVELOPER: <strong>NAKSHATRA ATISH MESHRAM</strong><br>
+            LOCATION: PUNE, INDIA (UNDERGROUND PROTOCOL)<br>
+            TIMEZONE: IST (UTC+5:30)
+          </div>
+        </div>
+      </div>
+
+      <!-- Transmission Form Right -->
+      <div class="contact-form-panel">
+        <form class="contact-form" id="terminal-contact-form">
           <div class="form-group">
-            <label class="form-label" for="contact-name">IDENTIFIER // YOUR NAME</label>
-            <input type="text" id="contact-name" class="form-input" placeholder="e.g. Alex Mercer" required>
+            <label class="form-label" for="contact-name">TRANSMITTER CALLSIGN // YOUR NAME</label>
+            <input type="text" id="contact-name" class="form-input" placeholder="Operator or entity name" required>
           </div>
 
           <div class="form-group">
             <label class="form-label" for="contact-email">RETURN FREQUENCY // EMAIL ADDRESS</label>
-            <input type="email" id="contact-email" class="form-input" placeholder="e.g. alex@sector7.org" required>
+            <input type="email" id="contact-email" class="form-input" placeholder="name@domain.com" required>
           </div>
 
           <div class="form-group">
-            <label class="form-label" for="contact-category">PROJECT CATEGORY</label>
+            <label class="form-label" for="contact-category">PROJECT SECTOR</label>
             <select id="contact-category" class="form-select">
-              <option value="music">MUSIC // GUITAR COLLAB &amp; VOCALS</option>
-              <option value="art">ART // DARK ART &amp; SKETCH COMMISSION</option>
-              <option value="gamedev">GAME DEV // PROTOTYPE &amp; MECHANICS</option>
-              <option value="garage">THE GARAGE // CAR BUILDS &amp; MOTORSPORT</option>
+              <option value="gamedev">GAME DEVELOPMENT // UNREAL ENGINE 5 &bull; C++</option>
+              <option value="backend">BACKEND &amp; SYSTEM ARCHITECTURE</option>
+              <option value="qa">GAME TESTING &bull; QUALITY ASSURANCE</option>
+              <option value="sound">THE SOUND LAB // VOCALS, GUITAR &bull; SOUND DESIGN</option>
+              <option value="garage">THE GARAGE // AUTOMOTIVE &bull; MOTORSPORT</option>
               <option value="other">GENERAL INQUIRY / HELLO</option>
             </select>
           </div>
 
           <div class="form-group">
             <label class="form-label" for="contact-message">TRANSMISSION CONTENT // MESSAGE</label>
-            <textarea id="contact-message" class="form-textarea" placeholder="Detail your concept, project timeline, or creative thoughts..." required></textarea>
+            <textarea id="contact-message" class="form-textarea" placeholder="Detail your project concept, collaboration proposal, or technical inquiry..." required></textarea>
           </div>
 
           <button type="submit" class="btn btn-primary" style="width: 100%;">
             <span>TRANSMIT ENCRYPTED PACKET</span>
-            <span aria-hidden="true">⚡</span>
+            <span aria-hidden="true">&#9889;</span>
           </button>
         </form>
       </div>
@@ -1188,28 +1594,36 @@
   </section>
 
   <!-- ========================================================================
-       Footer
+       11. FOOTER & RECURRING OFFICIAL BRAND TAGLINE
        ======================================================================== -->
   <footer class="site-footer">
-    <div class="footer-top">
+    <!-- Official Recurring Brand Tagline -->
+    <div class="footer-brand-signature">
+      <div class="hero-official-tagline" style="margin: 0 auto;">
+        <span class="tagline-white">"I DON'T JUST EXPLORE WORLDS.</span>
+        <span class="tagline-red">I BUILD THE SYSTEMS THAT BRING THEM TO LIFE."</span>
+      </div>
+    </div>
+
+    <div class="footer-top" style="margin-top: 1.5rem;">
       <div>
-        <h3 style="font-family: var(--font-display); font-size: 1.4rem; color: #fff; letter-spacing: 2px;">
-          NAKSHATRA ATISH MESHRAM
+        <h3 style="font-family: var(--font-display); font-size: 1.3rem; color: #fff; letter-spacing: 2px;">
+          PROJECT REDLINE // NAKSHATRA ATISH MESHRAM
         </h3>
         <p style="font-family: var(--font-mono); font-size: 0.75rem; color: var(--crimson-bright); margin-top: 4px;">
-          "BETWEEN SIX STRINGS, FOUR WHEELS, AND INFINITE WORLDS."
+          ASPIRING GAME DEVELOPER &bull; BACKEND ARCHITECTURE &bull; QA TESTER &bull; 3D ENVIRONMENT BUILDER
         </p>
       </div>
 
-      <div style="display: flex; gap: 1rem;">
+      <div style="display: flex; gap: 1rem; align-items: center;">
         <button class="audio-hud-btn" id="btn-toggle-scanlines">CRT: ON</button>
-        <a href="#hero" class="btn btn-outline" style="padding: 0.4rem 1rem; font-size: 0.75rem;">TOP ▲</a>
+        <a href="#hero" class="btn btn-outline" style="padding: 0.4rem 1rem; font-size: 0.75rem;">TOP &#9650;</a>
       </div>
     </div>
 
     <div class="footer-bottom">
       <span>DESIGNED &amp; ENGINEERED AS A DARK CINEMATIC DIGITAL IDENTITY.</span>
-      <span>SYS.STATUS: OPERATIONAL // ALL RIGHTS RESERVED.</span>
+      <span>SYS.STATUS: OPERATIONAL // GITHUB: <a href="https://github.com/NKR7890" target="_blank" rel="noopener" style="color: var(--crimson-bright); text-decoration: none;">NKR7890</a></span>
     </div>
   </footer>
 
@@ -1219,7 +1633,7 @@
   <!-- Art Lightbox Modal -->
   <div class="modal-backdrop" id="art-lightbox-modal" role="dialog" aria-modal="true" aria-label="Artwork Lightbox">
     <div class="modal-window">
-      <button class="modal-close-btn" aria-label="Close Lightbox">✕</button>
+      <button class="modal-close-btn" aria-label="Close Lightbox">&times;</button>
       <div class="lightbox-content">
         <div class="lightbox-img-pane">
           <img src="" alt="Artwork High Resolution" class="lightbox-img">
@@ -1239,7 +1653,7 @@
   <!-- Game Dossier Modal -->
   <div class="modal-backdrop" id="game-dossier-modal" role="dialog" aria-modal="true" aria-label="Classified Game Dossier">
     <div class="modal-window" style="max-width: 650px; padding: 2.5rem;">
-      <button class="modal-close-btn" aria-label="Close Dossier">✕</button>
+      <button class="modal-close-btn" aria-label="Close Dossier">&times;</button>
       <span class="classified-tag" style="margin-bottom: 0.5rem;">OPERATOR INTEL</span>
       <h3 class="dossier-modal-title" style="font-family: var(--font-heading); font-size: 1.8rem; color: #fff; margin-bottom: 0.35rem;">
         CLASSIFIED ARCHIVE
@@ -1247,6 +1661,9 @@
       <span class="dossier-modal-genre" style="font-family: var(--font-mono); font-size: 0.75rem; color: var(--crimson-bright); display: block; margin-bottom: 1.25rem;">
         GENRE // STATUS
       </span>
+      <div class="dossier-modal-media">
+        <img src="" alt="Game Artwork" class="dossier-modal-img">
+      </div>
       <p class="dossier-modal-body" style="color: var(--text-secondary); font-size: 0.95rem; line-height: 1.7; margin-bottom: 1.5rem;">
         Dossier intel content.
       </p>
@@ -1262,4 +1679,3 @@
   <script src="assets/js/main.js"></script>
 </body>
 </html>
-

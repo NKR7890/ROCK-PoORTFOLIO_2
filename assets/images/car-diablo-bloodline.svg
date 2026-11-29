@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 380" width="100%" height="100%">
+  <defs>
+    <linearGradient id="diabloBg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#050203"/>
+      <stop offset="50%" stop-color="#0c0709"/>
+      <stop offset="100%" stop-color="#020102"/>
+    </linearGradient>
+    <linearGradient id="diabloMetal" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#120507"/>
+      <stop offset="40%" stop-color="#241418"/>
+      <stop offset="70%" stop-color="#1a0c10"/>
+      <stop offset="100%" stop-color="#0d0406"/>
+    </linearGradient>
+    <linearGradient id="redUnderglowDiablo" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#e50914" stop-opacity="0.7"/>
+      <stop offset="50%" stop-color="#880811" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="crimsonGlowDiablo" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="7" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Background / Bloodline Hangar -->
+  <rect width="600" height="380" fill="url(#diabloBg)"/>
+  
+  <!-- Wet Floor & Ground Glow -->
+  <rect x="0" y="270" width="600" height="110" fill="#070305"/>
+  <line x1="0" y1="270" x2="600" y2="270" stroke="#e50914" stroke-opacity="0.35" stroke-width="1.5"/>
+  <ellipse cx="300" cy="305" rx="275" ry="26" fill="url(#redUnderglowDiablo)"/>
+  <ellipse cx="300" cy="298" rx="255" ry="14" fill="#000" opacity="0.9"/>
+
+  <!-- Diablo Radical Wedge Rear Stance -->
+  <!-- Towering Fixed Rear Wing with Endplates -->
+  <polygon points="75,120 100,120 120,210 85,210" fill="#15080a" stroke="#e50914" stroke-width="1.5"/>
+  <polygon points="525,120 500,120 480,210 515,210" fill="#15080a" stroke="#e50914" stroke-width="1.5"/>
+  <path d="M 65 118 Q 300 108 535 118 L 530 132 Q 300 122 70 132 Z" fill="#0a0304" stroke="#e50914" stroke-width="2" filter="url(#crimsonGlowDiablo)"/>
+  <text x="300" y="127" font-family="'Courier New', monospace" font-size="8.5" font-weight="900" fill="#ffffff" text-anchor="middle" letter-spacing="4">BLOODLINE // 5.7L V12 GATED</text>
+
+  <!-- V12 Engine Deck & Angular Side Intakes -->
+  <polygon points="175,160 425,160 470,225 130,225" fill="#100507" stroke="#3d141b" stroke-width="1.2"/>
+  <polygon points="115,190 145,225 105,225" fill="#1f090e" stroke="#e50914" stroke-width="1"/>
+  <polygon points="485,190 455,225 495,225" fill="#1f090e" stroke="#e50914" stroke-width="1"/>
+
+  <!-- Iconic Circular Twin Taillights in Deep Inset Grilles -->
+  <rect x="120" y="225" width="360" height="52" fill="#060203" stroke="#2a0d13" stroke-width="1.5"/>
+  <g filter="url(#crimsonGlowDiablo)">
+    <!-- Left outer & inner -->
+    <circle cx="165" cy="250" r="16" fill="#1a0407" stroke="#e50914" stroke-width="3"/>
+    <circle cx="165" cy="250" r="8" fill="#e50914"/>
+    <circle cx="215" cy="250" r="16" fill="#1a0407" stroke="#e50914" stroke-width="3"/>
+    <circle cx="215" cy="250" r="8" fill="#e50914"/>
+
+    <!-- Right inner & outer -->
+    <circle cx="385" cy="250" r="16" fill="#1a0407" stroke="#e50914" stroke-width="3"/>
+    <circle cx="385" cy="250" r="8" fill="#e50914"/>
+    <circle cx="435" cy="250" r="16" fill="#1a0407" stroke="#e50914" stroke-width="3"/>
+    <circle cx="435" cy="250" r="8" fill="#e50914"/>
+  </g>
+
+  <!-- Central Grille with Diablo Emblems -->
+  <line x1="245" y1="240" x2="355" y2="240" stroke="#44141b" stroke-width="1"/>
+  <line x1="245" y1="250" x2="355" y2="250" stroke="#e50914" stroke-width="1.5" stroke-dasharray="8 4"/>
+  <line x1="245" y1="260" x2="355" y2="260" stroke="#44141b" stroke-width="1"/>
+
+  <!-- Quad Polished Titanium Exhaust Pipes (Dual Exits) -->
+  <circle cx="282" cy="253" r="7" fill="#0a0a0f" stroke="#ff3366" stroke-width="2"/>
+  <circle cx="318" cy="253" r="7" fill="#0a0a0f" stroke="#ff3366" stroke-width="2"/>
+
+  <!-- Lower Rear Apron & Deep Staggered Wheels -->
+  <polygon points="100,277 500,277 520,305 80,305" fill="#0d0406" stroke="#2b0e14" stroke-width="1.5"/>
+  <rect x="65" y="250" width="50" height="38" rx="5" fill="#080304" stroke="#e50914" stroke-width="1"/>
+  <rect x="485" y="250" width="50" height="38" rx="5" fill="#080304" stroke="#e50914" stroke-width="1"/>
+
+  <!-- Headings and HUD Intel -->
+  <text x="35" y="45" font-family="'Impact', sans-serif" font-size="28" fill="#ffffff" letter-spacing="2">LAMBORGHINI DIABLO</text>
+  <text x="35" y="68" font-family="'Courier New', monospace" font-size="13" font-weight="900" fill="#e50914" letter-spacing="3">BLOODLINE EDITION // 5.7L V12</text>
+  <text x="35" y="90" font-family="'Courier New', monospace" font-size="10" fill="#8892b0" letter-spacing="1">RAW MECHANICAL ANGER: 530 HP • 202 MPH • ZERO TRACTION CONTROL • OZ DEEP DISH</text>
+
+  <rect x="475" y="32" width="90" height="24" fill="#1a0407" stroke="#e50914" stroke-width="1.2"/>
+  <text x="520" y="48" font-family="'Courier New', monospace" font-size="9" font-weight="bold" fill="#e50914" text-anchor="middle" letter-spacing="1.5">FLAGSHIP 03</text>
+</svg>

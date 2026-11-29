@@ -1,43 +1,81 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 380" width="100%" height="100%">
   <defs>
-    <linearGradient id="midnightPurple" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#180424"/>
-      <stop offset="50%" stop-color="#0b0816"/>
-      <stop offset="100%" stop-color="#050508"/>
+    <linearGradient id="r34Bg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#030206"/>
+      <stop offset="60%" stop-color="#090514"/>
+      <stop offset="100%" stop-color="#010103"/>
     </linearGradient>
+    <linearGradient id="r34Metal" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0f0c18"/>
+      <stop offset="50%" stop-color="#241d38"/>
+      <stop offset="100%" stop-color="#0e0a16"/>
+    </linearGradient>
+    <linearGradient id="redUnderglowR34" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ff1744" stop-opacity="0.65"/>
+      <stop offset="50%" stop-color="#990000" stop-opacity="0.2"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="crimsonGlowR34" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="6" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
   </defs>
-  <rect width="600" height="380" fill="url(#midnightPurple)"/>
-  
-  <!-- Daikoku Parking Line & Rain Wet Reflections -->
-  <rect x="0" y="270" width="600" height="110" fill="#08080c"/>
-  <line x1="80" y1="360" x2="520" y2="360" stroke="#fff" stroke-width="2" stroke-opacity="0.2"/>
-  
-  <!-- Twin Iconic Afterburner Round Taillights Glowing Red -->
-  <g transform="translate(180, 200)">
-    <circle cx="0" cy="0" r="28" fill="#7f1d1d" stroke="#ef4444" stroke-width="4"/>
-    <circle cx="0" cy="0" r="14" fill="#ef4444"/>
-    <circle cx="55" cy="0" r="22" fill="#7f1d1d" stroke="#ef4444" stroke-width="3"/>
-    <circle cx="55" cy="0" r="11" fill="#ef4444"/>
+
+  <rect width="600" height="380" fill="url(#r34Bg)"/>
+  <rect x="0" y="270" width="600" height="110" fill="#050409"/>
+  <line x1="0" y1="270" x2="600" y2="270" stroke="#ff1744" stroke-opacity="0.3" stroke-width="1.5"/>
+  <ellipse cx="300" cy="305" rx="270" ry="26" fill="url(#redUnderglowR34)"/>
+  <ellipse cx="300" cy="298" rx="250" ry="14" fill="#000" opacity="0.9"/>
+
+  <!-- High-Mounted GT Wing with Endplates -->
+  <polygon points="105,120 130,120 120,200 95,200" fill="#130e20" stroke="#ff1744" stroke-width="1.5"/>
+  <polygon points="495,120 470,120 480,200 505,200" fill="#130e20" stroke="#ff1744" stroke-width="1.5"/>
+  <path d="M 95 118 Q 300 110 505 118 L 500 132 Q 300 124 100 132 Z" fill="#0a0812" stroke="#ff1744" stroke-width="1.8" filter="url(#crimsonGlowR34)"/>
+
+  <!-- Rear Window & Trunk Lid -->
+  <polygon points="175,145 425,145 465,210 135,210" fill="#08060f" stroke="#2a1f42" stroke-width="1.2"/>
+
+  <!-- Muscular R34 Boxy Rear Fenders -->
+  <polygon points="85,210 515,210 540,270 60,270" fill="url(#r34Metal)" stroke="#3e2d5c" stroke-width="1.5"/>
+
+  <!-- Iconic Asymmetric Round Taillights (Outer Large, Inner Medium) -->
+  <g filter="url(#crimsonGlowR34)">
+    <!-- Left pair -->
+    <circle cx="155" cy="242" r="19" fill="#160208" stroke="#ff1744" stroke-width="3.5"/>
+    <circle cx="155" cy="242" r="9" fill="#ff1744"/>
+    <circle cx="210" cy="242" r="14" fill="#160208" stroke="#ff1744" stroke-width="2.8"/>
+    <circle cx="210" cy="242" r="6" fill="#ff1744"/>
+
+    <!-- Right pair -->
+    <circle cx="390" cy="242" r="14" fill="#160208" stroke="#ff1744" stroke-width="2.8"/>
+    <circle cx="390" cy="242" r="6" fill="#ff1744"/>
+    <circle cx="445" cy="242" r="19" fill="#160208" stroke="#ff1744" stroke-width="3.5"/>
+    <circle cx="445" cy="242" r="9" fill="#ff1744"/>
+
+    <!-- Center GT-R Badge Embellishment -->
+    <rect x="282" y="235" width="36" height="16" rx="2" fill="#0f0b18" stroke="#ff1744" stroke-width="1"/>
+    <text x="300" y="247" font-family="'Impact', sans-serif" font-size="11" fill="#ffffff" text-anchor="middle" letter-spacing="1">GT<tspan fill="#ff1744">-R</tspan></text>
   </g>
-  <g transform="translate(380, 200)">
-    <circle cx="-55" cy="0" r="22" fill="#7f1d1d" stroke="#ef4444" stroke-width="3"/>
-    <circle cx="-55" cy="0" r="11" fill="#ef4444"/>
-    <circle cx="0" cy="0" r="28" fill="#7f1d1d" stroke="#ef4444" stroke-width="4"/>
-    <circle cx="0" cy="0" r="14" fill="#ef4444"/>
-  </g>
-  
-  <!-- Rear Wing & Decklid Profile -->
-  <path d="M100 130 H500 L490 150 H110 Z" fill="#0d0814" stroke="#4c1d95" stroke-width="1.5"/>
-  <path d="M150 150 L160 200 M450 150 L440 200" stroke="#333" stroke-width="4"/>
-  <path d="M120 200 C150 180 250 175 300 175 C350 175 450 180 480 200 L510 260 H90 Z" fill="#140722" stroke="#6b21a8" stroke-width="1"/>
-  
-  <!-- Big Bore Titanium Exhaust Tip with Heat Burn (Blue / Purple) -->
-  <ellipse cx="440" cy="275" rx="16" ry="12" fill="#000" stroke="#3b82f6" stroke-width="4"/>
-  
-  <text x="40" y="55" font-family="Impact, sans-serif" font-size="28" fill="#ffffff" letter-spacing="2">SKYLINE GT-R (R34)</text>
-  <text x="310" y="55" font-family="monospace" font-size="14" font-weight="bold" fill="#a855f7">V-SPEC II // RB26DETT</text>
-  <text x="40" y="80" font-family="monospace" font-size="11" fill="#888">MIDNIGHT PURPLE III • ATTESA E-TS PRO AWD • TWIN TURBO</text>
-  
-  <rect x="40" y="325" width="160" height="26" fill="#1e102e" stroke="#a855f7" stroke-width="1"/>
-  <text x="48" y="342" font-family="monospace" font-size="11" fill="#c084fc">CATEGORY: JDM LEGENDS</text>
+
+  <!-- Massive Single 4-inch Titanium Exhaust Pipe on Right with Afterburner Glow -->
+  <circle cx="455" cy="285" r="13" fill="#0a0a0f" stroke="#ff1744" stroke-width="2.5" filter="url(#crimsonGlowR34)"/>
+  <circle cx="455" cy="285" r="5" fill="#ff1744"/>
+
+  <!-- Rear Diffuser & Volk Racing TE37 Stance -->
+  <polygon points="110,270 490,270 510,302 90,302" fill="#050409" stroke="#1d162d" stroke-width="1.5"/>
+  <line x1="230" y1="270" x2="225" y2="302" stroke="#ff1744" stroke-width="3"/>
+  <line x1="370" y1="270" x2="375" y2="302" stroke="#ff1744" stroke-width="3"/>
+  <rect x="65" y="250" width="45" height="38" rx="5" fill="#08060f" stroke="#251d38"/>
+  <rect x="490" y="250" width="45" height="38" rx="5" fill="#08060f" stroke="#251d38"/>
+
+  <!-- Text and HUD Intel -->
+  <text x="35" y="45" font-family="'Impact', sans-serif" font-size="28" fill="#ffffff" letter-spacing="2">NISSAN SKYLINE GT-R (R34)</text>
+  <text x="35" y="68" font-family="'Courier New', monospace" font-size="13" font-weight="900" fill="#ff1744" letter-spacing="3">GODZILLA REDLINE // RB26DETT</text>
+  <text x="35" y="90" font-family="'Courier New', monospace" font-size="10" fill="#8892b0" letter-spacing="1">ATTESA E-TS PRO AWD • 650 HP • MIDNIGHT PURPLE METALLIC • NISMO Z-TUNE AERO</text>
+
+  <rect x="475" y="32" width="90" height="24" fill="#160208" stroke="#ff1744" stroke-width="1.2"/>
+  <text x="520" y="48" font-family="'Courier New', monospace" font-size="9" font-weight="bold" fill="#ff1744" text-anchor="middle" letter-spacing="1.5">JDM ICON</text>
 </svg>
