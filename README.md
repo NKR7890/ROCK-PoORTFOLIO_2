@@ -49,7 +49,18 @@ The portfolio is structured around a high-contrast cinematic atmosphere combinin
   - **Ferrari F40 Redline Prototype**
 - Features an automated 5-second tour with progress bar, scanlines, glitch flash crossfades, live telemetry spec sheets, headlight toggles, and engine rev sounds.
 
-### 4. Classified Game Dossiers
+### 4. GitHub Operations Hub — All 7 Repositories & Completed Tasks
+- Directly embedded in **Section 03 (Project Records)** with live telemetry data from [@NKR7890](https://github.com/NKR7890):
+  - **ROCK-PoORTFOLIO_2** (Web & Game UI): Flagship portfolio featuring audio-reactive lighting, custom canvas engines, 7-car showroom, and classified dossiers.
+  - **handson-ml3** (Machine Learning & AI): Hands-On Machine Learning laboratory with Scikit-Learn, Keras, TensorFlow, neural network workflows, and video script.
+  - **-ROCK-PORT-folio** (Web Development): Portfolio v1 foundation showcasing core HTML5, responsive CSS grid, and dynamic DOM interaction.
+  - **HOPPER_2_Serverlogs2** (Backend & Data Engineering): Automated server log extraction pipeline parsing multi-gigabyte access logs, filtering status codes, and structuring analytics.
+  - **HOPPER_2_Serverlogs** (Backend & Infrastructure): Server network diagnostics, system event tracking, latency benchmarking, and error-stream pipelines.
+  - **HOPPER_1** (Systems Engineering & Algorithms): Low-level systems engineering, algorithmic efficiency benchmarks, memory management, and lab implementations.
+  - **blackmamba** (Systems & Experimental): Experimental utility scripting, environment automation, and early exploratory tooling.
+- Includes category filtering (`ALL`, `WEB`, `AI / ML`, `BACKEND`, `SYSTEMS`), verified completed task checklists, commit telemetry badges, and direct external GitHub links.
+
+### 5. Classified Game Dossiers
 - High-definition archive dossiers for the games that shaped the portfolio's worldbuilding:
   - *Resident Evil: Requiem*
   - *Cyberpunk 2077*
@@ -59,7 +70,7 @@ The portfolio is structured around a high-contrast cinematic atmosphere combinin
   - *Grand Theft Auto V*
   - *The Wolf Among Us*
 
-### 5. Developer Divisions & Technical Dashboard
+### 6. Developer Divisions & Technical Dashboard
 - **Game Developer** — Gameplay loops, physics systems, and state machines.
 - **Backend Developer** — Scalable microservices, REST APIs, and database architecture.
 - **Game Tester & QA** — Collision boundary testing, performance profiling, and glitch isolation.

@@ -28,6 +28,7 @@
     initGarageConfigurator();
     initF1Telemetry();
     initFilters();
+    initGitHubRepoFilter();
     initContactForm();
     initHUDControls();
   });
@@ -786,7 +787,7 @@
     }
     renderCursor();
 
-    const interactiveSelectors = 'a, button, input, select, textarea, .art-card, .game-dossier-card, .supercar-tab-btn, .workflow-node, .showroom-arrow-btn, .hero-classified-file-banner, .safehouse-case-file, .header-dossier-btn';
+    const interactiveSelectors = 'a, button, input, select, textarea, .art-card, .game-dossier-card, .supercar-tab-btn, .workflow-node, .showroom-arrow-btn, .hero-classified-file-banner, .safehouse-case-file, .header-dossier-btn, .repo-filter-btn, .repo-card, .repo-name-link, .repo-action-link, .hub-profile-btn';
     document.querySelectorAll(interactiveSelectors).forEach((el) => {
       el.addEventListener('mouseenter', () => cursor.classList.add('hover'));
       el.addEventListener('mouseleave', () => cursor.classList.remove('hover'));
@@ -1606,6 +1607,34 @@
             card.style.display = 'none';
           }
         });
+      });
+    });
+  }
+
+  // ==========================================================================
+  // 16.5 GitHub Operations Hub — Live Repository Filter
+  // ==========================================================================
+  function initGitHubRepoFilter() {
+    const filterBtns = document.querySelectorAll('.repo-filter-btn');
+    const repoCards = document.querySelectorAll('#github-repos-container .repo-card');
+    if (!filterBtns.length || !repoCards.length) return;
+
+    filterBtns.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const filter = btn.getAttribute('data-filter');
+        filterBtns.forEach((b) => b.classList.remove('active'));
+        btn.classList.add('active');
+
+        repoCards.forEach((card) => {
+          const category = card.getAttribute('data-category');
+          if (filter === 'all' || category === filter) {
+            card.style.display = 'flex';
+          } else {
+            card.style.display = 'none';
+          }
+        });
+
+        playTactileClick();
       });
     });
   }
