@@ -1626,8 +1626,9 @@
         btn.classList.add('active');
 
         repoCards.forEach((card) => {
-          const category = card.getAttribute('data-category');
-          if (filter === 'all' || category === filter) {
+          const category = card.getAttribute('data-category') || '';
+          const categories = category.split(/\s+/);
+          if (filter === 'all' || categories.includes(filter)) {
             card.style.display = 'flex';
           } else {
             card.style.display = 'none';

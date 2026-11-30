@@ -1,0 +1,180 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 380" width="100%" height="100%">
+  <defs>
+    <!-- Background Gradient -->
+    <radialGradient id="lpuBg" cx="50%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#180408" stop-opacity="0.95"/>
+      <stop offset="45%" stop-color="#0b0305" stop-opacity="0.98"/>
+      <stop offset="100%" stop-color="#050102" stop-opacity="1"/>
+    </radialGradient>
+
+    <!-- Node Glow Gradients -->
+    <linearGradient id="neonRedGlow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#e50914" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#7f1d1d" stop-opacity="0.6"/>
+    </linearGradient>
+
+    <linearGradient id="neonCyanGlow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00f0ff" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#0369a1" stop-opacity="0.4"/>
+    </linearGradient>
+
+    <filter id="crimsonGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <pattern id="tacticalGrid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M 20 0 L 0 0 0 20" fill="none" stroke="#220509" stroke-width="0.5"/>
+    </pattern>
+  </defs>
+
+  <!-- Deep Background -->
+  <rect width="600" height="380" fill="url(#lpuBg)"/>
+  <rect width="600" height="380" fill="url(#tacticalGrid)" opacity="0.65"/>
+
+  <!-- Outer HUD Frame & Corner Brackets -->
+  <rect x="12" y="12" width="576" height="356" fill="none" stroke="#3f0e14" stroke-width="1" stroke-dasharray="8 4"/>
+  <path d="M 12 36 L 12 12 L 36 12" fill="none" stroke="#e50914" stroke-width="2.5"/>
+  <path d="M 588 36 L 588 12 L 564 12" fill="none" stroke="#e50914" stroke-width="2.5"/>
+  <path d="M 12 344 L 12 368 L 36 368" fill="none" stroke="#e50914" stroke-width="2.5"/>
+  <path d="M 588 344 L 588 368 L 564 368" fill="none" stroke="#e50914" stroke-width="2.5"/>
+
+  <!-- Top Header Bar -->
+  <rect x="25" y="24" width="550" height="34" fill="#0d0305" stroke="#7f1d1d" stroke-width="1"/>
+  <circle cx="42" cy="41" r="4.5" fill="#00f0ff" filter="url(#crimsonGlow)"/>
+  <text x="56" y="44" font-family="'Courier New', monospace" font-size="11" font-weight="bold" fill="#f8fafc" letter-spacing="1.5">REDLINE // LPU — GROQ CLOUD PIPELINE ORCHESTRATOR</text>
+  <rect x="475" y="31" width="90" height="20" fill="#220509" stroke="#00f0ff" stroke-width="1"/>
+  <text x="484" y="44" font-family="'Courier New', monospace" font-size="9" font-weight="bold" fill="#00f0ff">LIVE // VERCEL</text>
+
+  <!-- Circuit Telemetry Bus Lines -->
+  <path d="M 25 155 H 575" stroke="#450a0a" stroke-width="1.5" stroke-dasharray="4 2"/>
+  <path d="M 25 195 H 575" stroke="#450a0a" stroke-width="1.5" stroke-dasharray="4 2"/>
+  <path d="M 152 75 V 275" stroke="#2a060a" stroke-width="1"/>
+  <path d="M 292 75 V 275" stroke="#2a060a" stroke-width="1"/>
+  <path d="M 432 75 V 275" stroke="#2a060a" stroke-width="1"/>
+
+  <!-- 4-STAGE PIPELINE NODES -->
+
+  <!-- Stage 01: Spec Decomposer -->
+  <g transform="translate(30, 80)">
+    <rect width="118" height="185" rx="3" fill="#0c0204" stroke="#e50914" stroke-width="1.5"/>
+    <rect x="0" y="0" width="118" height="24" fill="#3f0708"/>
+    <text x="8" y="16" font-family="'Courier New', monospace" font-size="9" font-weight="bold" fill="#ff2a4b">STAGE 01</text>
+    <text x="8" y="42" font-family="'Courier New', monospace" font-size="10.5" font-weight="bold" fill="#ffffff">SPEC</text>
+    <text x="8" y="55" font-family="'Courier New', monospace" font-size="10.5" font-weight="bold" fill="#ffffff">DECOMPOSER</text>
+    
+    <rect x="8" y="68" width="102" height="18" fill="#180407" stroke="#7f1d1d" stroke-width="0.8"/>
+    <text x="12" y="80" font-family="'Courier New', monospace" font-size="8" fill="#cbd5e1">Llama 3.1 8B</text>
+
+    <!-- Stat Pills -->
+    <text x="8" y="112" font-family="'Courier New', monospace" font-size="8.5" fill="#94a3b8">THROUGHPUT:</text>
+    <text x="8" y="125" font-family="'Courier New', monospace" font-size="12" font-weight="bold" fill="#00f0ff">760 T/s</text>
+
+    <text x="8" y="146" font-family="'Courier New', monospace" font-size="8" fill="#94a3b8">LATENCY:</text>
+    <text x="8" y="157" font-family="'Courier New', monospace" font-size="10" font-weight="bold" fill="#10b981">~24 ms TTFT</text>
+
+    <!-- Node LED Status -->
+    <circle cx="102" cy="168" r="3" fill="#10b981"/>
+  </g>
+
+  <!-- Flow Connector 1 -> 2 -->
+  <path d="M 148 172 H 168" stroke="#ff2a4b" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <polygon points="168,172 162,168 162,176" fill="#ff2a4b"/>
+
+  <!-- Stage 02: Systems Architect (Reasoning) -->
+  <g transform="translate(172, 80)">
+    <rect width="118" height="185" rx="3" fill="#0c0204" stroke="#00f0ff" stroke-width="1.5" filter="url(#crimsonGlow)"/>
+    <rect x="0" y="0" width="118" height="24" fill="#042f2e"/>
+    <text x="8" y="16" font-family="'Courier New', monospace" font-size="9" font-weight="bold" fill="#00f0ff">STAGE 02 // CoT</text>
+    <text x="8" y="42" font-family="'Courier New', monospace" font-size="10.5" font-weight="bold" fill="#ffffff">SYSTEMS</text>
+    <text x="8" y="55" font-family="'Courier New', monospace" font-size="10.5" font-weight="bold" fill="#ffffff">ARCHITECT</text>
+    
+    <rect x="8" y="68" width="102" height="18" fill="#082026" stroke="#0e7490" stroke-width="0.8"/>
+    <text x="12" y="80" font-family="'Courier New', monospace" font-size="7.5" fill="#a5f3fc">DeepSeek-R1 70B</text>
+
+    <!-- Stat Pills -->
+    <text x="8" y="112" font-family="'Courier New', monospace" font-size="8.5" fill="#94a3b8">REASONING:</text>
+    <text x="8" y="125" font-family="'Courier New', monospace" font-size="11" font-weight="bold" fill="#38bdf8">&lt;think&gt; CoT</text>
+
+    <text x="8" y="146" font-family="'Courier New', monospace" font-size="8" fill="#94a3b8">THROUGHPUT:</text>
+    <text x="8" y="157" font-family="'Courier New', monospace" font-size="10" font-weight="bold" fill="#00f0ff">270 T/s</text>
+
+    <circle cx="102" cy="168" r="3" fill="#00f0ff"/>
+  </g>
+
+  <!-- Flow Connector 2 -> 3 -->
+  <path d="M 290 172 H 310" stroke="#00f0ff" stroke-width="2.5"/>
+  <polygon points="310,172 304,168 304,176" fill="#00f0ff"/>
+
+  <!-- Stage 03: Code Synthesizer -->
+  <g transform="translate(314, 80)">
+    <rect width="118" height="185" rx="3" fill="#0c0204" stroke="#e50914" stroke-width="1.5"/>
+    <rect x="0" y="0" width="118" height="24" fill="#3f0708"/>
+    <text x="8" y="16" font-family="'Courier New', monospace" font-size="9" font-weight="bold" fill="#ff2a4b">STAGE 03</text>
+    <text x="8" y="42" font-family="'Courier New', monospace" font-size="10.5" font-weight="bold" fill="#ffffff">CODE</text>
+    <text x="8" y="55" font-family="'Courier New', monospace" font-size="10.5" font-weight="bold" fill="#ffffff">SYNTHESIZER</text>
+    
+    <rect x="8" y="68" width="102" height="18" fill="#180407" stroke="#7f1d1d" stroke-width="0.8"/>
+    <text x="12" y="80" font-family="'Courier New', monospace" font-size="7.5" fill="#fecaca">Llama 3.3 70B</text>
+
+    <!-- Stat Pills -->
+    <text x="8" y="112" font-family="'Courier New', monospace" font-size="8.5" fill="#94a3b8">THROUGHPUT:</text>
+    <text x="8" y="125" font-family="'Courier New', monospace" font-size="12" font-weight="bold" fill="#ff2a4b">295 T/s</text>
+
+    <text x="8" y="146" font-family="'Courier New', monospace" font-size="8" fill="#94a3b8">CONTEXT:</text>
+    <text x="8" y="157" font-family="'Courier New', monospace" font-size="10" font-weight="bold" fill="#f8fafc">128k Tokens</text>
+
+    <circle cx="102" cy="168" r="3" fill="#10b981"/>
+  </g>
+
+  <!-- Flow Connector 3 -> 4 -->
+  <path d="M 432 172 H 452" stroke="#ff2a4b" stroke-width="2.5"/>
+  <polygon points="452,172 446,168 446,176" fill="#ff2a4b"/>
+
+  <!-- Stage 04: Adversarial Critic & QA -->
+  <g transform="translate(456, 80)">
+    <rect width="114" height="185" rx="3" fill="#0c0204" stroke="#f59e0b" stroke-width="1.5"/>
+    <rect x="0" y="0" width="114" height="24" fill="#451a03"/>
+    <text x="8" y="16" font-family="'Courier New', monospace" font-size="9" font-weight="bold" fill="#fbbf24">STAGE 04 // QA</text>
+    <text x="8" y="42" font-family="'Courier New', monospace" font-size="10.5" font-weight="bold" fill="#ffffff">ADVERSARIAL</text>
+    <text x="8" y="55" font-family="'Courier New', monospace" font-size="10.5" font-weight="bold" fill="#ffffff">CRITIC &amp; AUDIT</text>
+    
+    <rect x="8" y="68" width="98" height="18" fill="#240c03" stroke="#b45309" stroke-width="0.8"/>
+    <text x="12" y="80" font-family="'Courier New', monospace" font-size="8" fill="#fef3c7">Llama 3.1 8B</text>
+
+    <!-- Stat Pills -->
+    <text x="8" y="112" font-family="'Courier New', monospace" font-size="8.5" fill="#94a3b8">VERIFICATION:</text>
+    <text x="8" y="125" font-family="'Courier New', monospace" font-size="10" font-weight="bold" fill="#f59e0b">Edge Case QA</text>
+
+    <text x="8" y="146" font-family="'Courier New', monospace" font-size="8" fill="#94a3b8">OUTPUT:</text>
+    <text x="8" y="157" font-family="'Courier New', monospace" font-size="9.5" font-weight="bold" fill="#34d399">Markdown Trace</text>
+
+    <circle cx="98" cy="168" r="3" fill="#10b981"/>
+  </g>
+
+  <!-- Bottom Telemetry HUD Bar -->
+  <g transform="translate(25, 280)">
+    <rect width="550" height="74" fill="#090204" stroke="#450a0a" stroke-width="1"/>
+    
+    <!-- Mini Panel 1: Battle Arena -->
+    <rect x="12" y="10" width="165" height="54" fill="#120306" stroke="#7f1d1d" stroke-width="0.8"/>
+    <text x="20" y="25" font-family="'Courier New', monospace" font-size="8" font-weight="bold" fill="#ff2a4b">⚔️ BATTLE ARENA (2×)</text>
+    <text x="20" y="40" font-family="'Courier New', monospace" font-size="8" fill="#94a3b8">Llama-70B vs DeepSeek-70B</text>
+    <text x="20" y="53" font-family="'Courier New', monospace" font-size="9" font-weight="bold" fill="#00f0ff">Live TPS &amp; Latency Race</text>
+
+    <!-- Mini Panel 2: Studio Playground -->
+    <rect x="187" y="10" width="170" height="54" fill="#120306" stroke="#7f1d1d" stroke-width="0.8"/>
+    <text x="195" y="25" font-family="'Courier New', monospace" font-size="8" font-weight="bold" fill="#ff2a4b">🎛️ STUDIO PLAYGROUND</text>
+    <text x="195" y="40" font-family="'Courier New', monospace" font-size="8" fill="#94a3b8">Temp, Top-P, JSON Mode</text>
+    <text x="195" y="53" font-family="'Courier New', monospace" font-size="9" font-weight="bold" fill="#10b981">Live Stream &amp; Cost Meter</text>
+
+    <!-- Mini Panel 3: Whisper Lab -->
+    <rect x="367" y="10" width="170" height="54" fill="#120306" stroke="#0e7490" stroke-width="0.8"/>
+    <text x="375" y="25" font-family="'Courier New', monospace" font-size="8" font-weight="bold" fill="#00f0ff">🎙️ WHISPER AUDIO LAB</text>
+    <text x="375" y="40" font-family="'Courier New', monospace" font-size="8" fill="#94a3b8">Web Audio Spectrum FFT</text>
+    <text x="375" y="53" font-family="'Courier New', monospace" font-size="9" font-weight="bold" fill="#38bdf8">whisper-large-v3-turbo</text>
+  </g>
+</svg>
